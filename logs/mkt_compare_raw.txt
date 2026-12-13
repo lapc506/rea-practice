@@ -1,0 +1,10 @@
+== 3464 len=111543 ==
+title: APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, TORRES BAMBÚ 106 - CCCBR Marketplace
+og:desc: Alquiler ₡385 000,00 · Apartamento · Heredia. APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, CONDOMINIO BAMBÚ 106 Precio: ₡385.000 Mide: 48 m² DESCRIPCIÓN GENERAL: • 1 habitación amplia con closet • 1…
+og:image: https://cccbr-prod-api.azurewebsites.net/api/storage/imported/wasi/properties/3522/f89b82be658dbf760beeb0794f87b8a8.jpeg
+has __NEXT_DATA: False has ld+json: False
+== 5306 len=111363 ==
+title: APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, TORRES BAMBÚ 106 - CCCBR Marketplace
+og:desc: Alquiler ₡385 000,00 · Apartamento · Heredia. APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, CONDOMINIO BAMBÚ 106 Precio: ₡385.000 Mide: 48 m² DESCRIPCIÓN GENERAL: • 1 habitación amplia con closet • 1…
+og:image: https://cccbr-prod-api.azurewebsites.net/api/storage/imported/wasi/properties/5365/f89b82be658dbf760beeb0794f87b8a8.jpeg
+has __NEXT_DATA: False has ld+json: False

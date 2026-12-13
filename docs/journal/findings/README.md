@@ -10,6 +10,9 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 03 | `03-es-flutter-blutter.md` | Evidencia de que es Flutter (8 señales), qué vio REA/JADX vs. qué vive en `libapp.so`, y qué haría Blutter |
 | 04 | `04-arquitectura-diccionario.md` | Arquitectura (feature-first, no Clean/Hexagonal), Riverpod, REST×2+Socket.IO sin GraphQL, sin SQLite (SharedPreferences+Secure Storage), conteos de ofuscación R8/Dart y diccionario de estructura |
 | 05 | `05-socketio-cli.md` | Socket.IO v4 (adapter, client-testing, emit/listen/broadcast) y CLI cliente desde la PC en `labs/socketio-lab/` — cuándo hace falta el celular y cuándo no |
-| 06 | `06-frida-dinamico-preflight.md` | Frida en el HONOR: frida-server enumera pero attach/spawn denegados sin root (también en demo debuggable); caminos viables sin root (gadget, emulador, captura gnirehtet) |
+| 06 | `06-frida-dinamico-preflight.md` | Frida en el HONOR: frida-server enumera pero attach/spawn denegados sin root; caminos viables sin root (gadget, emulador, captura gnirehtet) |
+| 07 | `07-secuencia-dinamico-y-blutter.md` | Secuencia acordada: Fase 1 gnirehtet/tshark → Fase 2 Frida Gadget (SSL) → Fase 3 Blutter, solo sobre `com.orbitas.cccbr_app` |
+| 08 | `08-fase1-captura-hosts.md` | Resultados Fase 1: host API único en vivo (`cccbr-prod-api.azurewebsites.net`), auth/mapbox por ventana, anomalía del mensaje enviado, hallazgo UX de login |
+| 09 | `09-duplicado-torres-bambu-106.md` | Caso real: mismo apartamento (Torres Bambú 106) publicado dos veces por dos agentes HELCOR (clasificados 3464 y 5306, importados de WASI sin deduplicar) |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.
