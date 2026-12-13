@@ -1,0 +1,5 @@
+[INFO] Starting the development server...
+(node:132016) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[SUCCESS] Docusaurus website is running at: http://localhost:3100/
+client (Rspack 1.7.12) compiled successfully

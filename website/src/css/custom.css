@@ -44,3 +44,69 @@
   max-width: 100%;
   height: auto;
 }
+
+/* Zoom / vista completa de diagramas Mermaid (sequenceDiagram anchos) */
+.mermaid-diagram {
+  position: relative;
+}
+.mermaid-zoom-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  padding: 2px 10px;
+  font-size: 12px;
+  border-radius: 999px;
+  border: 1px solid var(--pele-border, var(--ifm-color-emphasis-300));
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  cursor: pointer;
+  opacity: 0.85;
+}
+.mermaid-zoom-btn:hover {
+  opacity: 1;
+}
+.mermaid-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+}
+.mermaid-modal-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  color: #fff;
+}
+.mermaid-modal-toolbar button {
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+.mermaid-modal-toolbar button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.mermaid-modal-body {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+.mermaid-modal-content {
+  margin: 0 auto;
+  background: var(--ifm-background-color);
+  border-radius: 8px;
+  padding: 12px;
+}
+.mermaid-modal-content svg {
+  max-width: none;
+  width: 100%;
+  height: auto;
+}
