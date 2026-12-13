@@ -57,6 +57,33 @@ por su título completo en la pregunta del usuario; esta investigación **no** r
 (la herramienta de búsqueda web del entorno devolvió HTTP 402 y los buscadores alternativos
 bloquearon; las URL oficiales adivinadas dieron 404 — registrado para no afirmar de memoria).
 
+## Addendum — ¿qué leyes se mencionan en los hits de «legal»? (preguntado expresamente)
+
+Auditoría exhaustiva adicional (`\bley\b`, `leyes`, `legislaci*`, `normativa`, `jurídico/a`,
+`reglamento`, `decreto`, `código`, `legal` como palabra) sobre binario, DEX, recursos y textos web:
+
+- **`libapp.so`:** `ley/leyes/legislación/normativa/jurídico/reglamento/decreto/código/legal` (palabra
+  completa) = **0 en todo**. Los 23 hits por substring `legal` son la palabra inglesa
+  **`illegal`** en mensajes de librerías: validación de IPv4/IPv6 (×9), URI/permisos
+  (`Illegal character in path`, `Illegal scheme character`, `Illegal percent encoding…`),
+  entidades HTML (`illegal-codepoint…`, `illegal-windows-1252-entity`), `Illegal attachments`,
+  `Illegal drive letter`, `Illegal value/length`. **Ninguna ley, en ningún idioma.**
+- **DEX (`com.orbitas…`, `com.pairip…`) y `res/values`:** `ley/leyes` = **0**.
+- **Fichas web 3464/5306 (solo texto visible):** toda forma de `ley*` = **0**.
+- **Términos de `camara.cr`** (la página de *pagos* de trámites; el contenido aparece duplicado
+  en el HTML, por eso cada frase cuenta ×2 en crudo): las únicas menciones son **genéricas**,
+  sin nombre, número ni asunto:
+  1. «…así como de **todas las leyes y reglamentos aplicables** de conformidad a la **legislación vigente**…»
+  2. «…violación de las Condiciones de uso o **de la ley**…»
+  3. «…inconsistentes con los Términos… o en **la Legislación**…»
+  4. «…cuando por **mandato de ley** y/o de autoridad competente le fuere requerido…»
+  5. «**Las leyes de la República de Costa Rica** reglamentan el uso de las órdenes hechas en el Sitio.»
+  6. «…cualquier **demanda legal** contra la CCCBR será gobernada por **las leyes de la República de Costa Rica**.»
+
+**Conclusión del addendum:** en la totalidad de los hits de tipo legal no se identifica
+**ninguna ley concreta** — solo referencias genéricas a «la ley / las leyes de Costa Rica»
+en unos términos de pago, y falsos positivos `illegal` de librerías en el código.
+
 ## Conclusión
 
 En todo el material examinable —binario Dart (72k strings), DEX decompilado, recursos, assets,

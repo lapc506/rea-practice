@@ -1,0 +1,42 @@
+/\bley\b/: 0 ocurrencias, 0 unicas
+
+/\bleyes\b/: 0 ocurrencias, 0 unicas
+
+/legislaci/: 0 ocurrencias, 0 unicas
+
+/normativa/: 0 ocurrencias, 0 unicas
+
+/jur[ií]dic[oa]?/: 0 ocurrencias, 0 unicas
+
+/reglamento/: 0 ocurrencias, 0 unicas
+
+/decreto/: 0 ocurrencias, 0 unicas
+
+/\bc[oó]digo\b/: 0 ocurrencias, 0 unicas
+
+/\blegal\b/: 0 ocurrencias, 0 unicas
+
+=== TODOS los /legal/ (sin truncar a 12) ===
+   ) would result in an illegal infinite size (
+   Entity used with illegal number (windows-1252 reference).
+   Illegal IPv4 address,
+   Illegal IPv6 address, address is too short
+   Illegal IPv6 address, an IPv6 part can contain a maximum of 4 hex digits
+   Illegal IPv6 address, an address must contain at most 8 parts
+   Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts
+   Illegal IPv6 address, invalid character
+   Illegal IPv6 address, invalid start colon
+   Illegal IPv6 address, missing part
+   Illegal IPv6 address, only one wildcard `::` is allowed
+   Illegal attachments
+   Illegal character in path
+   Illegal character in path:
+   Illegal drive letter
+   Illegal length
+   Illegal path character
+   Illegal percent encoding in URI
+   Illegal scheme character
+   Illegal value
+   Numeric entity represents an illegal codepoint: U+%(charAsInt)08x.
+   illegal-codepoint-for-numeric-entity
+   illegal-windows-1252-entity
