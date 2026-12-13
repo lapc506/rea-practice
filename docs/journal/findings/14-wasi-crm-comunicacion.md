@@ -80,6 +80,34 @@ sequenceDiagram
   Distinguirlas exige ver el payload de `publication-import` (Fase 2) — en particular si viaja
   el `id_property` de WASI en la respuesta `PublicationImportResult`.
 
+### Precisión metodológica: ¿cómo se «descubrió» lo de `api.wasi.co/v1/property/search|get`?
+
+**No se observó ninguna llamada backend→WASI** (es imposible desde el cliente: sin acceso a logs
+ni a la red del servidor). La afirmación es una **inferencia** con esta cadena, distinguida por capas:
+
+1. **Observado en vivo/directo:** datos hospedados como `…/storage/imported/wasi/properties/<IMP-id>/…`,
+   etiqueta «Propiedad importada desde WASI», códigos `IMP-3522-26`/`IMP-5365-26` y tokens
+   `externalId` en el flujo de importación de la app ⇒ *el backend de CCCBR ingiere propiedades de WASI*.
+2. **Aportado por el usuario (fuente oficial):** la guía de WASI documenta su API REST
+   (`api.wasi.co/v1/property/search`, `/get/{id}`, credenciales `id_company`+`wasi_token`) —
+   es el mecanismo oficial para que un tercero lea propiedades de Wasi.
+3. **Inferido:** el servidor de CCCBR usa *ese* mecanismo (pull `search/get`) con las credenciales
+   de cada agencia. **Alternativa oficial no descartada:** Wasi también empuja a «portales
+   aliados» (`/v1/property/add` → «se envía automáticamente a los portales aliados»; endpoint
+   `POST /v1/portal/send-property/{id}`): CCCBR podría recibir por push en vez de pull.
+   Fase 2 (payloads de `publication-import`) puede distinguirlo si la respuesta expone el
+   `id_property` de WASI o marcas temporales de sincronización.
+
+### ¿TypeScript o PHP? (huellas del servidor, verificadas 2026-12-13)
+
+- Respuestas con `X-Powered-By: Express`, 404 estilo Express
+  (`{"message":"Cannot GET /api/docs","error":"Not Found","statusCode":404}`),
+  ETag débiles `W/"…"` y CORS con credenciales ⇒ **el runtime de prod-api es Node.js/Express, no PHP**.
+- Hablar con Wasi no exige PHP: la API es HTTPS+JSON con credenciales por parámetro; un backend
+  Node la consume igual que el SDK PHP oficial (que es solo una conveniencia de WasiCo).
+- **TypeScript vs JavaScript: indeterminable desde fuera** (el JS servido es equivalente; sin
+  artefactos TS visibles). La pregunta útil no es el lenguaje sino el protocolo, que es REST/JSON en ambos casos.
+
 ### Documentación viva
 
 - Diagrama completo: `docs/arquitectura.md` §5 (CRM en dos sentidos) + precisión WASI.

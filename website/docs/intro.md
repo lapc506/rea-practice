@@ -16,7 +16,8 @@ https://cccbr-prod-api.azurewebsites.net/api
 ```
 
 - Host único observado en vivo para app y web (Fase 1: 90 handshakes TLS; verificado con SNI).
-- Backend **Node/Express** sobre Azure App Service (`x-powered-by: Express`, cookies `ARRAffinity*`).
+- Backend **Node/Express** sobre Azure App Service (`x-powered-by: Express`, cookies `ARRAffinity*`; verificado también por el cuerpo de error 404 estilo Express). TypeScript vs JavaScript: indeterminable desde fuera.
+- CORS (preflight observado): métodos `GET,POST,PUT,PATCH,DELETE,OPTIONS`; headers permitidos `Content-Type, Authorization, X-API-Key, X-CCCBR-Client, X-CCCBR-Session, X-CCCBR-Visitor, X-CCCBR-App-Version`; origen web exacto `https://marketplace.camara.cr`.
 - Dos convenciones de rutas conviven bajo el mismo host:
   - **PascalCase** (controladores): `PropertyAd/smart-search`, `Category/get-all`, `Auth/login`…
   - **minúsculas** (funcionales): `exchange-rate/current`, `crm/deals`, `chats/groups`…

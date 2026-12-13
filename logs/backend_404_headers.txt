@@ -1,0 +1,12 @@
+HTTP/1.1 404 Not Found
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sun, 13 Dec 2026 20:53:14 GMT
+Access-Control-Allow-Credentials: true
+ETag: W/"47-M+DNmXh/h24N6GrvFAkdk3T/0mU"
+Set-Cookie: ARRAffinity=cc6c609deefb7dec988fa840e4513f78c6a7cffd8c5ffd95d0371c2e85915f58;Path=/;HttpOnly;Secure;Domain=cccbr-prod-api.azurewebsites.net
+Set-Cookie: ARRAffinitySameSite=cc6c609deefb7dec988fa840e4513f78c6a7cffd8c5ffd95d0371c2e85915f58;Path=/;HttpOnly;SameSite=None;Secure;Domain=cccbr-prod-api.azurewebsites.net
+Vary: Origin
+request-context: appId=cid-v1:
+X-Powered-By: Express
+
