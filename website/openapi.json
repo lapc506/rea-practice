@@ -480,7 +480,7 @@
           "PropertyAd"
         ],
         "summary": "Buscar clasificados (smart-search)",
-        "x-evidence": "observed-web-network-2026-12-13",
+        "x-evidence": "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart)",
         "operationId": "get_propertyad_smart_search",
         "parameters": [
           {
@@ -546,9 +546,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true,
-                  "description": "Listado paginado de anuncios (forma exacta por confirmar Fase 2)"
+                  "$ref": "#/components/schemas/SmartSearchResponse"
                 }
               }
             }
@@ -874,7 +872,7 @@
           "PropertyAd"
         ],
         "summary": "Agencias (marcas) públicas",
-        "x-evidence": "observed-web-network-2026-12-13",
+        "x-evidence": "observed-web-network + dogfood-verified-2026-12-13 (Newman)",
         "operationId": "get_brands_public",
         "parameters": [
           {
@@ -900,8 +898,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/BrandsPublicResponse"
                 }
               }
             }
@@ -953,6 +950,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1012,6 +1019,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1063,6 +1080,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1132,6 +1159,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1193,6 +1230,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1262,6 +1309,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1313,6 +1370,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1372,6 +1439,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1427,6 +1504,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1478,6 +1565,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1543,6 +1640,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1613,6 +1720,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1664,6 +1781,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1723,6 +1850,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1778,6 +1915,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -1829,6 +1976,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -1961,6 +2118,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2012,6 +2179,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2081,6 +2258,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2132,6 +2319,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2201,6 +2398,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2262,6 +2469,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2331,6 +2548,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2392,6 +2619,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2461,6 +2698,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2522,6 +2769,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2591,6 +2848,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2652,6 +2919,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2721,6 +2998,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2782,6 +3069,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2851,6 +3148,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -2912,6 +3219,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -2981,6 +3298,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -3046,6 +3373,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -3107,6 +3444,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4158,6 +4505,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4209,6 +4566,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4268,6 +4635,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4319,6 +4696,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4378,6 +4765,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4433,6 +4830,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4484,6 +4891,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4604,6 +5021,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4655,6 +5082,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4714,6 +5151,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4765,6 +5212,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4824,6 +5281,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -4875,6 +5342,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -4944,6 +5421,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5009,6 +5496,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5060,6 +5557,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5117,6 +5624,16 @@
                   "items": {
                     "$ref": "#/components/schemas/CrmContact"
                   }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5185,6 +5702,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5238,6 +5765,16 @@
                   "items": {
                     "$ref": "#/components/schemas/CrmDeal"
                   }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5306,6 +5843,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5359,6 +5906,16 @@
                   "items": {
                     "$ref": "#/components/schemas/DealStage"
                   }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5429,6 +5986,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5480,6 +6047,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5549,6 +6126,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5602,6 +6189,16 @@
                   "items": {
                     "$ref": "#/components/schemas/PropertyOffer"
                   }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5671,6 +6268,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5731,6 +6338,16 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/PropertyOffer"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5811,6 +6428,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -5872,6 +6499,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -5941,6 +6578,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6006,6 +6653,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6057,6 +6714,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6126,6 +6793,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6177,6 +6854,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6297,6 +6984,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6348,6 +7045,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6407,6 +7114,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6458,6 +7175,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6517,6 +7244,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6572,6 +7309,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6623,6 +7370,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6700,6 +7457,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6751,6 +7518,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -6820,6 +7597,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6885,6 +7672,16 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
+                }
+              }
+            }
+          },
           "400": {
             "description": "Error de validacion",
             "content": {
@@ -6936,6 +7733,16 @@
                 "schema": {
                   "type": "object",
                   "additionalProperties": true
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -7194,6 +8001,168 @@
           }
         },
         "x-evidence": "observed-404-probe"
+      },
+      "UnauthorizedResp": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "example": "Unauthorized"
+          },
+          "statusCode": {
+            "type": "integer",
+            "example": 401
+          }
+        },
+        "x-evidence": "observed-dogfood (sin campo error, a diferencia del 404)"
+      },
+      "SmartSearchResponse": {
+        "type": "object",
+        "x-evidence": "observed-dogfood (Playwright+Newman+Dart, 2026-12-13)",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PropertyAdItem"
+            }
+          },
+          "totalCount": {
+            "type": "integer"
+          },
+          "currentPage": {
+            "type": "integer"
+          },
+          "pageSize": {
+            "type": "integer"
+          },
+          "totalPages": {
+            "type": "integer"
+          },
+          "hasZoneResults": {
+            "type": "boolean"
+          },
+          "locationName": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "object",
+            "nullable": true,
+            "additionalProperties": true
+          },
+          "alsoLike": {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PropertyAdItem"
+                }
+              },
+              "totalCount": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      },
+      "PropertyAdItem": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "observed-keys-dogfood-2026-12-13 (tipos de fechas/ids inferidos de nombres)",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "brokerExternalId": {
+            "type": "string"
+          },
+          "visibility": {
+            "type": "string"
+          },
+          "property": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Sub-objeto con id_Property y code (p. ej. IMP-468-26) observados"
+          },
+          "status": {
+            "type": "string"
+          },
+          "createdDate": {
+            "type": "string"
+          },
+          "updatedDate": {
+            "type": "string"
+          },
+          "expirationDate": {
+            "type": "string"
+          },
+          "reactivatedDate": {
+            "type": "string"
+          },
+          "publishedDateIso": {
+            "type": "string"
+          },
+          "expirationDateIso": {
+            "type": "string"
+          },
+          "isExpired": {
+            "type": "boolean"
+          },
+          "isDeleted": {
+            "type": "boolean"
+          },
+          "canBeReactivated": {
+            "type": "boolean"
+          },
+          "expiredDate": {
+            "type": "string"
+          },
+          "permanentDeletionDate": {
+            "type": "string"
+          },
+          "deletedDate": {
+            "type": "string"
+          },
+          "deletionReason": {
+            "type": "string"
+          },
+          "daysRemaining": {
+            "type": "integer"
+          },
+          "isFeatured": {
+            "type": "boolean"
+          }
+        }
+      },
+      "BrandsPublicResponse": {
+        "type": "object",
+        "x-evidence": "observed-dogfood-newman-2026-12-13 (ojo: total, no totalCount como smart-search)",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "total": {
+            "type": "integer"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "pageSize": {
+            "type": "integer"
+          }
+        }
       },
       "Category": {
         "type": "object",

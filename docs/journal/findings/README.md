@@ -20,5 +20,6 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 13 | `13-arquitectura-backend-y-ofertas.md` | Veredicto: frontend feature-first (no hexagonal) + backend monolito modular Express/Azure (hexagonal interno indeterminable); disección del Sistema de Ofertas (modelo, estados, flujo, lenguaje de compraventa) |
 | 14 | `14-wasi-crm-comunicacion.md` | WASI: la APK no habla con el CRM (`wasi`=0 en el binario); el backend importa server-to-server con `id_company`/`wasi_token` de la agencia hacia registros `IMP-*` |
 | 15 | `15-api-schema-openapi-docusaurus.md` | Schema completo reconstruido (`website/openapi.json`, 117 operaciones con `x-evidence`) renderizado estilo Holocron con docusaurus-openapi-docs (build estático OK) |
+| 16 | `16-dogfood-api-testing.md` | Dogfood con subagentes herdr (Playwright/Newman/Dart-Dio): catálogos y PropertyAd verificados en vivo (13+29+7 PASS), forma real de smart-search/brands y 401 volcados al spec; resto sigue sin verificar |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.

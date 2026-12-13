@@ -1,0 +1,484 @@
+{
+  "info": {
+    "_postman_id": "cccbr-public-newman-0001",
+    "name": "cccbr-public",
+    "description": "Coleccion publica CCCBR para Newman (solo GET de lectura, sin credenciales). Generada desde website/openapi.json segun packet labs/api-testing/packets/newman.md",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Catálogos públicos",
+      "item": [
+        {
+          "name": "GET Category/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/Category/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["Category", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array', () => pm.expect(body).to.be.an('array'));",
+                  "pm.test('existe id 23 (id o id_Category)', () => {",
+                  "  const found = body.some(i => i && (i.id === 23 || i.id_Category === 23 || String(i.id) === '23' || String(i.id_Category) === '23'));",
+                  "  console.log('Category count=' + body.length + ' firstKeys=' + JSON.stringify(Object.keys(body[0] || {})) + ' found23=' + found + ' sample=' + JSON.stringify(body.slice(0, 2)));",
+                  "  pm.expect(found).to.be.true;",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET Amenity/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/Amenity/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["Amenity", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array no vacio', () => { pm.expect(body).to.be.an('array'); pm.expect(body.length).to.be.above(0); });",
+                  "console.log('Amenity count=' + (Array.isArray(body) ? body.length : 'n/a') + ' firstKeys=' + JSON.stringify(Array.isArray(body) && body[0] ? Object.keys(body[0]) : []) + ' sample=' + JSON.stringify(Array.isArray(body) ? body.slice(0, 2) : body));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET LandUse/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/LandUse/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["LandUse", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array no vacio', () => { pm.expect(body).to.be.an('array'); pm.expect(body.length).to.be.above(0); });",
+                  "console.log('LandUse count=' + (Array.isArray(body) ? body.length : 'n/a') + ' firstKeys=' + JSON.stringify(Array.isArray(body) && body[0] ? Object.keys(body[0]) : []) + ' sample=' + JSON.stringify(Array.isArray(body) ? body.slice(0, 2) : body));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET Mode/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/Mode/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["Mode", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array', () => pm.expect(body).to.be.an('array'));",
+                  "pm.test('contiene Alquiler', () => {",
+                  "  const has = body.some(i => i && Object.values(i).some(v => v === 'Alquiler'));",
+                  "  console.log('Mode count=' + body.length + ' body=' + JSON.stringify(body));",
+                  "  pm.expect(has).to.be.true;",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET Service/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/Service/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["Service", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array no vacio', () => { pm.expect(body).to.be.an('array'); pm.expect(body.length).to.be.above(0); });",
+                  "console.log('Service count=' + (Array.isArray(body) ? body.length : 'n/a') + ' firstKeys=' + JSON.stringify(Array.isArray(body) && body[0] ? Object.keys(body[0]) : []) + ' sample=' + JSON.stringify(Array.isArray(body) ? body.slice(0, 2) : body));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET PropertyStatus/get-all",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/PropertyStatus/get-all",
+              "host": ["{{baseUrl}}"],
+              "path": ["PropertyStatus", "get-all"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es array no vacio', () => { pm.expect(body).to.be.an('array'); pm.expect(body.length).to.be.above(0); });",
+                  "console.log('PropertyStatus count=' + (Array.isArray(body) ? body.length : 'n/a') + ' firstKeys=' + JSON.stringify(Array.isArray(body) && body[0] ? Object.keys(body[0]) : []) + ' sample=' + JSON.stringify(Array.isArray(body) ? body.slice(0, 2) : body));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET exchange-rate/current",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/exchange-rate/current",
+              "host": ["{{baseUrl}}"],
+              "path": ["exchange-rate", "current"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "const target = (body && typeof body === 'object' && body.buyRate !== undefined) ? body : ((body && (body.data || body.exchangeRate)) || body);",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('buyRate y sellRate numericos', () => {",
+                  "  console.log('ExchangeRate topKeys=' + JSON.stringify(body && typeof body === 'object' ? Object.keys(body) : body) + ' body=' + JSON.stringify(body));",
+                  "  pm.expect(target).to.be.an('object');",
+                  "  pm.expect(target.buyRate).to.be.a('number');",
+                  "  pm.expect(target.sellRate).to.be.a('number');",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET location/provinces",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/location/provinces",
+              "host": ["{{baseUrl}}"],
+              "path": ["location", "provinces"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "const arr = Array.isArray(body) ? body : ((body && (body.provinces || body.data)) || []);",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('7 provincias', () => {",
+                  "  console.log('Provinces topKeys=' + JSON.stringify(Array.isArray(body) ? 'array' : Object.keys(body || {})) + ' count=' + arr.length + ' names=' + JSON.stringify(arr.map(p => p && (p.name || p.province))));",
+                  "  pm.expect(arr).to.be.an('array');",
+                  "  pm.expect(arr.length).to.eql(7);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PropertyAd web",
+      "item": [
+        {
+          "name": "GET PropertyAd/catalog-counts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/PropertyAd/catalog-counts",
+              "host": ["{{baseUrl}}"],
+              "path": ["PropertyAd", "catalog-counts"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('body es objeto con claves conocidas', () => {",
+                  "  const keys = body && typeof body === 'object' && !Array.isArray(body) ? Object.keys(body) : [];",
+                  "  console.log('CatalogCounts topKeys=' + JSON.stringify(keys) + ' body=' + JSON.stringify(body));",
+                  "  pm.expect(body).to.be.an('object');",
+                  "  pm.expect(keys).to.not.be.empty;",
+                  "  pm.expect(keys.some(k => ['all', 'featured', 'new', 'promotion'].includes(k))).to.be.true;",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET PropertyAd/active/categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/PropertyAd/active/categories?brandIds=1&province=Heredia&typeOperation=Alquiler",
+              "host": ["{{baseUrl}}"],
+              "path": ["PropertyAd", "active", "categories"],
+              "query": [
+                { "key": "brandIds", "value": "1" },
+                { "key": "province", "value": "Heredia" },
+                { "key": "typeOperation", "value": "Alquiler" }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "const counts = (body && body.counts) ? body.counts : body;",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('counts[\"23\"] >= 1', () => {",
+                  "  const v = counts ? counts['23'] : undefined;",
+                  "  console.log('ActiveCategories topKeys=' + JSON.stringify(body && typeof body === 'object' ? Object.keys(body) : body) + ' counts23=' + v + ' counts=' + JSON.stringify(counts) + ' body=' + JSON.stringify(body).slice(0, 800));",
+                  "  pm.expect(v).to.be.a('number');",
+                  "  pm.expect(v).to.be.at.least(1);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET PropertyAd/smart-search",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/PropertyAd/smart-search?page=1&pageSize=15&sortBy=price-low&typeOperation=Alquiler&categoryIds=23&brandIds=1&province=Heredia",
+              "host": ["{{baseUrl}}"],
+              "path": ["PropertyAd", "smart-search"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "pageSize", "value": "15" },
+                { "key": "sortBy", "value": "price-low" },
+                { "key": "typeOperation", "value": "Alquiler" },
+                { "key": "categoryIds", "value": "23" },
+                { "key": "brandIds", "value": "1" },
+                { "key": "province", "value": "Heredia" }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "const items = Array.isArray(body) ? body : (body ? (body.items || body.results || body.properties || body.ads || body.list || (Array.isArray(body.data) ? body.data : null)) : null);",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('forma top-level registrada con items identificables', () => {",
+                  "  const topKeys = Array.isArray(body) ? ['<array>'] : Object.keys(body || {});",
+                  "  const types = {};",
+                  "  if (body && typeof body === 'object' && !Array.isArray(body)) { Object.keys(body).forEach(k => { types[k] = Array.isArray(body[k]) ? 'array[' + body[k].length + ']' : typeof body[k]; }); }",
+                  "  console.log('SmartSearch topKeys=' + JSON.stringify(topKeys) + ' types=' + JSON.stringify(types) + ' itemsCount=' + (Array.isArray(items) ? items.length : 'n/a') + ' firstItemKeys=' + JSON.stringify(Array.isArray(items) && items[0] ? Object.keys(items[0]) : []) + ' bodyPrefix=' + JSON.stringify(body).slice(0, 1200));",
+                  "  pm.expect(body).to.not.be.null;",
+                  "  pm.expect(items).to.be.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET brands/public",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brands/public?page=1&pageSize=100",
+              "host": ["{{baseUrl}}"],
+              "path": ["brands", "public"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "pageSize", "value": "100" }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "let body = null;",
+                  "try { body = pm.response.json(); } catch (e) { body = null; }",
+                  "const items = Array.isArray(body) ? body : (body ? (body.items || body.brands || body.results || (Array.isArray(body.data) ? body.data : null)) : null);",
+                  "pm.test('status 200', () => pm.response.to.have.status(200));",
+                  "pm.test('claves registradas e items identificables', () => {",
+                  "  const topKeys = Array.isArray(body) ? ['<array>'] : Object.keys(body || {});",
+                  "  console.log('BrandsPublic topKeys=' + JSON.stringify(topKeys) + ' itemsCount=' + (Array.isArray(items) ? items.length : 'n/a') + ' types=' + JSON.stringify((body && !Array.isArray(body)) ? Object.fromEntries(Object.entries(body).map(([k, v]) => [k, Array.isArray(v) ? 'array[' + v.length + ']' : typeof v])) : {}) + ' bodyPrefix=' + JSON.stringify(body).slice(0, 1000));",
+                  "  pm.expect(body).to.not.be.null;",
+                  "  if (!Array.isArray(body)) { pm.expect(body).to.be.an('object'); }",
+                  "});"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Auth requerida (esperado 401/403)",
+      "item": [
+        {
+          "name": "GET brokers/me (esperado 401/403)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brokers/me",
+              "host": ["{{baseUrl}}"],
+              "path": ["brokers", "me"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status en {401,403} (FAIL si 200)', () => {",
+                  "  console.log('Auth brokers/me status=' + pm.response.code + ' body=' + pm.response.text().slice(0, 500));",
+                  "  pm.expect(pm.response.code).to.be.oneOf([401, 403]);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET users/me (esperado 401/403)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/users/me",
+              "host": ["{{baseUrl}}"],
+              "path": ["users", "me"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status en {401,403} (FAIL si 200)', () => {",
+                  "  console.log('Auth users/me status=' + pm.response.code + ' body=' + pm.response.text().slice(0, 500));",
+                  "  pm.expect(pm.response.code).to.be.oneOf([401, 403]);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GET crm/deals (esperado 401/403)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/crm/deals",
+              "host": ["{{baseUrl}}"],
+              "path": ["crm", "deals"]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status en {401,403} (FAIL si 200)', () => {",
+                  "  console.log('Auth crm/deals status=' + pm.response.code + ' body=' + pm.response.text().slice(0, 500));",
+                  "  pm.expect(pm.response.code).to.be.oneOf([401, 403]);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+00:00 +0: loading test/api_dogfood_test.dart
+00:00 +0: test/api_dogfood_test.dart: (setUpAll)
+00:00 +0: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 1 GET /Category/get-all -> 200, 59 y Apartamento id 23
+[1] status=200 dataType=List<dynamic>
+[1] preview=[{"id_Category":23,"name":"Apartamento","isActive":true},{"id_Category":63,"name":"Bar - Restaurante","isActive":true},{"id_Category":76,"name":"Bodega","isActive":true},{"id_Category":30,"name":"Bodega Comercial","isActive":true},{"id_Category":31,"name":"Bodega Independiente","isActive":true},{"id_Category":32,"name":"Bodega Industrial (Nave)","isActive":true},{"id_Category":89,"name":"Cabañas","isActive":true},{"id_Category":69,"name":"Casa de Lujo","isActive":true},{"id_Category":33,"name":"Casa de Playa","isActive":true},{"id_Category":27,"name":"Casa en Condominio","isActive":true},{"id_...[truncado len=3597]
+[1] length=59
+[1] mapeadas=59 primera=CategoryOption(id_Category: 23, name: Apartamento, isActive: true)
+[1] id_Category==23 -> [CategoryOption(id_Category: 23, name: Apartamento, isActive: true)]
+00:00 +1: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 2 GET /Mode/get-all -> descripciones contienen Venta y Alquiler
+[2] status=200 data=[{"id_Mode":1,"description":"Venta"},{"id_Mode":2,"description":"Alquiler"}]
+[2] claves item0=[id_Mode, description]
+[2] descriptions=[Venta, Alquiler]
+00:00 +2: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 3 GET /exchange-rate/current -> buyRate/sellRate > 0
+[3] status=200 data={"id":74,"date":"2026-12-13","buyRate":439.93,"sellRate":445.67,"createdAt":"2026-12-13T06:00:02.216Z"}
+[3] claves=[id, date, buyRate, sellRate, createdAt]
+[3] buyRate=439.93 sellRate=445.67 date=2026-12-13 id=74
+00:00 +3: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 4 GET /PropertyAd/active/categories -> counts["23"] >= 1
+[4] status=200 data={"total":107,"counts":{"23":11,"24":13,"29":53,"71":1,"74":1,"76":8,"77":20}}
+[4] claves=[total, counts] total=107 counts={23: 11, 24: 13, 29: 53, 71: 1, 74: 1, 76: 8, 77: 20}
+[4] counts["23"]=11 (total=107)
+00:00 +4: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 5 GET /PropertyAd/smart-search -> 200 (descubrimiento)
+[5] status=200 dataType=_Map<String, dynamic>
+[5] clavesTopLevel=[items, totalCount, currentPage, pageSize, totalPages, hasZoneResults, locationName, fallback, alsoLike]
+[5] items: List len=11
+[5] totalCount: int = 11
+[5] currentPage: int = 1
+[5] pageSize: int = 15
+[5] totalPages: int = 1
+[5] hasZoneResults: bool = true
+[5] locationName: String = Heredia
+[5] fallback: Null = null
+[5] alsoLike: Map claves=[items, totalCount]
+[5] items[key=items] count=11 totalCount=11
+[5] item0 claves=[id, brokerExternalId, visibility, property, status, createdDate, updatedDate, expirationDate, reactivatedDate, publishedDateIso, expirationDateIso, isExpired, isDeleted, canBeReactivated, expiredDate, permanentDeletionDate, deletedDate, deletionReason, daysRemaining, isFeatured]
+00:01 +5: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 6 GET /brokers/me sin token -> DioException 401/403 (200 = FAIL seguridad)
+[6] DioException type=DioExceptionType.badResponse status=401 data={"message":"Unauthorized","statusCode":401} message=This exception was thrown because the response has a status code of 401 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 401 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+
+00:01 +6: test/api_dogfood_test.dart: CCCBR API dogfood (Dart/Dio) 7 GET /ruta-no-existe-dogfood -> 404 {message,statusCode}
+[7] DioException type=DioExceptionType.badResponse status=404 data={"message":"Cannot GET /api/ruta-no-existe-dogfood","error":"Not Found","statusCode":404}
+[7] statusFinal=404 body={"message":"Cannot GET /api/ruta-no-existe-dogfood","error":"Not Found","statusCode":404}
+[7] clavesBody=[message, error, statusCode] message=Cannot GET /api/ruta-no-existe-dogfood statusCode=404 error=Not Found
+00:01 +7: test/api_dogfood_test.dart: (tearDownAll)
+00:01 +7: All tests passed!

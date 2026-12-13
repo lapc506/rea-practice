@@ -1,0 +1,48 @@
+Playwright APIRequestContext dogfood
+baseURL: https://cccbr-prod-api.azurewebsites.net/api
+startedAt: 2026-12-13T21:19:49.919Z
+node: v24.24.0
+
+[PASS] #1 1-Category GET /Category/get-all
+       expected: 200, array len 59, contiene {id_Category:23, name:Apartamento}
+       real:     status=200 | array=true len=59 apartamento23={"id_Category":23,"name":"Apartamento","isActive":true} itemId23={"id_Category":23,"name":"Apartamento","isActive":true} firstItem={"id_Category":23,"name":"Apartamento","isActive":true} | bodyType=array
+[PASS] #2 2a-Amenity GET /Amenity/get-all
+       expected: 200, array len 9
+       real:     status=200 | array=true len=9 names=["Cine","Coworking","Fogata","Gimnasio","Piscina","Ranchos","Sala de estimulación temprana","Sala de juegos","Terraza"] firstItem={"id":5,"name":"Cine","isActive":true}
+[PASS] #2 2b-LandUse GET /LandUse/get-all
+       expected: 200, array len 18
+       real:     status=200 | array=true len=18 names=["Agrícola","Comercial","Finca Ganadera","Industrial","Mixto (Residencial / Comercial)","No hay","Playa","Residencial","Residencial. Alta Densidad","Residencial. Baja Densidad","Residencial. Media Densidad","uso mixto","Zona Agrícola","Zona Comercial","Zona Industrial","Zona Marítimo - Terrestre","Zona Mixta (Comercial - Residencial)","Zona Turística"] firstItem={"id":18,"name":"Agrícola","isActive":true}
+[PASS] #2 2c-Service GET /Service/get-all
+       expected: 200, array len 6
+       real:     status=200 | array=true len=6 names=["Agua por Pozo Perforado","Agua Potable","Cable TV","Energía Eléctrica","Internet por Cable","Internet Satelital"] firstItem={"id":7,"name":"Agua por Pozo Perforado","isActive":true}
+[PASS] #2 2d-PropertyStatus GET /PropertyStatus/get-all
+       expected: 200, array len 6
+       real:     status=200 | array=true len=6 names=["Alquiler","Amoblado Full (100%)","Inmueble Nuevo","Inmueble Usado","Semi amoblado","Sin amoblar"] firstItem={"id":1,"name":"Alquiler","isActive":true}
+[PASS] #3 3-Mode GET /Mode/get-all
+       expected: 200 (implicito), contiene Venta y Alquiler
+       real:     status=200 | array=true len=2 hasVenta=true hasAlquiler=true body=[{"id_Mode":1,"description":"Venta"},{"id_Mode":2,"description":"Alquiler"}]
+[PASS] #4 4-ExchangeRate GET /exchange-rate/current
+       expected: 200, buyRate/sellRate numericos > 0
+       real:     status=200 | buyRate=439.93 sellRate=445.67 body={"id":74,"date":"2026-12-13","buyRate":439.93,"sellRate":445.67,"createdAt":"2026-12-13T06:00:02.216Z"}
+[PASS] #5 5-Provinces GET /location/provinces
+       expected: 200, 7 provincias, una Heredia con cantones no vacio
+       real:     status=200 | array=true len=7 names=["San José","Alajuela","Cartago","Heredia","Guanacaste","Puntarenas","Limón"] herediaKeys=name,cantons herediaCantons=10 herediaFirstCanton={"name":"Heredia","districts":["Heredia","Mercedes","San Francisco","Ulloa","Varablanca"]}
+[PASS] #6 6-CatalogCounts GET /PropertyAd/catalog-counts
+       expected: 200, claves all/featured/new/promotion numericas
+       real:     status=200 | all=5897 featured=10 new=2385 promotion=11 body={"all":5897,"featured":10,"new":2385,"promotion":11}
+[PASS] #7 7-ActiveCategories GET /PropertyAd/active/categories?brandIds=1&province=Heredia&typeOperation=Alquiler
+       expected: 200, counts["23"] presente >= 1
+       real:     status=200 | total=107 counts keys=7 counts["23"]=11 body={"total":107,"counts":{"23":11,"24":13,"29":53,"71":1,"74":1,"76":8,"77":20}}
+[PASS] #8 8-SmartSearch GET /PropertyAd/smart-search?page=1&pageSize=15&sortBy=price-low&typeOperation=Alquiler&categoryIds=23&brandIds=1&province=Heredia
+       expected: 200; registrar claves top-level y cantidad de items (sin asumir esquema)
+       real:     status=200 | topLevelKeys=[items, totalCount, currentPage, pageSize, totalPages, hasZoneResults, locationName, fallback, alsoLike] itemCount=11 arrayFields={"items":11,"alsoLike":"<objeto keys=items,totalCount>","alsoLike.items":8} scalarFields={"totalCount":11,"currentPage":1,"pageSize":15,"totalPages":1,"hasZoneResults":true,"locationName":"Heredia","fallback":null} firstItemKeys=id,brokerExternalId,visibility,property,status,createdDate,updatedDate,expirationDate,reactivatedDate,publishedDateIso,expirationDateIso,isExpired,isDeleted,canBeReactivated,expiredDate,permanentDeletionDate,deletedDate,deletionReason,daysRemaining,isFeatured firstItem={"id":461,"brokerExternalId":155,"visibility":null,"property":{"id_Property":468,"code":"IMP-468-26","title":"ALQUILER DE APARTAMENTO, HEREDIA, SAN FRANCISCO","descriptionExcerpt":"ALQUILER DE APARTAMENTO, HEREDIA, SAN FRANCISCO Precio: ₡255.000 Mide: 45 m² DESCRIPCIÓN GENERAL: 1 dormitorio 1 baño Sala - cocina integrados Área de lavandería DESCRIPCIÓN DETALLADA: apartamento en primer nivel, ubicado a 200 metros de…","price":498,"salePriceNoFormatted":null,"rentPriceNoFormatted":498,"shortPrice":"USD 498","salePrice":null,"rentPrice":"$498.00","previousShortPrice":"","previousSalePrice":null,"...[truncado, 4163 chars] bodyPreview={"items":[{"id":461,"brokerExternalId":155,"visibility":null,"property":{"id_Property":468,"code":"IMP-468-26","title":"ALQUILER DE APARTAMENTO, HEREDIA, SAN FRANCISCO","descriptionExcerpt":"ALQUILER DE APARTAMENTO, HEREDIA, SAN FRANCISCO Precio: ₡255.000 Mide: 45 m² DESCRIPCIÓN GENERAL: 1 dormitorio 1 baño Sala - cocina integrados Área de lavandería DESCRIPCIÓN DETALLADA: apartamento en primer nivel, ubicado a 200 metros de…","price":498,"salePriceNoFormatted":null,"rentPriceNoFormatted":498,"shortPrice":"USD 498","salePrice":null,"rentPrice":"$498.00","previousShortPrice":"","previousSalePrice":null,"previousRentPrice":null,"propertyType":"Apartamento","currency":"USD","address_Description":null,"county":"Heredia Central","district":"San Francisco","province":"Heredia","zone":null,"garag...[truncado, 80827 chars]
+[PASS] #9 9-BrokersMeNoToken GET /brokers/me
+       expected: 401 o 403 sin token (FAIL si 200)
+       real:     status=401 | body={"message":"Unauthorized","statusCode":401}
+[PASS] #10 10-NotFound GET /ruta-no-existe-dogfood
+       expected: 404 con forma {message, statusCode}
+       real:     status=404 | body={"message":"Cannot GET /api/ruta-no-existe-dogfood","error":"Not Found","statusCode":404}
+
+SUMMARY total=13 pass=13 fail=0 (10 checks numerados; #2 desglosado en 4 aserciones = 13 aserciones)
+finishedAt: 2026-12-13T21:19:51.632Z
+results.json escrito junto a api-check.mjs

@@ -1,0 +1,13 @@
+{
+  "name": "cccbr-api-testing-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dogfood API testing con Playwright APIRequestContext (playwright-core) contra la API publica de CCCBR. Solo GET de lectura, sin credenciales.",
+  "scripts": {
+    "check": "node api-check.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

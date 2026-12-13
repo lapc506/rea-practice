@@ -1,0 +1,229 @@
+(node:107862) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+newman
+
+cccbr-public
+
+❏ Catálogos públicos
+↳ GET Category/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/Category/get-all [200 OK, 4.21kB, 339ms]
+  ✓  status 200
+  ✓  body es array
+  ┌
+  │ 'Category count=59 firstKeys=["id_Category","name","is
+  │ Active"] found23=true sample=[{"id_Category":23,"name"
+  │ :"Apartamento","isActive":true},{"id_Category":63,"nam
+  │ e":"Bar - Restaurante","isActive":true}]'
+  └
+  ✓  existe id 23 (id o id_Category)
+
+↳ GET Amenity/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/Amenity/get-all [200 OK, 684B, 86ms]
+  ✓  status 200
+  ✓  body es array no vacio
+  ┌
+  │ 'Amenity count=9 firstKeys=["id","name","isActive"] sa
+  │ mple=[{"id":5,"name":"Cine","isActive":true},{"id":6,"
+  │ name":"Coworking","isActive":true}]'
+  └
+
+↳ GET LandUse/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/LandUse/get-all [200 OK, 1.22kB, 86ms]
+  ✓  status 200
+  ✓  body es array no vacio
+  ┌
+  │ 'LandUse count=18 firstKeys=["id","name","isActive"] s
+  │ ample=[{"id":18,"name":"Agrícola","isActive":true},{"i
+  │ d":16,"name":"Comercial","isActive":true}]'
+  └
+
+↳ GET Mode/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/Mode/get-all [200 OK, 350B, 86ms]
+  ✓  status 200
+  ✓  body es array
+  ┌
+  │ 'Mode count=2 body=[{"id_Mode":1,"description":"Venta"
+  │ },{"id_Mode":2,"description":"Alquiler"}]'
+  └
+  ✓  contiene Alquiler
+
+↳ GET Service/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/Service/get-all [200 OK, 585B, 86ms]
+  ✓  status 200
+  ✓  body es array no vacio
+  ┌
+  │ 'Service count=6 firstKeys=["id","name","isActive"] sa
+  │ mple=[{"id":7,"name":"Agua por Pozo Perforado","isActi
+  │ ve":true},{"id":1,"name":"Agua Potable","isActive":tru
+  │ e}]'
+  └
+
+↳ GET PropertyStatus/get-all
+  GET https://cccbr-prod-api.azurewebsites.net/api/PropertyStatus/get-all [200 OK, 567B, 84ms]
+  ✓  status 200
+  ✓  body es array no vacio
+  ┌
+  │ 'PropertyStatus count=6 firstKeys=["id","name","isActi
+  │ ve"] sample=[{"id":1,"name":"Alquiler","isActive":true
+  │ },{"id":4,"name":"Amoblado Full (100%)","isActive":tru
+  │ e}]'
+  └
+
+↳ GET exchange-rate/current
+  GET https://cccbr-prod-api.azurewebsites.net/api/exchange-rate/current [200 OK, 378B, 84ms]
+  ✓  status 200
+  ┌
+  │ 'ExchangeRate topKeys=["id","date","buyRate","sellRate
+  │ ","createdAt"] body={"id":74,"date":"2026-12-13","buyR
+  │ ate":439.93,"sellRate":445.67,"createdAt":"2026-12-13T
+  │ 06:00:02.216Z"}'
+  └
+  ✓  buyRate y sellRate numericos
+
+↳ GET location/provinces
+  GET https://cccbr-prod-api.azurewebsites.net/api/location/provinces [200 OK, 9.39kB, 82ms]
+  ✓  status 200
+  ┌
+  │ 'Provinces topKeys="array" count=7 names=["San José","
+  │ Alajuela","Cartago","Heredia","Guanacaste","Puntarenas
+  │ ","Limón"]'
+  └
+  ✓  7 provincias
+
+❏ PropertyAd web
+↳ GET PropertyAd/catalog-counts
+  GET https://cccbr-prod-api.azurewebsites.net/api/PropertyAd/catalog-counts [200 OK, 326B, 122ms]
+  ✓  status 200
+  ┌
+  │ 'CatalogCounts topKeys=["all","featured","new","promot
+  │ ion"] body={"all":5897,"featured":10,"new":2385,"promo
+  │ tion":11}'
+  └
+  ✓  body es objeto con claves conocidas
+
+↳ GET PropertyAd/active/categories
+  GET https://cccbr-prod-api.azurewebsites.net/api/PropertyAd/active/categories?brandIds=1&province=Heredia&typeOperation=Alquiler [200 OK, 351B, 125ms]
+  ✓  status 200
+  ┌
+  │ 'ActiveCategories topKeys=["total","counts"] counts23=
+  │ 11 counts={"23":11,"24":13,"29":53,"71":1,"74":1,"76":
+  │ 8,"77":20} body={"total":107,"counts":{"23":11,"24":13
+  │ ,"29":53,"71":1,"74":1,"76":8,"77":20}}'
+  └
+  ✓  counts["23"] >= 1
+
+↳ GET PropertyAd/smart-search
+  GET https://cccbr-prod-api.azurewebsites.net/api/PropertyAd/smart-search?page=1&pageSize=15&sortBy=price-low&typeOperation=Alquiler&categoryIds=23&brandIds=1&province=Heredia [200 OK, 81.55kB, 392ms]
+  ✓  status 200
+  ┌
+  │ 'SmartSearch topKeys=["items","totalCount","currentPag
+  │ e","pageSize","totalPages","hasZoneResults","locationN
+  │ ame","fallback","alsoLike"] types={"items":"array[11]"
+  │ ,"totalCount":"number","currentPage":"number","pageSiz
+  │ e":"number","totalPages":"number","hasZoneResults":"bo
+  │ olean","locationName":"string","fallback":"object","al
+  │ soLike":"object"} itemsCount=11 firstItemKeys=["id","b
+  │ rokerExternalId","visibility","property","status","cre
+  │ atedDate","updatedDate","expirationDate","reactivatedD
+  │ ate","publishedDateIso","expirationDateIso","isExpired
+  │ ","isDeleted","canBeReactivated","expiredDate","perman
+  │ entDeletionDate","deletedDate","deletionReason","daysR
+  │ emaining","isFeatured"] bodyPrefix={"items":[{"id":461
+  │ ,"brokerExternalId":155,"visibility":null,"property":{
+  │ "id_Property":468,"code":"IMP-468-26","title":"ALQUILE
+  │ R DE APARTAMENTO, HEREDIA, SAN FRANCISCO","description
+  │ Excerpt":"ALQUILER DE APARTAMENTO, HEREDIA, SAN FRANCI
+  │ SCO Precio: ₡255.000 Mide: 45 m² DESCRIPCIÓN GENERAL: 
+  │ 1 dormitorio 1 baño Sala - cocina integrados Área de l
+  │ avandería DESCRIPCIÓN DETALLADA: apartamento en primer
+  │  nivel, ubicado a 200 metros de…","price":498,"salePri
+  │ ceNoFormatted":null,"rentPriceNoFormatted":498,"shortP
+  │ rice":"USD 498","salePrice":null,"rentPrice":"$498.00"
+  │ ,"previousShortPrice":"","previousSalePrice":null,"pre
+  │ viousRentPrice":null,"propertyType":"Apartamento","cur
+  │ rency":"USD","address_Description":null,"county":"Here
+  │ dia Central","district":"San Francisco","province":"He
+  │ redia","zone":null,"garages":null,"modeDescription":"A
+  │ lquiler","importSource":"CCCBR","isWasiAlly":null,"use
+  │ rFullName":"Hellen Cordero Mora","brokerProfilePhoto":
+  │ "https://cccbr-prod-api.azurewebsites.net/api/storage/
+  │ imported/camara/users/11034/0f2510a4f2bbb640929ace67db
+  │ 0674f4.jpg","numeroAsociado":"155","videoUrl":null,"fe
+  │ aturedImageUrl":"https://cccbr-prod-api.azurewebsites.
+  │ net/api/storage/imported/camara/properties/468/'
+  └
+  ✓  forma top-level registrada con items identificables
+
+↳ GET brands/public
+  GET https://cccbr-prod-api.azurewebsites.net/api/brands/public?page=1&pageSize=100 [200 OK, 3.88kB, 121ms]
+  ✓  status 200
+  ┌
+  │ 'BrandsPublic topKeys=["items","total","page","pageSiz
+  │ e"] itemsCount=4 types={"items":"array[4]","total":"nu
+  │ mber","page":"number","pageSize":"number"} bodyPrefix=
+  │ {"items":[{"id":1,"name":"HELCOR Real Estate","slug":"
+  │ helcor-real-estate","description":"HELCOR es una empre
+  │ sa costarricense especializada en asesoría inmobiliari
+  │ a y legal, con trayectoria desde 2004. Brindamos servi
+  │ cios de compraventa, alquiler, administración de propi
+  │ edades, asesoría de inversión inmobiliaria, estructura
+  │ ción de financiamiento, servicios de escrow y acompaña
+  │ miento legal, ofreciendo una atención integral y perso
+  │ nalizada a nuestros clientes nacionales e internaciona
+  │ les.\\n\\nNos distinguimos por nuestra experiencia, pr
+  │ ofesionalismo, conocimiento del mercado y una visión g
+  │ lobal, conectando oportunidades inmobiliarias en Costa
+  │  Rica con inversionistas y clientes de diferentes part
+  │ es del mundo. Nuestro compromiso es brindar confianza,
+  │  respaldo y soluciones estratégicas en cada proceso in
+  │ mobiliario.","logoUrl":"https://cccbr-prod-api.azurewe
+  │ bsites.net/api/storage/brands/1/logo/e9058b3b-4a10-4cd
+  │ 1-b61b-086ca2d7ec5c.png","coverUrl":"https://cccbr-pro
+  │ d-api.azurewebsites.net/api/st'
+  └
+  ✓  claves registradas e items identificables
+
+❏ Auth requerida (esperado 401/403)
+↳ GET brokers/me (esperado 401/403)
+  GET https://cccbr-prod-api.azurewebsites.net/api/brokers/me [401 Unauthorized, 327B, 81ms]
+  ┌
+  │ 'Auth brokers/me status=401 body={"message":"Unauthori
+  │ zed","statusCode":401}'
+  └
+  ✓  status en {401,403} (FAIL si 200)
+
+↳ GET users/me (esperado 401/403)
+  GET https://cccbr-prod-api.azurewebsites.net/api/users/me [401 Unauthorized, 327B, 98ms]
+  ┌
+  │ 'Auth users/me status=401 body={"message":"Unauthorize
+  │ d","statusCode":401}'
+  └
+  ✓  status en {401,403} (FAIL si 200)
+
+↳ GET crm/deals (esperado 401/403)
+  GET https://cccbr-prod-api.azurewebsites.net/api/crm/deals [401 Unauthorized, 327B, 80ms]
+  ┌
+  │ 'Auth crm/deals status=401 body={"message":"Unauthoriz
+  │ ed","statusCode":401}'
+  └
+  ✓  status en {401,403} (FAIL si 200)
+
+┌─────────────────────────┬────────────────────┬───────────────────┐
+│                         │           executed │            failed │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              iterations │                  1 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│                requests │                 15 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│            test-scripts │                 15 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│      prerequest-scripts │                  0 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              assertions │                 29 │                 0 │
+├─────────────────────────┴────────────────────┴───────────────────┤
+│ total run duration: 2.1s                                         │
+├──────────────────────────────────────────────────────────────────┤
+│ total data received: 99.98kB (approx)                            │
+├──────────────────────────────────────────────────────────────────┤
+│ average response time: 130ms [min: 80ms, max: 392ms, s.d.: 94ms] │
+└──────────────────────────────────────────────────────────────────┘

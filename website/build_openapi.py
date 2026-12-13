@@ -17,7 +17,12 @@ def op(tag, summary, evidence, params=None, body=None, response=None, security=N
     if params: o["parameters"] = params
     if body is not None:
         o["requestBody"] = {"required": True, "content": {"application/json": {"schema": body}}}
-    o["responses"] = {"200": resp(response or {"type": "object", "additionalProperties": True}), "400": resp(ref("ErrorResp"), "Error de validacion"), "404": resp(ref("ErrorResp"), "No encontrado")}
+    responses = {"200": resp(response or {"type": "object", "additionalProperties": True})}
+    if security:
+        responses["401"] = resp(ref("UnauthorizedResp"), "Unauthorized ({" + "\"message\":\"Unauthorized\",\"statusCode\":401})")
+    responses["400"] = resp(ref("ErrorResp"), "Error de validacion")
+    responses["404"] = resp(ref("ErrorResp"), "No encontrado")
+    o["responses"] = responses
     if security is not None: o["security"] = security
     return o
 
@@ -41,12 +46,12 @@ add("get", "/location/provinces", "Catalogs", "Provincias → cantones → distr
 
 # ---------- PropertyAd (web observed) ----------
 smart_params = [q("page", "integer"), q("pageSize", "integer"), q("sortBy"), q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")]
-add("get", "/PropertyAd/smart-search", "PropertyAd", "Buscar clasificados (smart-search)", "observed-web-network-2026-12-13", params=smart_params, response={"type": "object", "additionalProperties": True, "description": "Listado paginado de anuncios (forma exacta por confirmar Fase 2)"}, security=[])
+add("get", "/PropertyAd/smart-search", "PropertyAd", "Buscar clasificados (smart-search)", "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart)", params=smart_params, response=ref("SmartSearchResponse"), security=[])
 add("get", "/PropertyAd/active/categories", "PropertyAd", "Conteos por categoría en contexto (facetas)", "observed-web-network-2026-12-13", params=[q("brandIds"), q("province"), q("typeOperation")], response=ref("ActiveCategories"), security=[])
 add("get", "/PropertyAd/catalog-counts", "PropertyAd", "Contadores de catálogo (all/featured/new/promotion)", "observed-web-network-2026-12-13", params=[q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")], response=ref("CatalogCounts"), security=[])
 add("get", "/PropertyAdLikes/summary", "PropertyAd", "Resumen de Me gusta por anuncio", "observed-web-network-2026-12-13", params=[q("adIds", desc="Repetido: adIds=1&adIds=2…")], security=[])
 add("get", "/marketplace/presence", "PropertyAd", "Presencia / última conexión de agentes", "observed-web-network-2026-12-13", params=[q("ids", desc="IDs de broker separados por coma")], security=[])
-add("get", "/brands/public", "PropertyAd", "Agencias (marcas) públicas", "observed-web-network-2026-12-13", params=[q("page", "integer"), q("pageSize", "integer")], security=[])
+add("get", "/brands/public", "PropertyAd", "Agencias (marcas) públicas", "observed-web-network + dogfood-verified-2026-12-13 (Newman)", params=[q("page", "integer"), q("pageSize", "integer")], response=ref("BrandsPublicResponse"), security=[])
 
 # ---------- PropertyAd (detected in app strings) ----------
 for path, summary in [
@@ -153,6 +158,23 @@ for a in ["session", "page-view", "event"]:
 
 schemas = {
     "ErrorResp": {"type": "object", "properties": {"message": {"type": "string", "example": "Cannot GET /api/docs"}, "error": {"type": "string", "example": "Not Found"}, "statusCode": {"type": "integer", "example": 404}}, "x-evidence": "observed-404-probe"},
+    "UnauthorizedResp": {"type": "object", "properties": {"message": {"type": "string", "example": "Unauthorized"}, "statusCode": {"type": "integer", "example": 401}}, "x-evidence": "observed-dogfood (sin campo error, a diferencia del 404)"},
+    "SmartSearchResponse": {"type": "object", "x-evidence": "observed-dogfood (Playwright+Newman+Dart, 2026-12-13)", "properties": {
+        "items": {"type": "array", "items": ref("PropertyAdItem")}, "totalCount": {"type": "integer"}, "currentPage": {"type": "integer"},
+        "pageSize": {"type": "integer"}, "totalPages": {"type": "integer"}, "hasZoneResults": {"type": "boolean"},
+        "locationName": {"type": "string"}, "fallback": {"type": "object", "nullable": True, "additionalProperties": True},
+        "alsoLike": {"type": "object", "properties": {"items": {"type": "array", "items": ref("PropertyAdItem")}, "totalCount": {"type": "integer"}}}}},
+    "PropertyAdItem": {"type": "object", "additionalProperties": True, "x-evidence": "observed-keys-dogfood-2026-12-13 (tipos de fechas/ids inferidos de nombres)", "properties": {
+        "id": {"type": "integer"}, "brokerExternalId": {"type": "string"}, "visibility": {"type": "string"},
+        "property": {"type": "object", "additionalProperties": True, "description": "Sub-objeto con id_Property y code (p. ej. IMP-468-26) observados"},
+        "status": {"type": "string"}, "createdDate": {"type": "string"}, "updatedDate": {"type": "string"},
+        "expirationDate": {"type": "string"}, "reactivatedDate": {"type": "string"}, "publishedDateIso": {"type": "string"},
+        "expirationDateIso": {"type": "string"}, "isExpired": {"type": "boolean"}, "isDeleted": {"type": "boolean"},
+        "canBeReactivated": {"type": "boolean"}, "expiredDate": {"type": "string"}, "permanentDeletionDate": {"type": "string"},
+        "deletedDate": {"type": "string"}, "deletionReason": {"type": "string"}, "daysRemaining": {"type": "integer"}, "isFeatured": {"type": "boolean"}}},
+    "BrandsPublicResponse": {"type": "object", "x-evidence": "observed-dogfood-newman-2026-12-13 (ojo: total, no totalCount como smart-search)", "properties": {
+        "items": {"type": "array", "items": {"type": "object", "additionalProperties": True, "properties": {"id": {"type": "integer"}, "name": {"type": "string"}}}},
+        "total": {"type": "integer"}, "page": {"type": "integer"}, "pageSize": {"type": "integer"}}},
     "Category": {"type": "object", "properties": {"id_Category": {"type": "integer", "example": 23}, "name": {"type": "string", "example": "Apartamento"}, "isActive": {"type": "boolean"}}, "x-evidence": "probed-public"},
     "NamedCatalog": {"type": "object", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "isActive": {"type": "boolean"}}, "x-evidence": "probed-public (Amenity/LandUse/Service/PropertyStatus)"},
     "Mode": {"type": "object", "properties": {"id_Mode": {"type": "integer"}, "description": {"type": "string", "enum": ["Venta", "Alquiler"]}}, "x-evidence": "probed-public"},
@@ -180,6 +202,45 @@ schemas = {
     "CrmDeal": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos por confirmar Fase 2"},
     "DealStage": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2"},
 }
+
+# ---------- Samples Dart estilo-app (x-codeSamples) ----------
+def _placeholder(schema):
+    if not isinstance(schema, dict):
+        return "null"
+    t = schema.get("type")
+    return {"string": "'<string>'", "integer": "0", "number": "0.0", "boolean": "true", "array": "[]", "object": "{}"}.get(t, "null")
+
+def dart_sample(method, path, o):
+    p = path
+    for prm in o.get("parameters") or []:
+        if prm.get("in") == "path":
+            p = p.replace("{" + prm["name"] + "}", f"<{prm['name']}>")
+    lines = [
+        "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)",
+        "// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.",
+        f"final response = await dio.{method}(",
+        f"  '{p}',",
+    ]
+    qparams = [pr for pr in (o.get("parameters") or []) if pr.get("in") == "query"]
+    if qparams:
+        inner = ", ".join(f"'{pr['name']}': {_placeholder(pr.get('schema', {}))}" for pr in qparams)
+        lines.append(f"  queryParameters: {{{inner}}},")
+    body_ref = ((o.get("requestBody") or {}).get("content", {}).get("application/json", {}).get("schema", {}) or {}).get("$ref", "")
+    if body_ref:
+        name = body_ref.rsplit("/", 1)[-1]
+        props = (schemas.get(name, {}).get("properties") or {})
+        if props:
+            inner = ", ".join(f"'{k}': {_placeholder(v)}" for k, v in list(props.items())[:12])
+            lines.append(f"  data: {{{inner}}},")
+        else:
+            lines.append("  data: {...},  // payload según esquema")
+    lines.append(");")
+    lines.append("print(response.data);")
+    return "\n".join(lines)
+
+for _path, _ops in paths.items():
+    for _method, _o in _ops.items():
+        _o["x-codeSamples"] = [{"lang": "dart", "label": "Dio (app)", "source": dart_sample(_method, _path, _o)}]
 
 spec = {
     "openapi": "3.0.3",

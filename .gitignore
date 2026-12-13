@@ -33,3 +33,4 @@ labs/*/node_modules/
 website/node_modules/
 website/build/
 website/.docusaurus/
+labs/api-testing/*/node_modules/
