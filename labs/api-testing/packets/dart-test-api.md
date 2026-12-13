@@ -31,7 +31,7 @@ confianza de transporte que la APK (Dio), no con Node.
    → 200; registrá claves top-level de la respuesta y cantidad de items (descubrimiento, no asumas esquema).
 6. `GET /brokers/me` sin token → debe fallar con DioException 401 o 403 (registrá el status real);
    si responde 200, eso es un FAIL de seguridad a reportar tal cual.
-7. `GET /ruta-no-existe-dogfood` → 404 con body {message, statusCode} (registrá el body real).
+7. `GET /ruta-no-existe-dogfood` → 404 con body `{message, statusCode}` (registrá el body real).
 
 ## Ejecución y entregables
 - Corré `dart test` (salida completa a `dart-test.log`).

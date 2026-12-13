@@ -22,7 +22,7 @@ al que expone CCCBR (payloads web/app ya recolectados en este repo).
    - BFS desde `https://api.wasi.co/docs/guide/` siguiendo enlaces del mismo host bajo `/docs/guide/`.
    - Por página: guardar HTML crudo en `work/wasi-docs-mirror/<slug>.html` y texto limpio
      (sin nav/script) en `<slug>.txt`; registrar en `work/wasi-docs-mirror/index.json`
-     {url, file, title, status, len, sha256}.
+     `{url, file, title, status, len, sha256}`.
    - Límite de seguridad: máx. 120 páginas, delay 0.3s entre requests, reintento x2.
    - Al finalizar, imprimir resumen: visitadas/ok/fallidas.
 2. **Análisis** (`labs/wasi-crawl/RESULTADOS.md`):
