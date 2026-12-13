@@ -31,9 +31,25 @@ const config = {
       title: "CCCBR API",
       items: [
         { to: "/docs/api/cccbr-marketplace-api-reconstruida", label: "API Reference", position: "left" },
-        { to: "/docs/api/get-category-get-all", label: "Catálogos públicos", position: "left" },
-        { to: "/docs/api/get-propertyad-smart-search", label: "PropertyAd", position: "left" },
-        { to: "/docs/api/post-auth-login", label: "Auth · Chat · CRM", position: "left" },
+        { to: "/docs/intro", label: "Docs", position: "left" },
+        { to: "/docs/arquitectura", label: "Arquitectura", position: "left" },
+        { to: "/docs/flows", label: "Flujos", position: "left" },
+        { type: "docSidebar", sidebarId: "gapSidebar", label: "Gap Analysis", position: "left" },
+        {
+          label: "Competidores",
+          position: "left",
+          items: [
+            { label: "CCCBR vs Chozi", to: "/docs/gap-analysis/competitors/chozi" },
+            { label: "CCCBR vs Lendara", to: "/docs/gap-analysis/competitors/lendara" },
+            { label: "CCCBR vs Grok Bot Directory", to: "/docs/gap-analysis/competitors/grok-bot" },
+            { label: "CCCBR vs PriceLabs", to: "/docs/gap-analysis/competitors/pricelabs" },
+            { label: "CCCBR vs Cloudbeds", to: "/docs/gap-analysis/competitors/cloudbeds" },
+            { label: "CCCBR vs Webprop", to: "/docs/gap-analysis/competitors/webprop" },
+            { label: "CCCBR vs xAmplify", to: "/docs/gap-analysis/competitors/xamplify" },
+            { label: "CCCBR vs Property PMS", to: "/docs/gap-analysis/competitors/property-pms" },
+          ],
+        },
+        { to: "/labs/", label: "Labs", position: "left" },
       ],
     },
   },
@@ -52,6 +68,18 @@ const config = {
   ],
   plugins: [
     "docusaurus-plugin-sass",
+    [
+      // Segunda instancia de docs: publica TODO labs/**/*.md del repo en /labs/**
+      // (fuente única en ../labs; sin copias en website/docs).
+      "@docusaurus/plugin-content-docs",
+      {
+        id: "labs",
+        path: "../labs",
+        routeBasePath: "labs",
+        sidebarPath: "./sidebars-labs.js",
+        exclude: ["**/node_modules/**", "**/.dart_tool/**", "**/dist/**", "**/build/**"],
+      },
+    ],
     [
       "docusaurus-plugin-openapi-docs",
       {

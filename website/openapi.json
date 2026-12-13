@@ -3,7 +3,7 @@
   "info": {
     "title": "CCCBR Marketplace API (reconstruida)",
     "version": "2026-12-13-reconstructed",
-    "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). Verificar métodos/payloads exactos en Fase 2 (SSL en claro con Frida Gadget).",
+    "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). La Fase 2 (Frida Gadget, 2026-12-13) verificó en claro el tráfico público de la app; métodos/payloads autenticados siguen por verificar.",
     "x-evidence-policy": "observed > probed > detected > inferred"
   },
   "servers": [
@@ -377,7 +377,7 @@
           "Catalogs"
         ],
         "summary": "Tipo de cambio BCCR del día",
-        "x-evidence": "probed-public-200 + observed-web",
+        "x-evidence": "probed-public-200 + observed-web + observed-app-fase2-2026-12-13",
         "operationId": "get_exchange_rate_current",
         "responses": {
           "200": {
@@ -427,7 +427,7 @@
           "Catalogs"
         ],
         "summary": "Provincias → cantones → distritos (7)",
-        "x-evidence": "probed-public-200-2026-12-13",
+        "x-evidence": "probed-public-200-2026-12-13 + observed-app-fase2-2026-12-13",
         "operationId": "get_location_provinces",
         "responses": {
           "200": {
@@ -480,7 +480,7 @@
           "PropertyAd"
         ],
         "summary": "Buscar clasificados (smart-search)",
-        "x-evidence": "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart)",
+        "x-evidence": "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart) + observed-app-fase2-2026-12-13 (Frida Gadget: query page/pageSize/province)",
         "operationId": "get_propertyad_smart_search",
         "parameters": [
           {
@@ -748,7 +748,7 @@
           "PropertyAd"
         ],
         "summary": "Resumen de Me gusta por anuncio",
-        "x-evidence": "observed-web-network-2026-12-13",
+        "x-evidence": "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13",
         "operationId": "get_propertyadlikes_summary",
         "parameters": [
           {
@@ -758,7 +758,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "Repetido: adIds=1&adIds=2…"
+            "description": "Repetido: adIds=1&adIds=2…; en app (Fase 2) observado simple: adIds=5978"
           }
         ],
         "responses": {
@@ -938,7 +938,7 @@
           "PropertyAd"
         ],
         "summary": "Destacados (Home)",
-        "x-evidence": "detected-strings-app; metodo inferido",
+        "x-evidence": "observed-app-fase2-2026-12-13 (Frida Gadget: DioMixin::fetch en claro, sin Authorization)",
         "operationId": "get_propertyad_featured",
         "responses": {
           "200": {
@@ -947,16 +947,6 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/PaginatedTotalCount"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -982,16 +972,123 @@
             }
           }
         },
-        "security": [
-          {
-            "BearerAuth": []
-          }
-        ],
+        "security": [],
         "x-codeSamples": [
           {
             "lang": "dart",
             "label": "Dio (app)",
             "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/featured',\n);\nprint(response.data);"
+          }
+        ]
+      }
+    },
+    "/PropertyAd/stats/province": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Estadísticas por provincia",
+        "x-evidence": "observed-app-fase2-2026-12-13 (Frida Gadget: GET sin query ni Authorization)",
+        "operationId": "get_propertyad_stats_province",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JsonObject"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/stats/province',\n);\nprint(response.data);"
+          }
+        ]
+      }
+    },
+    "/PropertyAd/{id}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Detalle de un anuncio",
+        "x-evidence": "observed-app-fase2-2026-12-13 (Frida Gadget: GET /PropertyAd/5978 tras abrir la ficha)",
+        "operationId": "get_propertyad_id",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Id del anuncio (ej. 5978 observado en Fase 2)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JsonObject"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/<id>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1406,70 +1503,6 @@
             "lang": "dart",
             "label": "Dio (app)",
             "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/views',\n);\nprint(response.data);"
-          }
-        ]
-      }
-    },
-    "/PropertyAd/stats/province": {
-      "get": {
-        "tags": [
-          "PropertyAd"
-        ],
-        "summary": "Estadísticas por provincia",
-        "x-evidence": "detected-strings-app; metodo inferido",
-        "operationId": "get_propertyad_stats_province",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/JsonObject"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedResp"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Error de validacion",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResp"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "No encontrado",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResp"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "BearerAuth": []
-          }
-        ],
-        "x-codeSamples": [
-          {
-            "lang": "dart",
-            "label": "Dio (app)",
-            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/stats/province',\n);\nprint(response.data);"
           }
         ]
       }
@@ -7630,8 +7663,19 @@
           "System"
         ],
         "summary": "Versión mínima / última de la app",
-        "x-evidence": "detected-strings-app; metodo inferido",
+        "x-evidence": "observed-app-fase2-2026-12-13 (Frida Gadget: GET ?os=android, sin Authorization)",
         "operationId": "get_app_version_latest",
+        "parameters": [
+          {
+            "name": "os",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Plataforma (observado: android)"
+          }
+        ],
         "responses": {
           "200": {
             "description": "OK",
@@ -7639,16 +7683,6 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/AppVersionInfo"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized ({\"message\":\"Unauthorized\",\"statusCode\":401})",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/UnauthorizedResp"
                 }
               }
             }
@@ -7674,16 +7708,12 @@
             }
           }
         },
-        "security": [
-          {
-            "BearerAuth": []
-          }
-        ],
+        "security": [],
         "x-codeSamples": [
           {
             "lang": "dart",
             "label": "Dio (app)",
-            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/app-version/latest',\n);\nprint(response.data);"
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/app-version/latest',\n  queryParameters: {'os': '<string>'},\n);\nprint(response.data);"
           }
         ]
       }
@@ -7694,7 +7724,7 @@
           "Analytics"
         ],
         "summary": "Evento analytics: session",
-        "x-evidence": "observed-web-network-2026-12-13",
+        "x-evidence": "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13 (body y headers X-CCCBR-Client/Session/Visitor capturados; valores de sesión/visitante redactados en la evidencia)",
         "operationId": "post_analytics_session",
         "requestBody": {
           "required": true,
@@ -7702,7 +7732,42 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "additionalProperties": true
+                "required": [
+                  "sessionKey",
+                  "visitorKey",
+                  "source"
+                ],
+                "properties": {
+                  "sessionKey": {
+                    "type": "string"
+                  },
+                  "visitorKey": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "example": "mobile_app"
+                  },
+                  "deviceType": {
+                    "type": "string",
+                    "example": "mobile"
+                  },
+                  "os": {
+                    "type": "string",
+                    "example": "android"
+                  },
+                  "appVersion": {
+                    "type": "string",
+                    "example": "1.1.4"
+                  },
+                  "metadata": {
+                    "type": "object",
+                    "additionalProperties": true,
+                    "example": {
+                      "build": "34"
+                    }
+                  }
+                }
               }
             }
           }
@@ -7755,7 +7820,7 @@
           "Analytics"
         ],
         "summary": "Evento analytics: page-view",
-        "x-evidence": "observed-web-network-2026-12-13",
+        "x-evidence": "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13 (body capturado; valores de sesión/visitante redactados en la evidencia)",
         "operationId": "post_analytics_page_view",
         "requestBody": {
           "required": true,
@@ -7763,7 +7828,40 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "additionalProperties": true
+                "required": [
+                  "sessionKey",
+                  "visitorKey",
+                  "source",
+                  "path"
+                ],
+                "properties": {
+                  "sessionKey": {
+                    "type": "string"
+                  },
+                  "visitorKey": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string",
+                    "example": "mobile_app"
+                  },
+                  "path": {
+                    "type": "string",
+                    "example": "/"
+                  },
+                  "title": {
+                    "type": "string",
+                    "nullable": true
+                  },
+                  "propertyAdId": {
+                    "type": "integer",
+                    "nullable": true
+                  },
+                  "propertyId": {
+                    "type": "integer",
+                    "nullable": true
+                  }
+                }
               }
             }
           }

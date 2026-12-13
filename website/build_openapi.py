@@ -43,26 +43,30 @@ for _path, _summary, _resp, _ev in [
     ("/Mode/get-all", "Listar modos de operación (Venta/Alquiler)", {"type": "array", "items": ref("Mode")}, "probed-public-200-2026-12-13"),
     ("/Service/get-all", "Listar servicios (6)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
     ("/PropertyStatus/get-all", "Listar estados de propiedad (6)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
-    ("/exchange-rate/current", "Tipo de cambio BCCR del día", ref("ExchangeRate"), "probed-public-200 + observed-web"),
-    ("/location/provinces", "Provincias → cantones → distritos (7)", {"type": "array", "items": ref("Province")}, "probed-public-200-2026-12-13"),
+    ("/exchange-rate/current", "Tipo de cambio BCCR del día", ref("ExchangeRate"), "probed-public-200 + observed-web + observed-app-fase2-2026-12-13"),
+    ("/location/provinces", "Provincias → cantones → distritos (7)", {"type": "array", "items": ref("Province")}, "probed-public-200-2026-12-13 + observed-app-fase2-2026-12-13"),
 ]:
     add("get", _path, "Catalogs", _summary, _ev, response=_resp, security=[])
 
 # ---------- PropertyAd (web observed) ----------
 smart_params = [q("page", "integer"), q("pageSize", "integer"), q("sortBy"), q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")]
-add("get", "/PropertyAd/smart-search", "PropertyAd", "Buscar clasificados (smart-search)", "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart)", params=smart_params, response=ref("SmartSearchResponse"), security=[])
+add("get", "/PropertyAd/smart-search", "PropertyAd", "Buscar clasificados (smart-search)", "observed-web-network + dogfood-verified-2026-12-13 (Playwright/Newman/Dart) + observed-app-fase2-2026-12-13 (Frida Gadget: query page/pageSize/province)", params=smart_params, response=ref("SmartSearchResponse"), security=[])
 add("get", "/PropertyAd/active/categories", "PropertyAd", "Conteos por categoría en contexto (facetas)", "observed-web-network-2026-12-13", params=[q("brandIds"), q("province"), q("typeOperation")], response=ref("ActiveCategories"), security=[])
 add("get", "/PropertyAd/catalog-counts", "PropertyAd", "Contadores de catálogo (all/featured/new/promotion)", "observed-web-network-2026-12-13", params=[q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")], response=ref("CatalogCounts"), security=[])
-add("get", "/PropertyAdLikes/summary", "PropertyAd", "Resumen de Me gusta por anuncio", "observed-web-network-2026-12-13", params=[q("adIds", desc="Repetido: adIds=1&adIds=2…")], security=[])
+add("get", "/PropertyAdLikes/summary", "PropertyAd", "Resumen de Me gusta por anuncio", "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13", params=[q("adIds", desc="Repetido: adIds=1&adIds=2…; en app (Fase 2) observado simple: adIds=5978")], security=[])
 add("get", "/marketplace/presence", "PropertyAd", "Presencia / última conexión de agentes", "observed-web-network-2026-12-13", params=[q("ids", desc="IDs de broker separados por coma")], security=[])
 add("get", "/brands/public", "PropertyAd", "Agencias (marcas) públicas", "observed-web-network + dogfood-verified-2026-12-13 (Newman)", params=[q("page", "integer"), q("pageSize", "integer")], response=ref("BrandsPublicResponse"), security=[])
+# ---------- PropertyAd (observed in app, Fase 2 Frida Gadget 2026-12-13) ----------
+add("get", "/PropertyAd/featured", "PropertyAd", "Destacados (Home)", "observed-app-fase2-2026-12-13 (Frida Gadget: DioMixin::fetch en claro, sin Authorization)", security=[])
+add("get", "/PropertyAd/stats/province", "PropertyAd", "Estadísticas por provincia", "observed-app-fase2-2026-12-13 (Frida Gadget: GET sin query ni Authorization)", security=[])
+add("get", "/PropertyAd/{id}", "PropertyAd", "Detalle de un anuncio", "observed-app-fase2-2026-12-13 (Frida Gadget: GET /PropertyAd/5978 tras abrir la ficha)", params=[pth("id", "Id del anuncio (ej. 5978 observado en Fase 2)")], security=[])
 
 # ---------- PropertyAd (detected in app strings) ----------
 for path, summary in [
-    ("/PropertyAd/featured", "Destacados (Home)"), ("/PropertyAd/ai-search", "Búsqueda IA"),
+    ("/PropertyAd/ai-search", "Búsqueda IA"),
     ("/PropertyAd/smart-search/map", "Smart-search modo mapa"), ("/PropertyAd/by-broker/{brokerId}", "Anuncios por corredor"),
     ("/PropertyAd/by-property/{propertyId}", "Anuncios por propiedad"), ("/PropertyAd/my-ad/{adId}", "Mi anuncio"),
-    ("/PropertyAd/views", "Registrar/ver vistas"), ("/PropertyAd/stats/province", "Estadísticas por provincia"),
+    ("/PropertyAd/views", "Registrar/ver vistas"),
     ("/PropertyAd/chat/conversations", "Conversaciones de anuncios"), ("/PropertyAd/chat/search", "Buscar en chats de anuncios"),
 ]:
     pp = [pth("brokerId")] if "{brokerId}" in path else [pth("propertyId")] if "{propertyId}" in path else [pth("adId")] if "{adId}" in path else None
@@ -171,12 +175,13 @@ for _method, _path, _tag, _summary, _ev, _kw in [
     ("get", "/opportunities/customer-requests", "Brokers", "Solicitudes de clientes (oportunidades)", "detected-strings-app; metodo inferido", {}),
     ("get", "/opportunities/marketplace/{opportunityId}", "Brokers", "Oportunidad del marketplace", "detected-strings-app (opportunities/marketplace/); metodo inferido", {"params": [pth("opportunityId")]}),
     ("post", "/rewards/shares/{propertyId}", "Brokers", "Registrar compartir (recompensas)", "detected-strings-app (rewards/shares/); metodo inferido", {"params": [pth("propertyId")]}),
-    ("get", "/app-version/latest", "System", "Versión mínima / última de la app", "detected-strings-app; metodo inferido", {}),
 ]:
     _kw.setdefault("security", BEARER)
     add(_method, _path, _tag, _summary, _ev, **_kw)
-for a in ["session", "page-view", "event"]:
-    add("post", f"/analytics/{a}", "Analytics", f"Evento analytics: {a}", "observed-web-network-2026-12-13", body={"type": "object", "additionalProperties": True}, security=[])
+add("get", "/app-version/latest", "System", "Versión mínima / última de la app", "observed-app-fase2-2026-12-13 (Frida Gadget: GET ?os=android, sin Authorization)", params=[q("os", desc="Plataforma (observado: android)")], security=[])
+add("post", "/analytics/session", "Analytics", "Evento analytics: session", "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13 (body y headers X-CCCBR-Client/Session/Visitor capturados; valores de sesión/visitante redactados en la evidencia)", body={"type": "object", "required": ["sessionKey", "visitorKey", "source"], "properties": {"sessionKey": {"type": "string"}, "visitorKey": {"type": "string"}, "source": {"type": "string", "example": "mobile_app"}, "deviceType": {"type": "string", "example": "mobile"}, "os": {"type": "string", "example": "android"}, "appVersion": {"type": "string", "example": "1.1.4"}, "metadata": {"type": "object", "additionalProperties": True, "example": {"build": "34"}}}}, security=[])
+add("post", "/analytics/page-view", "Analytics", "Evento analytics: page-view", "observed-web-network-2026-12-13 + observed-app-fase2-2026-12-13 (body capturado; valores de sesión/visitante redactados en la evidencia)", body={"type": "object", "required": ["sessionKey", "visitorKey", "source", "path"], "properties": {"sessionKey": {"type": "string"}, "visitorKey": {"type": "string"}, "source": {"type": "string", "example": "mobile_app"}, "path": {"type": "string", "example": "/"}, "title": {"type": "string", "nullable": True}, "propertyAdId": {"type": "integer", "nullable": True}, "propertyId": {"type": "integer", "nullable": True}}}, security=[])
+add("post", "/analytics/event", "Analytics", "Evento analytics: event", "observed-web-network-2026-12-13", body={"type": "object", "additionalProperties": True}, security=[])
 
 schemas = {
     "ErrorResp": {"type": "object", "properties": {"message": {"type": "string", "example": "Cannot GET /api/docs"}, "error": {"type": "string", "example": "Not Found"}, "statusCode": {"type": "integer", "example": 404}}, "x-evidence": "observed-404-probe"},
@@ -306,7 +311,7 @@ spec = {
     "info": {
         "title": "CCCBR Marketplace API (reconstruida)",
         "version": "2026-12-13-reconstructed",
-        "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). Verificar métodos/payloads exactos en Fase 2 (SSL en claro con Frida Gadget).",
+        "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). La Fase 2 (Frida Gadget, 2026-12-13) verificó en claro el tráfico público de la app; métodos/payloads autenticados siguen por verificar.",
         "x-evidence-policy": "observed > probed > detected > inferred",
     },
     "servers": [{"url": "https://cccbr-prod-api.azurewebsites.net/api", "description": "Azure App Service (Express) — único host observado en vivo (Fase 1)"}],
