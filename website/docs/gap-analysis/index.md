@@ -10,8 +10,8 @@ sidebar_position: 1
 > Pestaña independiente del sitio, organizada en subpáginas: **WASI → CCCBR** (el gap de
 > inventario), **PRM del mercado** (homónimos y capacidades) y **Competidores** (una página
 > «CCCBR vs XYZ» por competidor, con sus API calls inspeccionadas).
-> Fuentes primarias en el repo: `docs/journal/findings/19-wasi-crawl-mapeo.md`,
-> `website/docs/labs/wasi-crawl/01-crawl-resultados.md`, `docs/journal/findings/20-prm-research-y-gap-wasi.md`,
+> Fuentes primarias en el repo: `website/docs/bitacora/19-wasi-crawl-mapeo.md`,
+> `website/docs/labs/wasi-crawl/01-crawl-resultados.md`, `website/docs/bitacora/20-prm-research-y-gap-wasi.md`,
 > `website/docs/labs/prm-research/index.md` y `website/docs/labs/competitors-research/` (evidencia cruda navegable
 > en la pestaña **Labs**).
 

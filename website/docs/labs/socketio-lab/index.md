@@ -53,4 +53,4 @@ El mismo CLI acepta cualquier `--url` y `--token`. Apuntar al backend de CCCBR r
 **cuenta/token propios** (los de un usuario legítimo) y conocer namespace + nombres de eventos
 del chat — eso **no** está en los strings (solo `socket_io_client` y rutas REST `chats/…`).
 Descubrirlos en vivo es el trabajo dinámico (Frida/captura con la app corriendo en el teléfono):
-ver `docs/journal/findings/06-frida-dinamico-preflight.md`.
+ver `website/docs/bitacora/06-frida-dinamico-preflight.md`.

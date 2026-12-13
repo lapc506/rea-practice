@@ -51,6 +51,7 @@ const config = {
         },
         { type: "docSidebar", sidebarId: "sorobanSidebar", label: "Hipótesis Soroban", position: "left" },
         { type: "docSidebar", sidebarId: "labsSidebar", label: "Labs", position: "left" },
+        { type: "docSidebar", sidebarId: "bitacoraSidebar", label: "Bitácora", position: "left" },
       ],
     },
   },
