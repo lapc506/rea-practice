@@ -165,6 +165,14 @@ En la **web pública** no se observaron llamadas `/crm/` (superficie de cliente)
 viviría en el portal del corredor (`cccbr-property-manager.vercel.app/asociados/`, string en
 `libapp.so`) — **no confirmado en vivo** todavía.
 
+> **Precisión WASI (finding 14):** la app **no** se comunica con WASI — `wasi`, `api.wasi.co`,
+> `wasi_token` e `id_company` = **0 strings** en `libapp.so`. La comunicación es
+> **servidor-a-servidor**: el backend de CCCBR consulta `https://api.wasi.co/v1/property/search|get`
+> con las credenciales `id_company`+`wasi_token` de la agencia (plan Pro/Enterprise, custodiadas
+> en el servidor), copia fotos/datos a `/api/storage/imported/wasi/properties/<IMP-id>/` y crea el
+> registro `IMP-<id>-26`. La app solo orquesta vía `PropertyAd/publication-import` de prod-api
+> (modelos `PublicationImport*`, campos `externalId/brokerExternalId`).
+
 ## 6. Veredicto de arquitectura (frontend observable / backend caja negra)
 
 ```mermaid

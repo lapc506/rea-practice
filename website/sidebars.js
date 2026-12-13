@@ -9,6 +9,7 @@ const sidebars = {
         "endpoints/propertyads",
         "endpoints/auth-chat-crm",
         "endpoints/broker-publication",
+        "endpoints/wasi-import",
       ],
     },
     "flows",

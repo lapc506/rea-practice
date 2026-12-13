@@ -1,0 +1,30 @@
+/api\.wasi/: 0
+/wasi_token/: 0
+/id_company/: 0
+/PublicationImport\w*/: 8
+    PublicationImportPlan
+    PublicationImportPlan.resolve
+    PublicationImportResult
+    PublicationImportResult.fromJson
+    PublicationImportScreen
+    PublicationImportService
+    _PublicationImportScreenState@1307368290
+    _PublicationImportScreenState@1307368290.
+/externalId/: 2
+    No se pudo obtener el externalId del corredor:
+    externalId
+/brokerExternalId/: 1
+    brokerExternalId
+/fetchOwnExternalId/: 1
+    fetchOwnExternalId
+/getByBrokerExternal/: 1
+    getByBrokerExternal
+
+=== payload web 3464: campos external/source/wasi ===
+/externalId/: 0
+/wasiId/: 0
+/id_property/: 0
+/"source"\s*:\s*"?\w+/: 0
+/IMP-3522/: 2
+   ... etween"><span>Código:</span><span class="font-semibold text-gray-900">IMP-3522-26</span></div><div class="flex justify-between"><span>Publicado el:</span><span  ...
+   ... 4,"dealsCount":63,"deals":79,"label":7,"brandId":68,"brand":80},3522,"IMP-3522-26","APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, TORRES BAMBÚ 106","\u003Cp styl ...

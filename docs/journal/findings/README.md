@@ -18,5 +18,6 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 11 | `11-ley7527-deep-research.md` | Deep research Ley 7527 (arrendamientos urbanos/suburbanos): cero menciones en binario, DEX, recursos, assets y web examinada; únicos hits de «7527» son falsos positivos documentados |
 | 12 | `12-legal-intermediacion-alquiler.md` | Dossier aparte: la app no resuelve el contrato de alquiler — mapa paso a paso (contacto/ofertas/CRM presentes; contrato, depósito, pago, entrega y marco legal ausentes) |
 | 13 | `13-arquitectura-backend-y-ofertas.md` | Veredicto: frontend feature-first (no hexagonal) + backend monolito modular Express/Azure (hexagonal interno indeterminable); disección del Sistema de Ofertas (modelo, estados, flujo, lenguaje de compraventa) |
+| 14 | `14-wasi-crm-comunicacion.md` | WASI: la APK no habla con el CRM (`wasi`=0 en el binario); el backend importa server-to-server con `id_company`/`wasi_token` de la agencia hacia registros `IMP-*` |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.
