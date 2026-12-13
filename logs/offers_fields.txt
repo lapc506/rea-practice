@@ -1,0 +1,86 @@
+AnimationLocalStatusListenersMixin
+AnimationStatus
+BrokerOffersTab
+ClipboardStatus
+ClipboardStatusNotifier
+Expir
+Expirado
+Expirados
+Expired
+GPSStatus
+LiveTextInputStatus
+LiveTextInputStatusNotifier
+OffersListSkeleton
+PropertyOffer
+PropertyOfferBuyer
+PropertyOfferException
+PropertyOfferHistoryItem
+PropertyOfferProperty
+PropertyOfferService
+PropertyOfferSheet
+PropertyOffersPage
+RefreshIndicatorStatus
+ShareResultStatus
+StatusTransitionWidget
+addStatusListener
+agreedAmount
+amount
+animationStatusCallback
+buyer
+clearStatusListeners
+createOffer
+currentAmount
+estatus
+expirationDate
+expired
+expiredCount
+expiredDate
+expires
+finalStatus
+formatPropertyOfferAmount
+getOffer
+googleAccountStatus
+handleStatusBarTap
+httpStatusCode
+isExpired
+memberStatus
+notifyStatusListeners
+offer
+offerRent
+offeredAmount
+onAnimationStatusChange
+parseAllyStatusBulk
+parseStatus
+propertyOfferStatusLabel
+propertyStatus
+propertyStatusId
+property_offer_
+receiveDataWhenStatusError
+removeStatusListener
+setAdStatus
+setFinalStatus
+setLocalFinalStatus
+status
+statusBar
+statusBarBrightness
+statusBarColor
+statusBarIconBrightness
+statusCode
+statusMessage
+systemStatusBarContrastEnforced
+toggleWebsiteStatus
+updateAppointmentStatus
+validateStatus
+withFinalStatus
+total 74
+
+=== estados sueltos ===
+Pendiente 1
+Aceptada 1
+Rechazada 1
+Cancelada 1
+Expirada 0
+Contraoferta 0
+Esperando 0
+Enviada 1
+Recibida 1

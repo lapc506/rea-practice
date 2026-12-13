@@ -17,5 +17,6 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 10 | `10-categorias-web-vs-app.md` | Categorías web (59, con conteos de faceta) vs app (8 chips horneados): misma API `Category/get-all`, distinta presentación; mapeo etiqueta→ID y el caso «Casa» sin ID exacto |
 | 11 | `11-ley7527-deep-research.md` | Deep research Ley 7527 (arrendamientos urbanos/suburbanos): cero menciones en binario, DEX, recursos, assets y web examinada; únicos hits de «7527» son falsos positivos documentados |
 | 12 | `12-legal-intermediacion-alquiler.md` | Dossier aparte: la app no resuelve el contrato de alquiler — mapa paso a paso (contacto/ofertas/CRM presentes; contrato, depósito, pago, entrega y marco legal ausentes) |
+| 13 | `13-arquitectura-backend-y-ofertas.md` | Veredicto: frontend feature-first (no hexagonal) + backend monolito modular Express/Azure (hexagonal interno indeterminable); disección del Sistema de Ofertas (modelo, estados, flujo, lenguaje de compraventa) |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.

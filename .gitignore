@@ -28,3 +28,8 @@ logs/prop_release.txt
 
 # Labs Node
 labs/*/node_modules/
+
+# Docusaurus
+website/node_modules/
+website/build/
+website/.docusaurus/

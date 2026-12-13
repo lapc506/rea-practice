@@ -1,0 +1,106 @@
+=== TODO oferta/contraoferta (43 unicas) ===
+   Aceptar oferta
+   Cancelar mi oferta
+   Cancelar oferta
+   Cancelaste esta oferta.
+   Cancelaste la oferta
+   Contraoferta de
+   Contraoferta del corredor
+   Contraoferta enviada.
+   Contraoferta recibida
+   Contraofertar
+   Cuando recibas una oferta por una propiedad, aparecer
+   El corredor hizo una contraoferta. Puedes aceptarla, rechazarla o proponer otro monto.
+   Enviar contraoferta
+   Enviar oferta
+   Enviaste una contraoferta. Ahora responde el comprador.
+   Hacer oferta
+   Hacer una nueva oferta
+   Hacer una oferta
+   Las consultas y ofertas de tus anuncios aparecer
+   Monto de la oferta
+   Monto de tu contraoferta
+   No se pudo actualizar la oferta.
+   No se pudo crear la oferta.
+   No se pudo procesar la oferta.
+   No tienes ofertas pendientes
+   Oferta aceptada.
+   Oferta cancelada.
+   Oferta del comprador
+   Oferta enviada. Te avisaremos cuando el corredor responda.
+   Oferta no encontrada.
+   Oferta rechazada.
+   Oferta recibida
+   Ofertas
+   Quieres cancelar esta oferta? Podr
+   Rechazar oferta
+   Tu contraoferta
+   Tu oferta
+   Tu oferta fue aceptada. El corredor te contactar
+   Ver oferta
+   esta oferta.
+   n las novedades de tus ofertas y relaciones de asociados.
+   n no hay ofertas cerradas
+   ofertas disponibles
+
+=== PropertyOffer simbolos (17 unicas) ===
+   PropertyOffer
+   PropertyOffer.fromJson
+   PropertyOfferBuyer
+   PropertyOfferBuyer.fromJson
+   PropertyOfferException
+   PropertyOfferHistoryItem
+   PropertyOfferHistoryItem.fromJson
+   PropertyOfferProperty
+   PropertyOfferProperty.fromJson
+   PropertyOfferService
+   PropertyOfferSheet
+   PropertyOffersPage
+   PropertyOffersPage.fromJson
+   _PropertyOfferSheetState@1237048298
+   _PropertyOfferSheetState@1237048298.
+   formatPropertyOfferAmount
+   propertyOfferStatusLabel
+
+=== property-offers rutas (5 unicas) ===
+   property-offers
+   property-offers/
+   property-offers/ad/
+   property-offers/conversation/
+   property-offers/received
+
+=== monto (10 unicas) ===
+   El corredor hizo una contraoferta. Puedes aceptarla, rechazarla o proponer otro monto.
+   Escribe el monto sin separadores de miles.
+   Escribe un monto
+   Ingresa un monto mayor a cero, con hasta dos decimales.
+   Monto acordado
+   Monto de la oferta
+   Monto de tu contraoferta
+   Monto en negociaci
+   Monto ofrecido
+   un monto v
+
+=== comprador/vendedor (10 unicas) ===
+   Cancelada por el comprador
+   Comprador
+   El comprador cancel
+   El comprador espera tu respuesta. El precio publicado no cambia.
+   Enviaste una contraoferta. Ahora responde el comprador.
+   Esperando comprador
+   Hay un acuerdo registrado con el comprador.
+   Oferta del comprador
+   el comprador
+   n del vendedor
+
+=== expirationDate y expira* (6 unicas) ===
+   Expira en
+   Expira pronto
+   Expirado
+   Expirados
+   digo incorrecto o expirado. Solicita uno nuevo.
+   expirationDate
+
+=== estado de oferta (1 unicas) ===
+   propertyOfferStatusLabel
+

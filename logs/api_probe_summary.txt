@@ -1,0 +1,8 @@
+work/api_probe/Amenity_get-all.json LIST n= 9 sample: {'id': 5, 'name': 'Cine', 'isActive': True}
+work/api_probe/Category_get-all.json LIST n= 59 sample: {'id_Category': 23, 'name': 'Apartamento', 'isActive': True}
+work/api_probe/LandUse_get-all.json LIST n= 18 sample: {'id': 18, 'name': 'Agrícola', 'isActive': True}
+work/api_probe/Mode_get-all.json LIST n= 2 sample: {'id_Mode': 1, 'description': 'Venta'}
+work/api_probe/PropertyStatus_get-all.json LIST n= 6 sample: {'id': 1, 'name': 'Alquiler', 'isActive': True}
+work/api_probe/Service_get-all.json LIST n= 6 sample: {'id': 7, 'name': 'Agua por Pozo Perforado', 'isActive': True}
+work/api_probe/exchange-rate_current.json DICT keys: ['id', 'date', 'buyRate', 'sellRate', 'createdAt'] {'id': 74, 'date': '2026-12-13', 'buyRate': 439.93, 'sellRate': 445.67, 'createdAt': '2026-12-13T06:00:02.216Z'}
+work/api_probe/location_provinces.json LIST n= 7 sample: {'name': 'San José', 'cantons': [{'name': 'San José', 'districts': ['Carmen', 'Merced', 'Hospital', 'Catedral', 'Zapote', 'San Francisco de Dos Ríos', 'Uruca', 
