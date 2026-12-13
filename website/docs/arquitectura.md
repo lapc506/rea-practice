@@ -237,7 +237,20 @@ sequenceDiagram
     end
 ```
 
-## 8. Despliegue
+## 8. ¿Backend-For-Frontend? No — backend compartido (+ patrones observables)
+
+Un solo host sirve a la app **y** a la web con las mismas rutas/formas (sin versionado por
+cliente): **no hay BFF** observable; es un *backend-for-all-clients* (monolito modular).
+Las únicas llamadas fuera de `prod-api` son a terceros desde la propia app:
+Firebase Auth, Google Places/Geocode, Nominatim, Mapbox (nativo/telemetría), WhatsApp/teléfono y Play (PairIP).
+
+Patrones con respaldo en el binario (detalle y confianza en finding 17): **Facade**
+(servicios), **Adapter** (`fromJson` ×79, platform-interfaces, importador WASI),
+**Observer** (Riverpod/Socket.IO), **Singleton** (`DioClient` + providers), **Proxy** e
+**Chain of Responsibility** (interceptores Dio / middleware Express), **Strategy**
+(auths intercambiables), **State** (ciclo de oferta), **Mediator** (providers).
+
+## 9. Despliegue
 
 ```mermaid
 flowchart TB

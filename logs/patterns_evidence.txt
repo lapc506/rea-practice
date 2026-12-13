@@ -1,0 +1,69 @@
+/dio_client|DioClient|BaseOptions/: 4
+    BaseOptions
+    BaseOptions.
+    DioClient
+    package:cccbr_app/core/network/dio_client.dart
+
+/Interceptor|interceptors/: 20
+    ErrorInterceptorHandler
+    ImplyContentTypeInterceptor
+    Interceptor
+    InterceptorResultType
+    InterceptorResultType.
+    InterceptorState
+    InterceptorState<
+    Interceptors
+    Interceptors.f
+    InterceptorsWrapper
+
+/fromJson/: 87
+    AiSearchResponse.fromJson
+    AllyRelationResult.fromJson
+    AppNotification.fromJson
+    AppVersionInfo.fromJson
+    AuthUser.fromJson
+    BBox.fromJson
+    BrandPublicDto.fromJson
+    BrandPublicMemberDto.fromJson
+    BrandSummaryDto.fromJson
+    BrokerAppointment.fromJson
+
+/ServiceProvider|ProviderScope|StateNotifier|NotifierProvider/: 52
+    $NotifierProvider
+    $NotifierProviderElement
+    A NotifierProvider returned a Notifier instance that is already associated
+    At least listener of the StateNotifier
+    AutoDisposeNotifierProviderBuilder
+    AutoDisposeStateNotifierProviderBuilder
+    No ProviderScope found
+    NotifierProvider
+    NotifierProviders are expected to always create a new Notifier instance.
+    ProviderScope
+
+/socket_io|SocketIO|socket\.on|socket\.emit/: 28
+    package:socket_io_client/socket_io_client.dart
+    package:socket_io_client/src/darty.dart
+    package:socket_io_client/src/engine/parseqs.dart
+    package:socket_io_client/src/engine/socket.dart
+    package:socket_io_client/src/engine/transport.dart
+    package:socket_io_client/src/engine/transport/default_ws_connector.dart
+    package:socket_io_client/src/engine/transport/default_ws_connector_io.dart
+    package:socket_io_client/src/engine/transport/http_client_adapter.dart
+    package:socket_io_client/src/engine/transport/io_transports.dart
+    package:socket_io_client/src/engine/transport/websocket_transport.dart
+
+/X-CCCBR/: 3
+    X-CCCBR-Client
+    X-CCCBR-Session
+    X-CCCBR-Visitor
+
+/api\.wasi|wasi_token/: 0
+
+/maps\.googleapis|nominatim|wa\.me/: 5
+    https://maps.googleapis.com/maps/api/geocode/json
+    https://maps.googleapis.com/maps/api/place/autocomplete/json
+    https://maps.googleapis.com/maps/api/place/details/json
+    https://nominatim.openstreetmap.org/search
+    https://wa.me/
+
+TOTAL fromJson unique lines: 79
