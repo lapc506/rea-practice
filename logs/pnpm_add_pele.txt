@@ -1,0 +1,43 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 0, reused 74, downloaded 0, added 0
+Downloading mermaid@12.4.1: 0.00 B/28.06 MB
+Progress: resolved 0, reused 301, downloaded 28, added 0
+Progress: resolved 0, reused 349, downloaded 51, added 0
+Downloading @swc/core-linux-x64-gnu@1.16.30: 0.00 B/9.33 MB
+Progress: resolved 0, reused 532, downloaded 97, added 0
+Progress: resolved 0, reused 665, downloaded 114, added 0
+Progress: resolved 0, reused 781, downloaded 176, added 0
+Progress: resolved 0, reused 991, downloaded 220, added 0
+Progress: resolved 0, reused 1164, downloaded 257, added 0
+Downloading mermaid@12.4.1: 4.81 MB/28.06 MB
+Downloading mermaid@12.4.1: 8.01 MB/28.06 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/kvttvrsis/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+[WARN] 4 deprecated subdependencies found: @faker-js/faker@5.5.3, glob@7.2.3, inflight@1.0.6, uuid@8.3.2
+Packages: +1434
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 1434, reused 1171, downloaded 272, added 1434, done
+
+dependencies:
++ @docusaurus/core 3.10.2
++ @docusaurus/faster 3.10.2
++ @docusaurus/preset-classic 3.10.2
++ @docusaurus/theme-mermaid 3.10.2
++ @mdx-js/react 3.1.1
++ clsx 2.1.1
++ docusaurus-plugin-openapi-docs 5.3.0
++ docusaurus-theme-openapi-docs 5.3.0
++ pele 1.13.0
++ prism-react-renderer 2.4.1
++ react 19.3.1
++ react-dom 19.3.1
+
+Error: ERR_PNPM_IGNORED_BUILDS
+
+  × adding a new package
+  ╰─▶ Ignored build scripts: @parcel/watcher@2.6.0, @swc/core@1.16.30, core-
+      js@3.51.0, postman-code-generators@2.1.1
+  help: Run "pnpm approve-builds" to pick which dependencies should be allowed
+        to run scripts.
+

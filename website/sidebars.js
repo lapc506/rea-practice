@@ -16,6 +16,7 @@ const sidebars = {
       ],
     },
     "flows",
+    "arquitectura",
   ],
 };
 export default sidebars;

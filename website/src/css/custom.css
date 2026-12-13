@@ -24,3 +24,23 @@
 .openapi-explorer__response-container {
   order: 3;
 }
+
+/* Pele (Mermaid renderer): variables de tema mapeadas a Infima */
+.pele {
+  --pele-bg: var(--ifm-background-color);
+  --pele-fg: var(--ifm-font-color-base);
+  --pele-muted: var(--ifm-color-emphasis-700);
+  --pele-line: var(--ifm-color-emphasis-600);
+  --pele-surface: var(--ifm-card-background-color);
+  --pele-surface-alt: var(--ifm-color-emphasis-200);
+  --pele-border: var(--ifm-color-emphasis-300);
+  --pele-accent: var(--ifm-color-primary);
+  --pele-font: var(--ifm-font-family-base);
+  --pele-radius: 6px;
+  text-align: center;
+  margin: 1rem 0;
+}
+.pele svg {
+  max-width: 100%;
+  height: auto;
+}

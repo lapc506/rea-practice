@@ -69,6 +69,16 @@ por defecto). Verificación: tras el refactor, `website/openapi.json` regenerado
 literales son los datos propios de cada endpoint (resumen/evidencia), que no son duplicación
 de lógica sino el registro declarativo en sí.
 
+**Mermaid con Pele (pedido por el usuario):** los bloques ```mermaid se renderizan con
+`pele@1.13.0` (renderer síncrono de Obsidian) en lugar de `mermaid.js`: se instaló vía
+`pnpm add pele @docusaurus/theme-mermaid@3.10.2` (el sitio migró de npm a **pnpm**,
+`pnpm-lock.yaml`) y se swizzleo `@theme/Mermaid` en `src/theme/Mermaid/index.js`
+(misma prop `{value}`, `render(value).svg` con fallback a `<pre>`), con variables
+`--pele-*` mapeadas a Infima en `custom.css`. Verificado con screenshot en `/docs/flows`
+(diagrama de secuencia completo) y página `arquitectura` agregada al sitio.
+Nota operativa: no regenerar `docs/api/` con el dev server vivo (registry de chunks stale →
+`ChunkLoadError` / `Cannot find module '@site/docs/api/…'` en el navegador).
+
 ## Nota Holocron
 
 Se evaluó Holocron (plugin de Vite open-source, compatible Mintlify; verificado en su README):

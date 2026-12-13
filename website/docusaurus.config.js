@@ -67,6 +67,7 @@ const config = {
       },
     ],
   ],
-  themes: ["docusaurus-theme-openapi-docs"],
+  markdown: { mermaid: true },
+  themes: ["@docusaurus/theme-mermaid", "docusaurus-theme-openapi-docs"],
 };
 export default config;
