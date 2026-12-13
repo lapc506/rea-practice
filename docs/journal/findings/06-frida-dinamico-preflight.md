@@ -3,6 +3,10 @@
 > Objetivo de esta etapa: confirmar **en vivo** la asignación ruta↔host
 > (qué host atiende cada familia de rutas REST recuperadas de `libapp.so`).
 > Orden decidido: Frida primero, Blutter después.
+>
+> **Alcance (corrección del usuario, 2026-12-13):** en este experimento solo se
+> debuggea/instrumenta `com.orbitas.cccbr_app`. Prohibido mencionar o tocar
+> cualquier otra app; el registro fue depurado en consecuencia.
 
 ## Paso a paso ejecutado
 
