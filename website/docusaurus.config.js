@@ -16,11 +16,10 @@ const config = {
     navbar: {
       title: "CCCBR API",
       items: [
-        { to: "/docs/intro", label: "Documentación", position: "left" },
-        { to: "/docs/endpoints/catalogs", label: "Catálogos públicos", position: "left" },
-        { to: "/docs/endpoints/propertyads", label: "PropertyAd", position: "left" },
-        { to: "/docs/endpoints/auth-chat-crm", label: "Auth · Chat · CRM", position: "left" },
         { to: "/docs/api/cccbr-marketplace-api-reconstruida", label: "API Reference", position: "left" },
+        { to: "/docs/api/get-category-get-all", label: "Catálogos públicos", position: "left" },
+        { to: "/docs/api/get-propertyad-smart-search", label: "PropertyAd", position: "left" },
+        { to: "/docs/api/post-auth-login", label: "Auth · Chat · CRM", position: "left" },
       ],
     },
   },

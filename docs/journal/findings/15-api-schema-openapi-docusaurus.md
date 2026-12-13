@@ -38,6 +38,13 @@ Pila instalada y verificada (**build estático SUCCESS** + smoke test sirviendo 
   con `offeredAmount` en el HTML estático.
 
 Flujo de trabajo: editar `website/openapi.json` → `gen-api-docs cccbr` → `npm run build`.
+
+**Corrección de navegación (pedida por el usuario):** la navbar/sidebar iniciales apuntaban a las
+páginas *narrativas* (`/docs/endpoints/…`, tablas planas sin panel). Se reordenó: la referencia
+generada (`/docs/api/…`, con sidebar por tags + badges de método, schema campo por campo y **panel
+derecho de request/response con samples cURL/Dart/Go y botón Send**, layout `classic`) va primero
+tanto en sidebar como en navbar; la narrativa quedó como sección secundaria. Verificado con
+screenshot (Chrome DevTools MCP) en `GET /docs/api/get-category-get-all`.
 La Fase 2 (Frida Gadget) actualizará los métodos/payloads hoy marcados `detected/inferred`
 directamente sobre el spec, y un `x-evidence` pasará a `observed-app`.
 

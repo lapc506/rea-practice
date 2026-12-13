@@ -2,6 +2,7 @@ import apiSidebar from "./docs/api/sidebar.ts";
 
 const sidebars = {
   tutorialSidebar: [
+    ...apiSidebar,
     "intro",
     {
       type: "category",
@@ -15,7 +16,6 @@ const sidebars = {
       ],
     },
     "flows",
-    ...apiSidebar,
   ],
 };
 export default sidebars;
