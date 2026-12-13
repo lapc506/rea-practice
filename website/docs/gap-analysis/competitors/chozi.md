@@ -6,8 +6,8 @@ sidebar_position: 1
 
 # CCCBR vs Chozi
 
-> Rival directo en discovery inmobiliario CR. Evidencia: `labs/competitors-research/chozi-search/RESULTADOS.md`
-> (mapa) y `labs/competitors-research/chozi-rent/RESULTADOS.md` (landing SEO + detalle SSR),
+> Rival directo en discovery inmobiliario CR. Evidencia: `website/docs/labs/competitors-research/chozi-search/RESULTADOS.md`
+> (mapa) y `website/docs/labs/competitors-research/chozi-rent/RESULTADOS.md` (landing SEO + detalle SSR),
 > inspección 2026-12-13 solo con tráfico público del navegador (sin login ni contacto;
 > valores de contacto redactados por el worker).
 

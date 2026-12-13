@@ -7,7 +7,7 @@ sidebar_position: 5
 # CCCBR vs Cloudbeds
 
 > RMS hotelero de corta estancia — no es un PRM de alquiler largo plazo.
-> Evidencia: `labs/prm-research/prm-cloudbeds/RESULTADOS.md` (guía pública SSR; sin login).
+> Evidencia: `website/docs/labs/prm-research/prm-cloudbeds/RESULTADOS.md` (guía pública SSR; sin login).
 
 ## Qué es
 

@@ -7,7 +7,7 @@ sidebar_position: 6
 # CCCBR vs Webprop
 
 > El análogo CR más cercano relevado: CRM SaaS para agencias inmobiliarias.
-> Evidencia: `labs/prm-research/prm-webprop/RESULTADOS.md` (pricing + deck PDF
+> Evidencia: `website/docs/labs/prm-research/prm-webprop/RESULTADOS.md` (pricing + deck PDF
 > convertido con markitdown vía `uvx`; marcas comerciales sin dogfood).
 
 ## Qué es

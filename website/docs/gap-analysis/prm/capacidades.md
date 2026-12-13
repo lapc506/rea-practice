@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # Capacidades que el mercado da por resueltas (y CCCBR no tiene)
 
-Destilado de los 5 slices PRM (`labs/prm-research/`). Son promesas de categoría de
+Destilado de los 5 slices PRM (`website/docs/labs/prm-research/`). Son promesas de categoría de
 fuentes comerciales, no eficacia auditada.
 
 - **CRM pre-lease**: pipeline de leads con fuente, historial y follow-up; tours

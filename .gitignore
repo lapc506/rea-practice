@@ -16,6 +16,9 @@ work/apk/
 
 # Evidencia REA completa (contiene manifiesto decodificado con claves de cliente) y datos del dispositivo
 evidence/rea_android_package_full.json
+# Logs crudos locales (pueden traer IDs de sesión/visitante, seriales o tokens):
+# lo publicable es el derivado anonimizado (findings / CAPTURE-SUMMARY), no el crudo.
+logs/
 logs/pm_list.txt
 logs/pm_list2.txt
 logs/pm_thirdparty.txt

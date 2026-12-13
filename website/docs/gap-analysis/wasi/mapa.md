@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Mapa campo a campo WASI → CCCBR
 
-Evidencia completa: `labs/wasi-crawl/RESULTADOS.md` §4 (tabla original) y finding 19.
+Evidencia completa: `website/docs/labs/wasi-crawl/RESULTADOS.md` §4 (tabla original) y finding 19.
 Muestra CCCBR: payload web de los listings 3464/5306 (mismo inmueble, Torres Bambú 106),
 77 claves en el objeto `property`.
 

@@ -7,7 +7,7 @@ sidebar_position: 8
 # CCCBR vs Property PMS (RealPage · Investopedia · RPM Pro)
 
 > La categoría «Property» de largo plazo relevada en el slice de mercado.
-> Evidencia: `labs/prm-research/prm-market/RESULTADOS.md` (5/5 fuentes HTTP 200 vía
+> Evidencia: `website/docs/labs/prm-research/prm-market/RESULTADOS.md` (5/5 fuentes HTTP 200 vía
 > Scrapling; son fuentes comerciales — blog de vendor, ranking editorial con
 > disclosure publicitaria y landing de producto —, no eficacia auditada).
 

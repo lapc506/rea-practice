@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # CCCBR vs Grok Bot Directory — «Airbnb Revenue Manager»
 
-> Señal de mercado, no competidor directo. Evidencia: `labs/competitors-research/grok-bot/RESULTADOS.md`
+> Señal de mercado, no competidor directo. Evidencia: `website/docs/labs/competitors-research/grok-bot/RESULTADOS.md`
 > (solo lectura de la ficha pública; el bot **no** fue abierto ni se interactuó con él).
 
 ## Qué es

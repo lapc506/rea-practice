@@ -49,7 +49,7 @@ const config = {
             { label: "CCCBR vs Property PMS", to: "/docs/gap-analysis/competitors/property-pms" },
           ],
         },
-        { to: "/labs/", label: "Labs", position: "left" },
+        { type: "docSidebar", sidebarId: "labsSidebar", label: "Labs", position: "left" },
       ],
     },
   },
@@ -68,18 +68,6 @@ const config = {
   ],
   plugins: [
     "docusaurus-plugin-sass",
-    [
-      // Segunda instancia de docs: publica TODO labs/**/*.md del repo en /labs/**
-      // (fuente única en ../labs; sin copias en website/docs).
-      "@docusaurus/plugin-content-docs",
-      {
-        id: "labs",
-        path: "../labs",
-        routeBasePath: "labs",
-        sidebarPath: "./sidebars-labs.js",
-        exclude: ["**/node_modules/**", "**/.dart_tool/**", "**/dist/**", "**/build/**"],
-      },
-    ],
     [
       "docusaurus-plugin-openapi-docs",
       {

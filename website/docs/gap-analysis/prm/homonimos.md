@@ -8,7 +8,7 @@ sidebar_position: 1
 
 La sigla **PRM** colisiona entre al menos tres categorías distintas. Contarlas como
 «brecha CCCBR» sin leer el producto sería un error de categoría (verificado fuente por
-fuente en `labs/prm-research/SINTESIS.md`):
+fuente en `website/docs/labs/prm-research/SINTESIS.md`):
 
 | Fuente | «PRM» significa | Tipo real |
 |---|---|---|

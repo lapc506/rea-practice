@@ -7,7 +7,7 @@ sidebar_position: 7
 # CCCBR vs xAmplify
 
 > **Homónimo excluido**: Partner Relationship Management, no Property Rental.
-> Evidencia: `labs/prm-research/prm-xamplify/RESULTADOS.md` (web con Scrapling +
+> Evidencia: `website/docs/labs/prm-research/prm-xamplify/RESULTADOS.md` (web con Scrapling +
 > ambos repos clonados solo en `/tmp/opencode`, `--depth 1`; sin build ni runtime).
 
 ## Qué es (según web y código)

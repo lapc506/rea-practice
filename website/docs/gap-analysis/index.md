@@ -11,8 +11,8 @@ sidebar_position: 1
 > inventario), **PRM del mercado** (homónimos y capacidades) y **Competidores** (una página
 > «CCCBR vs XYZ» por competidor, con sus API calls inspeccionadas).
 > Fuentes primarias en el repo: `docs/journal/findings/19-wasi-crawl-mapeo.md`,
-> `labs/wasi-crawl/RESULTADOS.md`, `docs/journal/findings/20-prm-research-y-gap-wasi.md`,
-> `labs/prm-research/SINTESIS.md` y `labs/competitors-research/` (evidencia cruda navegable
+> `website/docs/labs/wasi-crawl/RESULTADOS.md`, `docs/journal/findings/20-prm-research-y-gap-wasi.md`,
+> `website/docs/labs/prm-research/SINTESIS.md` y `website/docs/labs/competitors-research/` (evidencia cruda navegable
 > en la pestaña **Labs**).
 
 ## Resumen en una figura

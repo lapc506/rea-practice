@@ -7,7 +7,7 @@ sidebar_position: 4
 # CCCBR vs PriceLabs
 
 > RMS de pricing para hospitalidad con capa mid-term — no un marketplace.
-> Evidencia: `labs/prm-research/prm-pricelabs/RESULTADOS.md` (spec OpenAPI público
+> Evidencia: `website/docs/labs/prm-research/prm-pricelabs/RESULTADOS.md` (spec OpenAPI público
 > descargado y parseado; sin credenciales, no se llamó a la API real).
 
 ## Qué es
