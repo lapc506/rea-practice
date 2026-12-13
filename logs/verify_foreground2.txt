@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{4ca4bba u0 com.orbitas.cccbr_app/.MainActivity t472}

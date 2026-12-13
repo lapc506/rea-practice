@@ -1,0 +1,224 @@
+  PID  Name                          Identifier                                    
+-----  ----------------------------  ----------------------------------------------
+17052  App Market                    com.hihonor.appmarket                         
+29960  CCCBR                         com.orbitas.cccbr_app                         
+19429  Calendar                      com.google.android.calendar                   
+19988  Chrome                        com.android.chrome                            
+19656  Gallery                       com.hihonor.photos                            
+17692  Google                        com.google.android.googlequicksearchbox       
+11974  Google Play Store             com.android.vending                           
+20008  Google TV                     com.google.android.videos                     
+18040  Instagram                     com.instagram.android                         
+20192  Maps                          com.google.android.apps.maps                  
+18276  Meta AI                       com.facebook.stella                           
+ 6024  Microsoft SwiftKey Keyboard   com.touchtype.swiftkey                        
+18603  Photos                        com.google.android.apps.photos                
+ 3663  SIM Toolkit                   com.android.stk                               
+ 3663  SIM Toolkit                   com.android.stk                               
+11401  Settings                      com.android.settings                          
+12331  Software update               com.hihonor.ouc                               
+ 4008  System Manager                com.hihonor.systemmanager                     
+17807  WhatsApp                      com.whatsapp                                  
+19435  X                             com.twitter.android                           
+20290  YouTube                       com.google.android.youtube                    
+19781  YouTube Music                 com.google.android.apps.youtube.music         
+    -  2048                          com.androbaby.game2048                        
+    -  3F                            com.threesome.swingers.threefun               
+    -  AI Translate                  com.hihonor.magictranslate                    
+    -  Airbnb                        com.airbnb.android                            
+    -  Alarmy                        droom.sleepIfUCan                             
+    -  AliExpress                    com.alibaba.aliexpresshd                      
+    -  Alibaba.com                   com.alibaba.intl.android.apps.poseidon        
+    -  Artemis                       app.galileo.finance                           
+    -  Authenticator                 com.azure.authenticator                       
+    -  Authenticator                 com.google.android.apps.authenticator2        
+    -  Banca Móvil                   com.aceptus.banco.popular                     
+    -  BancaMovil                    net.bac.sbe.android                           
+    -  Booking.com                   com.booking                                   
+    -  Braavos                       app.braavos.wallet                            
+    -  Brave                         com.brave.browser                             
+    -  Bubblic                       app.bubblic.bubblicapp                        
+    -  Burger King                   com.whopper                                   
+    -  CCSSmóvil                     com.ccss.oficinavirtual                       
+    -  Calculator                    com.hihonor.calculator                        
+    -  Calendar                      com.hihonor.calendar                          
+    -  Camera                        com.hihonor.camera                            
+    -  CapCut                        com.lemon.lvoverseas                          
+    -  ChatGPT                       com.openai.chatgpt                            
+    -  Clash of Clans                com.supercell.clashofclans                    
+    -  Claude                        com.anthropic.claude                          
+    -  Clock                         com.hihonor.deskclock                         
+    -  Clouds Radio                  com.loficlouds.lofiradio                      
+    -  ColorfulStage                 com.sega.ColorfulStage.en                     
+    -  Compass                       com.hihonor.compass                           
+    -  Contacts                      com.hihonor.contacts                          
+    -  Contacts                      com.hihonor.contacts                          
+    -  Contacts                      com.google.android.contacts                   
+    -  Coopenae Virtual Móvil        com.coopenae.virtual                          
+    -  Crunchyroll                   com.crunchyroll.crunchyroid                   
+    -  Cut the Rope                  com.zeptolab.ctr.ads                          
+    -  DAVIbank Costa Rica           com.mobtion.scotiabank.mobilebanking          
+    -  Deepstash                     com.deepstash                                 
+    -  Device Clone                  com.hihonor.android.clone                     
+    -  DiDi                          com.didiglobal.passenger                      
+    -  Discord                       com.discord                                   
+    -  Docs                          com.google.android.apps.docs.editors.docs     
+    -  Doramasia                     com.asiapp.doramasgo                          
+    -  Drive                         com.google.android.apps.docs                  
+    -  Duo Mobile                    com.duosecurity.duomobile                     
+    -  EDUS                          com.ccss.expedienteunico                      
+    -  Edge                          com.microsoft.emmx                            
+    -  Email                         com.hihonor.email                             
+    -  Emma                          com.yellowpepper.unicomer.unipay.prod         
+    -  Eventbrite                    com.eventbrite.attendee                       
+    -  Excel                         com.microsoft.office.excel                    
+    -  FAST                          com.netflix.Speedtest                         
+    -  Files                         com.google.android.documentsui                
+    -  Files                         com.hihonor.filemanager                       
+    -  Files by Google               com.google.android.apps.nbu.files             
+    -  Find Hub                      com.google.android.apps.adm                   
+    -  GIPHY                         com.giphy.messenger                           
+    -  Gallery                       com.google.android.apps.photosgo              
+    -  Game Center                   com.hihonor.gamecenter                        
+    -  Gboard                        com.google.android.inputmethod.latin          
+    -  Gemini                        com.google.android.apps.bard                  
+    -  GitHub                        com.github.android                            
+    -  Global66                      com.global66.cards                            
+    -  Gmail                         com.google.android.gm                         
+    -  Gollo                         com.merckers.golloapp                         
+    -  Google Cloud                  com.google.android.apps.cloudconsole          
+    -  Google Go                     com.google.android.apps.searchlite            
+    -  Google One                    com.google.android.apps.subscriptions.red     
+    -  Google Play Books             com.google.android.apps.books                 
+    -  Google Wallet                 com.google.android.apps.walletnfcrel          
+    -  Grok                          ai.x.grok                                     
+    -  HentaiHaven                   xxx.hentaihaven.app                           
+    -  HeyJapan                      com.eup.heyjapan                              
+    -  Honkai: Star Rail             com.HoYoverse.hkrpgoversea                    
+    -  Honor AI Space                com.hihonor.magichome                         
+    -  Honor Health                  com.hihonor.health                            
+    -  Honor Search                  com.hihonor.search                            
+    -  Hostelworld                   com.hostelworld.app                           
+    -  Image To Wallpaper            ru.androidtools.imagetowallpaper              
+    -  IoT PnP                       com.iot_pnp                                   
+    -  KAYAK                         com.kayak.android                             
+    -  KFC Costa Rica                mitcam.com.kfccr                              
+    -  Kagi Search                   com.kagi.search                               
+    -  Kahoot!                       no.mobitroll.kahoot.android                   
+    -  Kash                          com.namutek.kash                              
+    -  Keep Notes                    com.google.android.keep                       
+    -  Kimi                          com.moonshot.kimichat                         
+    -  Kingshot                      com.run.tower.defense                         
+    -  LOBSTR                        com.lobstr.client                             
+    -  LOBSTR Vault                  com.lobstr.stellar.vault                      
+    -  LastPass                      com.lastpass.lpandroid                        
+    -  Lilo                          lk.nextbots.lilo                              
+    -  Linear                        app.linear                                    
+    -  LinkedIn                      com.linkedin.android                          
+    -  Logic Circuit Simulator Pro   com.duracodefactory.logiccircuitsimulatorpro  
+    -  Lulubit                       com.lulubit                                   
+    -  Luma                          com.luma.mobile                               
+    -  MX Player                     com.mxtech.videoplayer.ad                     
+    -  Mahjong                       com.microsoft.mahjong                         
+    -  Manus                         tech.butterfly.app                            
+    -  Maxi Palí                     com.walmart.cam.maxipali                      
+    -  McDonald's                    com.mcdo.mcdonalds                            
+    -  Meet                          com.google.android.apps.tachyon               
+    -  Meowdoku                      com.oakever.meowdoku                          
+    -  Meshtastic                    com.geeksville.mesh                           
+    -  Messages                      com.google.android.apps.messaging             
+    -  Messenger                     com.facebook.orca                             
+    -  Mi Claro                      com.claro.miclaro                             
+    -  Microsoft Designer            com.microsoft.designer                        
+    -  Mirror                        com.hihonor.mirror                            
+    -  Music Player                  com.hihonor.hnmusicplayer                     
+    -  My Honor                      com.hihonor.phoneservice                      
+    -  NTE                           com.hottagames.nte                            
+    -  Namecheap                     com.namecheap.android                         
+    -  Notebook                      com.google.android.apps.labs.language.tailwind
+    -  Notes                         com.hihonor.notepad                           
+    -  Notion                        notion.id                                     
+    -  Obsidian                      md.obsidian                                   
+    -  Office Cat                    com.tree.idle.cat.office                      
+    -  OneDrive                      com.microsoft.skydrive                        
+    -  Opera                         com.opera.browser                             
+    -  Outlook                       com.microsoft.office.outlook                  
+    -  Pasajero                      com.sinpetp.appMovilCliente                   
+    -  Phone                         com.google.android.dialer                     
+    -  Poder Judicial                go.cr.poderjudicial                           
+    -  Pokémon GO                    com.nianticlabs.pokemongo                     
+    -  PowerPoint                    com.microsoft.office.powerpoint               
+    -  Poweramp                      com.maxmpz.audioplayer                        
+    -  PriceSmart                    com.pricesmart.psmtmobileapp                  
+    -  Proton Mail                   ch.protonmail.android                         
+    -  Proton Pass                   proton.android.pass                           
+    -  Proton VPN                    ch.protonvpn.android                          
+    -  Pure                          com.getpure.pure                              
+    -  QR Code Generator             com.ykart.tool.qrcodegen                      
+    -  Qwen Studio                   ai.qwenlm.chat.android                        
+    -  Recorder                      com.hihonor.soundrecorder                     
+    -  Reddit                        com.reddit.frontpage                          
+    -  Ride mode                     com.hihonor.ridemode                          
+    -  Riot Mobile                   com.riotgames.mobile.leagueconnect            
+    -  Rizon                         com.rizon.app                                 
+    -  Royal Kingdom                 com.dreamgames.royalkingdom                   
+    -  SKPORT                        com.gryphline.skport                          
+    -  Scrollshot                    com.hihonor.HnMultiScreenShot                 
+    -  Shazam                        com.shazam.android                            
+    -  Sheets                        com.google.android.apps.docs.editors.sheets   
+    -  Slack                         com.Slack                                     
+    -  Slides                        com.google.android.apps.docs.editors.slides   
+    -  Snake.io                      com.amelosinteractive.snake                   
+    -  Solfin App                    cr.didi.solfinapp                             
+    -  Solitaire                     com.microsoft.microsoftsolitairecollection    
+    -  SoundCloud                    com.soundcloud.android                        
+    -  SoundHound                    com.melodis.midomiMusicIdentifier.freemium    
+    -  Speedtest                     org.zwanoo.android.speedtest                  
+    -  Spotify                       com.spotify.music                             
+    -  Steam                         com.valvesoftware.android.steam.community     
+    -  Substack                      com.substack.app                              
+    -  Super Dim                     com.tasca.superdim                            
+    -  Taco App CR                   com.qmsoluciones.tacobellcrapp                
+    -  Tasty Travels                 com.fatmerge.global                           
+    -  Teams                         com.microsoft.teams                           
+    -  Telegram                      org.telegram.messenger                        
+    -  Temu                          com.einnovation.temu                          
+    -  Termux                        com.termux                                    
+    -  Text Editor                   ru.androidtools.texteditor                    
+    -  Themes                        com.hihonor.android.thememanager              
+    -  Threads                       com.instagram.barcelona                       
+    -  Thunderbird                   net.thunderbird.android                       
+    -  TikTok                        com.zhiliaoapp.musically                      
+    -  Tips                          com.hihonor.tips                              
+    -  Translate                     com.google.android.apps.translate             
+    -  Tripo AI                      ai.holymolly.tripo3daimodel                   
+    -  Truecaller                    com.truecaller                                
+    -  Twitch                        tv.twitch.android.app                         
+    -  Uber                          com.ubercab                                   
+    -  Uber Eats                     com.ubercab.eats                              
+    -  Varial                        org.stellar.freighterwallet                   
+    -  Vibe                          ai.mistral.chat                               
+    -  Video Player                  com.hihonor.hnvideoplayer                     
+    -  Viki                          com.viki.android                              
+    -  WPS Office                    cn.wps.moffice_eng                            
+    -  Waifu2x                       es.appnestlabs.waifu2x                        
+    -  Waze                          com.waze                                      
+    -  WeTV                          com.tencent.qqlivei18n                        
+    -  Weather                       com.hihonor.android.totemweather              
+    -  WhatsApp Business             com.whatsapp.w4b                              
+    -  Whiteout Survival             com.gof.global                                
+    -  WiFi Data                     com.pierwiastek.wifidata                      
+    -  Wink                          com.fintechla.wink                            
+    -  Word                          com.microsoft.office.word                     
+    -  World Money                   com.worldcoin                                 
+    -  Wuthering Waves               com.kurogame.wutheringwaves.global            
+    -  Xiaomi Earbuds                com.mi.earphone                               
+    -  YuTalk                        com.begamob.ai.learn.chinese                  
+    -  Zello                         com.loudtalks                                 
+    -  Zenless Zone Zero             com.HoYoverse.Nap                             
+    -  Zoom                          us.zoom.videomeetings                         
+    -  bilibili                      com.bilibili.app.in                           
+    -  flutter_longterm_rental_demo  app-de-control-debuggable      
+    -  inDrive                       sinet.startup.inDriver                        
+    -  koi_app                       cr.didi.koi_app                               
+    -  µTorrent                      com.utorrent.client                           

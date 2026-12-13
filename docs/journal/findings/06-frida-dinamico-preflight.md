@@ -16,7 +16,7 @@
 | 6 | `frida-ps -D 192.168.1.86:5555` y `-ai` | ¿Enumera procesos/apps vía WiFi? | **Sí**: lista procesos y `29960 CCCBR com.orbitas.cccbr_app` |
 | 7 | `frida -D … -p 29960 -e "console.log(Java.available)"` | La prueba: attach a CCCBR | ❌ `Failed to attach: unable to access process with pid 29960` |
 | 8 | `frida -D … -f com.orbitas.cccbr_app` (spawn) | Alternativa: nacer instrumentada | ❌ `Failed to spawn: unexpectedly timed out while waiting for app to launch` |
-| 9 | Control: attach a la demo **debuggable** `app-de-control-debuggable` (pid 10988) | ¿El bloqueo es de CCCBR o es general? | ❌ También `unable to access process` → sin root, el frida-server como `shell` no puede ptracear apps de otro uid **en este equipo**, ni siquiera debuggable |
+| 9 | Control: lanzar la demo **debuggable** `app-de-control-debuggable` y attach (pid 10988) | ¿El bloqueo es de CCCBR o es general? | ❌ También `unable to access process` → sin root, el frida-server como `shell` no puede ptracear apps de otro uid **en este equipo**, ni siquiera debuggable. Nota: este paso abrió la demo en la pantalla del teléfono (solo se lanzó su launcher, sin tocar datos) — no confundir con CCCBR, abierta en el paso 7 (`29960 CCCBR com.orbitas.cccbr_app` en `frida-ps -ai`) |
 | 10 | `pkill frida-server` | Limpieza | Server detenido, teléfono en estado normal |
 
 Logs: `logs/frida_*.txt`, `logs/cccbr_dumpsys.txt`.
