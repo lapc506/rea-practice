@@ -1,0 +1,60 @@
+=== PERSISTENCIA: paquetes ===
+sqflite: 0
+drift: 0
+moor: 0
+isar: 0
+hive: 0
+sembast: 0
+objectbox: 0
+realm: 0
+shared_preferences: 7
+    package:shared_preferences/src/shared_preferences_legacy.dart
+    package:shared_preferences_android/src/messages.g.dart
+    package:shared_preferences_android/src/messages.g.jni.dart
+    package:shared_preferences_android/src/shared_preferences_android.dart
+    package:shared_preferences_platform_interface/method_channel_shared_preferences.dart
+    package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart
+flutter_secure_storage: 10
+    package:flutter_secure_storage/flutter_secure_storage.dart
+    package:flutter_secure_storage/options/android_options.dart
+    package:flutter_secure_storage/options/apple_options.dart
+    package:flutter_secure_storage/options/ios_options.dart
+    package:flutter_secure_storage/options/linux_options.dart
+    package:flutter_secure_storage/options/macos_options.dart
+path_provider: 5
+    package:path_provider/path_provider.dart
+    package:path_provider_android/src/path_provider.g.dart
+    package:path_provider_android/src/path_provider_android_real.dart
+    package:path_provider_platform_interface/path_provider_platform_interface.dart
+    package:path_provider_platform_interface/src/method_channel_path_provider.dart
+sqlite: 0
+floor: 0
+encrypt: 0
+mmkv: 0
+hive_flutter: 0
+
+=== PERSISTENCIA: simbolos ===
+SharedPreferences: 50
+    init:SharedPreferencesApiRegistrar$$Methods|_id_setEncodedStringList
+    SharedPreferencesApiRegistrar$$Methods|_id_getInstance
+    init:SharedPreferencesApiRegistrar|_new$
+FlutterSecureStorage: 5
+    MethodChannelFlutterSecureStorage
+    FlutterSecureStoragePlatform
+    FlutterSecureStorage
+Database: 0
+openDatabase: 0
+Box<: 0
+Isar: 2
+    Isara ang $modalRouteContentName
+    Isara
+cached_network_image: 0
+DefaultCacheManager: 0
+CacheManager: 0
+getApplicationDocumentsDirectory: 0
+getTemporaryDirectory: 1
+    getTemporaryDirectory
+
+=== archivos .db / claves storage ===
+   MAPBOX_ACCESS_TOKEN no encontrado en .env
+   MAPBOX_ACCESS_TOKEN

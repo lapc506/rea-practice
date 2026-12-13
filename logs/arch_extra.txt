@@ -1,0 +1,138 @@
+fromJson: 79  toJson: 4
+dio_cache hits: ['package:audioplayers/src/audio_cache.dart']
+
+token-ish short strings:
+   CommentToken
+   _token@908436587
+   HtmlTokenizer
+   nameToken
+   CancelToken
+   TokenParserExtension|token
+   getRefreshToken
+   _tokenRE@767501537
+   CancelToken.
+   ParseErrorToken
+   MAPBOX_ACCESS_TOKEN no encontrado en .env
+   DoctypeToken
+   consumeKeyboardToken
+   _token@917212526
+   init:_token@908436587
+   _httpOverridesToken@17463476
+   _ioOverridesToken@16069316
+   package:html/src/token.dart
+   _tokenize@1254041982
+   Unexpected end tag token (%(name)s) in the frameset phase. Ignored.
+   init:_token@855310402
+   Unexpected start tag token (%(name)s) in the after body phase.
+   _token@1610348855
+   idToken
+   _addToken@1430230995
+   init:_token@827193830
+   _token@855310402
+   Unexpected end tag token (%(name)s) in the after body phase.
+   _token@911045225
+   TagToken
+   getAccessToken
+   init:_token@834089322
+   verifyToken
+   refreshToken
+   _isValidToken@17463476
+   PlatformGoogleIdTokenCredential(displayName:
+   init:nonToken
+   get:currentStringToken
+   init:_token@269156501
+   emitCurrentToken
+   RootIsolateToken
+   PlatformConfigurationNativeApi::GetRootIsolateToken
+   StartTagToken.
+   init:_httpOverridesToken@17463476
+   _tokenizeFieldValue@17463476
+   _refreshToken@966152061
+   package:google_sign_in/src/token_types.dart
+   _tokenIsAppropriate@1430230995
+   _nativeGoogleIdToken@1160072950
+   Unexpected start tag token (%(name)s) in the frameset phase. Ignored.
+   package:petitparser/src/parser/action/token.dart
+   _token@902043202
+   SpaceCharactersToken
+   EndTagToken
+   AuthenticationTokenData$
+   _token@913332722
+   init:_token@903103871
+   package:dio/src/cancel_token.dart
+   _tokenFromOptions@966152061
+   _isToken@17463476
+   get:currentTagToken&
+   _token@403368761
+   setAccessToken
+   Token
+   _token@269156501
+   nonToken
+   Pastel tokens, low chroma palettes (32).
+   _getNextToken@1032191337
+   , serverClientIdForForcedRefreshToken:
+   init:_ioOverridesToken@16069316
+   id_token
+   package:petitparser/src/core/token.dart
+   CharactersToken
+   , idToken:
+   init:_token@913332722
+   saveAccessToken
+   init:_token@902043202
+   Tokens and palettes match source color.
+   init:_token@1610348855
+   _token@903103871
+   __getRootIsolateToken@35065589
+   HtmlTokenizer.
+   init:_instanceTokens@858304592
+   returnSecureToken
+   MAPBOX_ACCESS_TOKEN
+   saveRefreshToken
+   init:_token@911045225
+   package:html/src/tokenizer.dart
+   PlatformAuthorizationResult(accessToken:
+   init:token
+   _isTokenChar@17463476
+   init:_token@403368761
+   _token@827193830
+   TokenParser
+   token
+   dev.flutter.pigeon.mapbox_maps_flutter._MapboxOptions.setAccessToken
+   cancelToken
+   init:_token@1511110083
+   _instanceTokens@858304592
+   _token@834089322
+   _token@1511110083
+   StringToken|
+   returnTokens
+   get:currentDoctypeToken
+   _clientToken@1435381795
+   Unexpected start tag token (%(name)s in the select phase. Ignored.
+   init:_token@917212526
+   StartTagToken
+   `const Object()` cannot be used as the token.
+   refresh_token
+   init:_tokenRE@767501537
+   accessToken
+   PlatformGoogleIdTokenCredential
+   StringToken.
+   The CancelToken was cancelled multiple times with different reason:
+
+secure storage pigeon/methods:
+   package:flutter_secure_storage_platform_interface/src/method_channel_flutter_secure_storage.dart
+   MethodChannelFlutterSecureStorage
+   package:flutter_secure_storage/options/android_options.dart
+   FlutterSecureStoragePlatform
+   package:flutter_secure_storage/options/ios_options.dart
+   flutter_secure_storage_service
+   package:flutter_secure_storage/options/apple_options.dart
+   FlutterSecureStorage
+   package:flutter_secure_storage_platform_interface/flutter_secure_storage_platform_interface.dart
+   MethodChannelFlutterSecureStorage.
+   package:flutter_secure_storage/options/linux_options.dart
+   plugins.it_nomads.com/flutter_secure_storage
+   FlutterSecureStoragePlatform.
+   package:flutter_secure_storage/options/macos_options.dart
+   package:flutter_secure_storage/flutter_secure_storage.dart
+   package:flutter_secure_storage/options/windows_options.dart
+   package:flutter_secure_storage_platform_interface/src/options.dart

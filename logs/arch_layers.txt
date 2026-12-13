@@ -1,0 +1,31 @@
+total dart propio: 194
+
+=== por carpeta (segmento) ===
+Counter({'screens': 62, 'widgets': 54, 'services': 32, 'models': 21, 'providers': 16})
+
+=== por feature (features/<x>) ===
+  main: 64 files | models=8 services=11 providers=10 screens=13 widgets=21
+  broker: 44 files | models=1 services=6 providers=2 screens=33 widgets=6
+  publication: 22 files | models=5 services=4 providers=0 screens=5 widgets=8
+  auth: 11 files | models=2 services=2 providers=1 screens=3 widgets=3
+  app_version: 6 files | models=1 services=1 providers=1 screens=1 widgets=2
+  chat: 6 files | models=1 services=1 providers=0 screens=4 widgets=0
+  notifications: 6 files | models=1 services=1 providers=1 screens=1 widgets=2
+  brands: 5 files | models=1 services=1 providers=1 screens=1 widgets=1
+  offers: 4 files | models=1 services=1 providers=0 screens=1 widgets=1
+
+=== keywords Clean/Hexagonal ===
+domain 0 []
+usecase 0 []
+use_case 0 []
+repository 0 []
+entity 0 []
+datasource 0 []
+data_source 0 []
+dto 1 ['features/auth/models/role_dto.dart']
+mapper 0 []
+port 12 ['features/broker/screens/broker_portfolio_screen.dart', 'features/broker/screens/portfolio/allies_tab.dart', 'features/broker/screens/portfolio/marketplace_ads_screen.dart', 'features/broker/screens/portfolio/my_properties_tab.dart', 'features/broker/screens/portfolio/website_tab.dart']
+adapter 0 []
+
+=== sufijos de archivo ===
+Counter({'_screen': 37, '_service': 29, '_provider': 12, '_tab': 12, '_skeleton': 6, '_model': 5, '_providers': 4, '_storage': 3, '_helper': 1, '_dto': 1})

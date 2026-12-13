@@ -1,0 +1,15 @@
+=== DART (libapp.so strings, total lineas=72141) ===
+privados con hash  _nombre@<digitos>       : 9168
+mixin applications _MixinApplication...@  : 464
+inicializadores init:                      : 781
+metodos pigeon |_id_                       : 80
+clases anonimas/sinteticas $$              : 167
+nombres cortos 1-2 chars (A, B0, Z3...)    : 21
+
+=== DEX decompilado por JADX (work/jadx_base/sources) ===
+total .java: 4619
+en paquetes top-level ofuscados (A, A0, B2...): 1409
+en paquetes legibles (com/, io/, dev/...): 3210
+top-level mas frecuentes: [('com', 1553), ('androidx', 184), ('p056m', 117), ('io', 108), ('p097v3', 99), ('p109y3', 86), ('G', 73), ('Y3', 66), ('X', 65), ('p063n1', 51), ('p030g0', 45), ('b4', 44), ('V0', 43), ('h4', 39), ('p084s0', 38)]
+archivos ExternalSyntheticLambda: 1
+clases con patron Abstract/C<digitos> en nombre: 434 ['C0486z.java', 'C0477p.java', 'C0463f.java', 'C0476o.java', 'C0461e.java', 'C0462e0.java', 'C0467h.java', 'C0457c.java']

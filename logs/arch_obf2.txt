@@ -1,0 +1,4 @@
+clases cuyo nombre original DEX corto difiere del display JADX (anotacion renamed from): 2225
+de ellas, clase original de 1-2 letras (tipico R8): 2190
+ejemplos originales: ['a', 'a', 'a', 'a', 'a', 'a', 'k', 'a', 'k', 'k', 'l', 'a', 'k', 'k', 'a']
+archivos en paquetes top-level sinteticos/cortos (p056m, G, Y3...): 2348

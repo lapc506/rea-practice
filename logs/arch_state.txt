@@ -1,0 +1,65 @@
+TOTAL strings lines: 72141
+
+=== STATE MANAGEMENT: paquetes en snapshot ===
+riverpod: 30
+    package:riverpod/src/common/string.dart
+    package:riverpod/src/common/result.dart
+    package:riverpod/src/core/async_value.dart
+    package:riverpod/src/providers/provider.dart
+    package:riverpod/src/core/scheduler.dart
+    package:riverpod/src/framework.dart
+flutter_bloc: 0
+bloc: 0
+provider: 3
+    package:riverpod/src/core/provider/notifier_provider.dart
+    package:riverpod/src/core/provider/provider.dart
+    package:riverpod/src/core/provider/functional_provider.dart
+getx: 0
+mobx: 0
+hooks_riverpod: 0
+state_notifier: 1
+    package:state_notifier/state_notifier.dart
+flutter_hooks: 0
+signals: 0
+watch_it: 0
+lesscode: 0
+flutter_modular: 0
+triple: 0
+states_rebuilder: 0
+
+=== STATE MANAGEMENT: simbolos/clases ===
+StateNotifier: 9
+    At least listener of the StateNotifier 
+    StateNotifierProvider.
+    StateNotifierProvider
+    AutoDisposeStateNotifierProviderBuilder
+NotifierProvider: 12
+    A NotifierProvider returned a Notifier instance that is already associated
+    NotifierProviders are expected to always create a new Notifier instance.
+    StateNotifierProvider.
+    NotifierProvider
+ChangeNotifier: 10
+    _MixinApplication191&Iterable&ChangeNotifier@18353248
+    _MixinApplication177&Object&DiagnosticableTreeMixin&ChangeNotifier@18353248
+    _MixinApplication232&Object&ChangeNotifier@18353248
+    _MixinApplication188&ChangeNotifier&WidgetsBindingObserver@18353248
+ValueNotifier: 3
+    _MixinApplication249&ValueNotifier&WidgetsBindingObserver@18353248
+    ValueNotifier
+    _MixinApplication175&ValueNotifier&WidgetsBindingObserver@18353248
+BlocProvider: 0
+Cubit: 0
+GetxController: 0
+GetView: 0
+StoreOf: 0
+@observable: 0
+ConsumerWidget: 1
+    ConsumerWidget
+ConsumerStatefulWidget: 1
+    ConsumerStatefulWidget
+HookConsumer: 0
+WidgetRef: 2
+    WidgetRef
+    BaseWidgetRef
+Riverpod: 0
+Equatable: 0
