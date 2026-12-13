@@ -17,7 +17,7 @@
   - `prm-research/`: `cloudbeds.md`, `pricelabs.md`, `xamplify.md`, `market.md`,
     `webprop.md`, `index.md`, `ledger.md`, `raw/webprop-billing-deck.md`
   - `fase2-frida/capture-summary.md`, `socketio-lab/index.md`,
-    `wasi-crawl/crawl-resultados.md`, landing `labs/index.md` (ex-README)
+    `wasi-crawl/crawl-resultados.md`, landing `website/docs/labs/index.md` (ex-README)
 - **Packets intactos** (`packets/*.md`, ya kebab-case): son los contratos de origen de
   cada worker; la evidencia se fusiona por competidor, la procedencia no se borra.
 - **Ledger por competidor**: una fila por archivo-tema (Chozi y Lendara fusionados

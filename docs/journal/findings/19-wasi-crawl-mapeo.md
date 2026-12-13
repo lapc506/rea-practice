@@ -1,9 +1,9 @@
 # 19 — Crawl completo de la guía WASI (Scrapling, vía subagente herdr) y mapeo WASI→CCCBR
 
-> Delegado con /subagents-opencode a `wasi-worker` (packet `labs/wasi-crawl/packets/wasi-crawl.md`).
+> Delegado con /subagents-opencode a `wasi-worker` (packet `website/docs/labs/wasi-crawl/packets/01-wasi-crawl.md`).
 > Crawler: `labs/wasi-crawl/crawl_wasi.py` (Scrapling Fetcher) → espejo local en
 > `work/wasi-docs-mirror/` (gitignored; `index.json` con sha256 por página).
-> Reporte completo del worker: `website/docs/labs/wasi-crawl/crawl-resultados.md`.
+> Reporte completo del worker: `website/docs/labs/wasi-crawl/01-crawl-resultados.md`.
 
 ## Cobertura del crawl
 

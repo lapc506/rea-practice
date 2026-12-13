@@ -14,13 +14,13 @@ Fase 2 Frida). Los artefactos no-markdown (scripts, `raw/`) quedan fuera del sit
 ## Índices principales
 
 - [PRM research — síntesis](./prm-research/index.md)
-- [WASI crawl — resultados](./wasi-crawl/crawl-resultados.md)
-- [Competidores — Chozi búsqueda](./competitors-research/chozi.md)
-- [Competidores — Lendara](./competitors-research/lendara.md)
-- [Competidores — Grok Bot Directory](./competitors-research/grok-bot.md)
-- [API testing (Newman) — resultados](./api-testing/newman.md)
-- [API testing (Playwright) — resultados](./api-testing/playwright.md)
-- [API testing (Dart) — resultados](./api-testing/dart-dogfood.md)
+- [WASI crawl — resultados](./wasi-crawl/01-crawl-resultados.md)
+- [Competidores — Chozi búsqueda](./competitors-research/02-chozi.md)
+- [Competidores — Lendara](./competitors-research/03-lendara.md)
+- [Competidores — Grok Bot Directory](./competitors-research/04-grok-bot.md)
+- [API testing (Newman) — resultados](./api-testing/02-newman.md)
+- [API testing (Playwright) — resultados](./api-testing/03-playwright.md)
+- [API testing (Dart) — resultados](./api-testing/01-dart-dogfood.md)
 - [Socket.IO lab](./socketio-lab/index.md)
 
 ## Regla de navegación

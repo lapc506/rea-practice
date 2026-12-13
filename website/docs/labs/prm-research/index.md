@@ -56,9 +56,9 @@ No existe un archivo titulado literalmente «gap-analysis». El análisis de bre
 
 | Capa | Archivo | Qué contiene |
 |---|---|---|
-| Evidencia completa (worker) | `website/docs/labs/wasi-crawl/crawl-resultados.md` §4 (tabla campo a campo), §5 «Foco: áreas», §7 pull-vs-push y evidencia faltante | Las dos frases salen de ahí, fila por fila |
+| Evidencia completa (worker) | `website/docs/labs/wasi-crawl/01-crawl-resultados.md` §4 (tabla campo a campo), §5 «Foco: áreas», §7 pull-vs-push y evidencia faltante | Las dos frases salen de ahí, fila por fila |
 | Destilado (finding) | `docs/journal/findings/19-wasi-crawl-mapeo.md` puntos 3–4 | Resumen ejecutivo de las pérdidas |
-| Superficie sitio/docs | `docs/arquitectura.md`, `website/docs/arquitectura.md`, `website/docs/endpoints/wasi-import.md` | Mencionan la pérdida de `private_area`/unidades |
+| Superficie sitio/docs | `docs/arquitectura.md`, `website/docs/03-arquitectura.md`, `website/docs/endpoints/05-wasi-import.md` | Mencionan la pérdida de `private_area`/unidades |
 
 Este research PRM (finding 20) agrega la capa de comparación de mercado contra ese gap.
 

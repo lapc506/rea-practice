@@ -2,7 +2,7 @@
 
 > Delegado con /subagents-opencode a 5 workers (`prm-cloudbeds`, `prm-pricelabs`,
 > `prm-xamplify`, `prm-market`, `prm-webprop`; packets y ledger en
-> `labs/prm-research/packets/` + `website/docs/labs/prm-research/ledger.md`).
+> `labs/prm-research/packets/` + `website/docs/labs/prm-research/07-ledger.md`).
 > Síntesis integradora del controlador: `website/docs/labs/prm-research/index.md`.
 > Método: Scrapling en los 5 slices (markitdown vía `uvx` solo para el PDF de Webprop);
 > clones xAmplify únicamente en `/tmp/opencode/xamplify-prm-core` y `...-prm-ui`.
@@ -23,8 +23,8 @@
 ## ¿Dónde está el gap-analysis?
 
 No hay un archivo llamado «gap-analysis»: el análisis es la tabla de mapeo de
-`website/docs/labs/wasi-crawl/crawl-resultados.md` §4–§5 (destilada en el finding 19, puntos 3–4, y resumida
-en `docs/arquitectura.md` / `website/docs/endpoints/wasi-import.md`).
+`website/docs/labs/wasi-crawl/01-crawl-resultados.md` §4–§5 (destilada en el finding 19, puntos 3–4, y resumida
+en `docs/arquitectura.md` / `website/docs/endpoints/05-wasi-import.md`).
 
 ## Veredicto PRM (por slice)
 

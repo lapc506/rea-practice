@@ -11,7 +11,7 @@ sidebar_position: 1
 > inventario), **PRM del mercado** (homónimos y capacidades) y **Competidores** (una página
 > «CCCBR vs XYZ» por competidor, con sus API calls inspeccionadas).
 > Fuentes primarias en el repo: `docs/journal/findings/19-wasi-crawl-mapeo.md`,
-> `website/docs/labs/wasi-crawl/crawl-resultados.md`, `docs/journal/findings/20-prm-research-y-gap-wasi.md`,
+> `website/docs/labs/wasi-crawl/01-crawl-resultados.md`, `docs/journal/findings/20-prm-research-y-gap-wasi.md`,
 > `website/docs/labs/prm-research/index.md` y `website/docs/labs/competitors-research/` (evidencia cruda navegable
 > en la pestaña **Labs**).
 
@@ -31,7 +31,7 @@ flowchart LR
 La ingesta conserva los **códigos crudos** de WASI (`externalPropertyType`,
 `externalStatusOnPage`, `externalAvailability`, `importSource='WASI'`,
 `externalSyncedAt`), pero **descarta o colapsa** otros campos (detalle en
-[Mapa campo a campo](./wasi/mapa.md)).
+[Mapa campo a campo](./01-wasi/01-mapa.md)).
 
 ## Veredicto
 
