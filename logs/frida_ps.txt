@@ -1,0 +1,236 @@
+  PID  Name
+-----  -------------------------------------------------------------------------------------------------
+ 3682  .dataservices                                                                                    
+ 3597  .qtidataservices                                                                                 
+ 1908  AGPService                                                                                       
+17052  App Market                                                                                       
+19429  Calendar                                                                                         
+19988  Chrome                                                                                           
+19656  Gallery                                                                                          
+17692  Google                                                                                           
+11974  Google Play Store                                                                                
+20008  Google TV                                                                                        
+ 1849  HwServiceHost                                                                                    
+18040  Instagram                                                                                        
+20192  Maps                                                                                             
+18276  Meta AI                                                                                          
+ 6024  Microsoft SwiftKey Keyboard                                                                      
+18603  Photos                                                                                           
+ 3663  SIM Toolkit                                                                                      
+11401  Settings                                                                                         
+12331  Software update                                                                                  
+ 4008  System Manager                                                                                   
+17807  WhatsApp                                                                                         
+19435  X                                                                                                
+20290  YouTube                                                                                          
+19781  YouTube Music                                                                                    
+16530  adbd                                                                                             
+ 2040  adsprpcd                                                                                         
+ 1081  android.hardware.atrace@1.0-service                                                              
+ 1438  android.hardware.audio.service.honor                                                             
+ 1439  android.hardware.bluetooth@1.0-service-qti                                                       
+ 1082  android.hardware.boot@1.2-service                                                                
+ 1440  android.hardware.camera.provider@2.4-service_64                                                  
+ 1443  android.hardware.cas@1.2-service                                                                 
+ 1852  android.hardware.gatekeeper@1.0-service-qti                                                      
+ 1445  android.hardware.gnss-aidl-service-qti                                                           
+ 1458  android.hardware.health-service.qti                                                              
+ 1935  android.hardware.media.omx@1.0-service                                                           
+ 6429  android.hardware.nfc@1.2-service.snxxx                                                           
+ 1464  android.hardware.power-service                                                                   
+ 1027  android.hardware.security.keymint-service-qti                                                    
+ 1466  android.hardware.sensors@2.1-service.multihal                                                    
+ 1468  android.hardware.thermal@2.0-service.qti-v2                                                      
+ 1476  android.hardware.usb@1.2-service-qti                                                             
+ 1433  android.hidl.allocator@1.0-service                                                               
+ 9928  android.process.acore                                                                            
+11628  android.process.media                                                                            
+ 1078  android.system.suspend-service                                                                   
+ 1620  aptouch_daemon                                                                                   
+16746  artd                                                                                             
+  412  audioadsprpcd                                                                                    
+ 1524  audioserver                                                                                      
+11399  bms_auth                                                                                         
+11400  bms_behavior                                                                                     
+ 1142  bms_event                                                                                        
+11396  bms_soc                                                                                          
+ 1635  bsoh                                                                                             
+ 1909  cameraserver                                                                                     
+ 2041  cdsprpcd                                                                                         
+ 1937  cnd                                                                                              
+ 2089  cnss-daemon                                                                                      
+ 4289  com.android.bluetooth                                                                            
+14446  com.android.externalstorage                                                                      
+ 3546  com.android.networkstack.process                                                                 
+ 5777  com.android.nfc                                                                                  
+19478  com.android.providers.calendar                                                                   
+ 3236  com.android.systemui                                                                             
+13198  com.android.vending:background                                                                   
+18810  com.android.vending:quick_launch                                                                 
+18468  com.facebook.appmanager                                                                          
+ 2413  com.facebook.services                                                                            
+18536  com.facebook.system                                                                              
+11600  com.google.android.adservices.api                                                                
+  482  com.google.android.as                                                                            
+19885  com.google.android.as.oss                                                                        
+ 3730  com.google.android.ext.services                                                                  
+14874  com.google.android.gms                                                                           
+26543  com.google.android.gms.unstable                                                                  
+17728  com.google.android.googlequicksearchbox:googleapp                                                
+19875  com.google.android.googlequicksearchbox:search                                                   
+16972  com.google.android.packageinstaller                                                              
+15464  com.google.android.permissioncontroller                                                          
+ 4620  com.google.android.projection.gearhead:car                                                       
+16599  com.google.android.projection.gearhead:provider                                                  
+ 5708  com.google.android.providers.media.module                                                        
+16936  com.google.android.setupwizard                                                                   
+19963  com.google.android.tts                                                                           
+16814  com.google.android.verifier                                                                      
+17542  com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+16426  com.google.android.webview:webview_service                                                       
+ 4293  com.hihonor.android.launcher                                                                     
+ 5448  com.hihonor.android.pushagent.HiPushService                                                      
+10802  com.hihonor.aod                                                                                  
+17256  com.hihonor.appmarket:lite                                                                       
+32103  com.hihonor.assetsync                                                                            
+ 6504  com.hihonor.awareness                                                                            
+14259  com.hihonor.awareness:dp.ofdb                                                                    
+28948  com.hihonor.brain                                                                                
+14767  com.hihonor.coauthservice                                                                        
+12010  com.hihonor.detectrepair                                                                         
+ 5815  com.hihonor.drsp                                                                                 
+16984  com.hihonor.gameassistant                                                                        
+ 3641  com.hihonor.hiview                                                                               
+15367  com.hihonor.hndockbar                                                                            
+ 4217  com.hihonor.iaware                                                                               
+15105  com.hihonor.id                                                                                   
+27025  com.hihonor.id:core                                                                              
+ 9583  com.hihonor.id:persistent                                                                        
+15807  com.hihonor.imedia.sws                                                                           
+19007  com.hihonor.magazine                                                                             
+ 4383  com.hihonor.msdp                                                                                 
+ 5873  com.hihonor.nearby                                                                               
+13744  com.hihonor.searchservice                                                                        
+ 4247  com.hihonor.securityserver                                                                       
+15697  com.hihonor.systemmanager                                                                        
+13108  com.hihonor.systemmanager:security_scan                                                          
+ 3462  com.hihonor.systemserver                                                                         
+ 3624  com.qti.phone                                                                                    
+30127  com.qti.qcc                                                                                      
+ 4706  com.qualcomm.location                                                                            
+ 1526  credstore                                                                                        
+ 1428  diag-router                                                                                      
+ 1911  displayengineserver                                                                              
+ 2178  distributedfiledaemon                                                                            
+ 1798  drmserver                                                                                        
+ 1503  dspservice                                                                                       
+ 1913  dubaid                                                                                           
+ 1804  emcomd                                                                                           
+ 2181  gatekeeper                                                                                       
+ 1528  gpuservice                                                                                       
+16105  hilogd                                                                                           
+ 1639  hisecd                                                                                           
+ 2183  hiview                                                                                           
+ 1959  hwpged                                                                                           
+  999  hwservicemanager                                                                                 
+ 1914  iGraphicsservice                                                                                 
+ 2829  ims_rtp_daemon                                                                                   
+ 1950  imsdaemon                                                                                        
+ 1917  incidentd                                                                                        
+    1  init                                                                                             
+  287  init                                                                                             
+ 1918  installd                                                                                         
+ 1354  ip6tables-restore                                                                                
+ 1999  ipacm                                                                                            
+ 1989  ipacm-diag                                                                                       
+ 1353  iptables-restore                                                                                 
+ 1079  keystore                                                                                         
+  976  lmkd                                                                                             
+ 2171  loc_launcher                                                                                     
+20678  logcat                                                                                           
+  974  logd                                                                                             
+16466  mdnsd                                                                                            
+ 1922  media.extractor                                                                                  
+ 1926  media.metrics                                                                                    
+ 1927  mediaserver                                                                                      
+ 2046  mediaswcodec                                                                                     
+ 2122  mlid                                                                                             
+25703  msm_irqbalance.conf                                                                              
+ 1344  netd                                                                                             
+ 2005  netmgrd                                                                                          
+ 1031  oeminfo_nvm_server                                                                               
+ 1518  pd-mapper                                                                                        
+ 1933  perfservice                                                                                      
+ 1777  pm-proxy                                                                                         
+ 1521  pm-service                                                                                       
+ 2017  port-bridge                                                                                      
+ 1532  powerlogd                                                                                        
+  363  prng_seeder                                                                                      
+ 2197  qcc-vendor                                                                                       
+ 1436  qccsyshal@1.2-service                                                                            
+ 1889  qcrilNrd                                                                                         
+ 1891  qcrilNrd                                                                                         
+ 2026  qsap_qapeservice                                                                                 
+ 1005  qseecomd                                                                                         
+ 2193  qsguard                                                                                          
+ 4719  qspmsvc                                                                                          
+ 1534  rmt_storage                                                                                      
+  979  servicemanager                                                                                   
+21645  sockets                                                                                          
+ 1084  sscrpcd                                                                                          
+ 2116  ssgqmigd                                                                                         
+ 1343  statsd                                                                                           
+ 1928  storaged                                                                                         
+ 1531  surfaceflinger                                                                                   
+ 1901  system_server                                                                                    
+ 1411  tee_adapter_daemon                                                                               
+ 1536  tftp_server                                                                                      
+ 1930  thermal-daemon                                                                                   
+ 4740  thermal-engine-v2                                                                                
+ 1323  time_daemon                                                                                      
+ 2200  tloc_daemon                                                                                      
+ 1151  tombstoned                                                                                       
+ 1845  traced                                                                                           
+ 1840  traced_probes                                                                                    
+  289  ueventd                                                                                          
+ 7025  usap64                                                                                           
+10988  usap64                                                                                           
+29960  usap64                                                                                           
+11395  usb_port                                                                                         
+ 1480  vendor.display.color@1.0-service                                                                 
+ 2208  vendor.honor.hardware.biometrics.fingerprint@2.2-service                                         
+ 1898  vendor.honor.hardware.biometrics.hwfacerecognize@1.1-service                                     
+ 1486  vendor.honor.hardware.hwdisplay.displayengine@1.2-service                                        
+ 1487  vendor.honor.hardware.hwdisplay@1.3-service                                                      
+ 1488  vendor.honor.hardware.hwfactoryinterface@1.1-service                                             
+ 1489  vendor.honor.hardware.hwfs@1.0-service                                                           
+ 1491  vendor.honor.hardware.hwhiview.service                                                           
+ 4738  vendor.honor.hardware.hwsched@1.0-service                                                        
+ 1426  vendor.honor.hardware.hwsecurity-service                                                         
+ 1492  vendor.honor.hardware.iawareperf@1.0-service                                                     
+ 4836  vendor.honor.hardware.isf@1.0-service                                                            
+ 1493  vendor.honor.hardware.light@2.0-service                                                          
+ 1494  vendor.honor.hardware.motion@1.0-service                                                         
+ 1498  vendor.honor.hardware.power@1.0-service                                                          
+ 2019  vendor.honor.hardware.sensors@1.2-service                                                        
+ 1499  vendor.honor.hardware.tp@1.1-service                                                             
+ 3193  vendor.honor.hardware.wifi@1.2-service                                                           
+ 1500  vendor.qti.hardware.capabilityconfigstore@1.0-service                                            
+ 1501  vendor.qti.hardware.display.allocator-service                                                    
+ 1502  vendor.qti.hardware.display.composer-service                                                     
+ 1479  vendor.qti.hardware.memtrack-service                                                             
+ 1504  vendor.qti.hardware.perf-hal-service                                                             
+ 1029  vendor.qti.hardware.qseecom@1.0-service                                                          
+ 1083  vendor.qti.hardware.qteeconnector@1.0-service                                                    
+ 1505  vendor.qti.hardware.servicetracker@1.2-service                                                   
+ 1506  vendor.qti.hardware.vibrator.service                                                             
+ 1508  vendor.qti.media.c2@1.0-service                                                                  
+ 1510  vendor.qti.qspmhal@1.0-service                                                                   
+ 2191  virtual_keyboard                                                                                 
+ 1000  vndbinder                                                                                        
+ 1030  vold                                                                                             
+ 3499  webview_zygote                                                                                   
+ 1931  wificond                                                                                         
+ 2213  xtra-daemon                                                                                      
+ 1346  zygote                                                                                           
+ 1345  zygote64                                                                                         
