@@ -1,0 +1,16 @@
+{
+  "name": "socketio-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Laboratorio Socket.IO v4: servidor de ejemplo + CLI cliente para API testing desde la PC",
+  "scripts": {
+    "server": "node server.mjs",
+    "client": "node client.mjs",
+    "test": "node test-lab.mjs"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  }
+}

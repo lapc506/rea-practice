@@ -1,0 +1,4 @@
+List of devices attached
+ACALJV6107G01016       device usb:3-1 product:LGN-LX2NFC model:LGN_LX2 device:HNLGN-QL transport_id:2
+192.168.1.86:5555      device product:LGN-LX2NFC model:LGN_LX2 device:HNLGN-QL transport_id:3
+

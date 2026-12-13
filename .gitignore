@@ -25,3 +25,6 @@ logs/lsusb.txt
 logs/wlan0_*.txt
 logs/wifi_test.txt
 logs/prop_release.txt
+
+# Labs Node
+labs/*/node_modules/

@@ -1,0 +1,5 @@
+[cli] conectado a http://localhost:3000/chat id=6nqeeCV316QbGxULAAAA
+-> ping-ack [42]
+<- server:hello [{"message":"bienvenido al lab","socketId":"6nqeeCV316QbGxULAAAA"}]
+[cli] ack: {"pong":42}
+[cli] disconnect (io client disconnect)

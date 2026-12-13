@@ -1,0 +1,10 @@
+[cli] comandos: emit <evento> <json> | join <sala> | ping | quit
+-> chat:join ["lobby"]
+[cli] conectado a http://localhost:3000/chat id=s54ElgS2tYhZmpr5AAAA
+<- server:hello [{"message":"bienvenido al lab","socketId":"s54ElgS2tYhZmpr5AAAA"}]
+[cli] ack: {"status":"ok","rooms":["s54ElgS2tYhZmpr5AAAA","lobby"]}
+-> chat:message [{"room":"lobby","text":"hola desde CLI"}]
+[cli] ack: {"status":"ok","room":"lobby"}
+-> ping-ack [1797191881695]
+[cli] ack: {"pong":1797191881695}
+[cli] disconnect (io client disconnect)

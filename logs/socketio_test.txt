@@ -1,0 +1,32 @@
+
+> socketio-lab@1.0.0 test
+> node test-lab.mjs
+
+[fake-socket] PASS emit registrado + evento disparado a mano
+[server] Socket.IO lab en http://localhost:36663/chat (token demo: demo-token)
+[adapter] create-room U4BeXZ6nfWStSAf4AAAA
+[adapter] join-room  U4BeXZ6nfWStSAf4AAAA <- U4BeXZ6nfWStSAf4AAAA
+[server] /chat connect U4BeXZ6nfWStSAf4AAAA auth-user=-
+[adapter] create-room 7q2r2wBdk1Vm0XbsAAAB
+[adapter] join-room  7q2r2wBdk1Vm0XbsAAAB <- 7q2r2wBdk1Vm0XbsAAAB
+[server] /chat connect 7q2r2wBdk1Vm0XbsAAAB auth-user=-
+[integracion] PASS handshake sin token rechazado por middleware
+[adapter] create-room lobby
+[adapter] join-room  lobby <- U4BeXZ6nfWStSAf4AAAA
+[server] U4BeXZ6nfWStSAf4AAAA entro a la sala lobby
+[adapter] join-room  lobby <- 7q2r2wBdk1Vm0XbsAAAB
+[server] 7q2r2wBdk1Vm0XbsAAAB entro a la sala lobby
+[integracion] PASS A recibio el mensaje de B en la sala lobby: {"room":"lobby","text":"hola A","from":"7q2r2wBdk1Vm0XbsAAAB","ts":"2026-12-13T19:57:43.985Z"}
+[integracion] PASS payload sin text -> ack de error: {"status":"error","error":"payload.text requerido (string no vacio)"}
+[integracion] PASS broadcasting excluyo al emisor (socket.to(room))
+
+TODOS LOS TESTS PASS
+[adapter] leave-room U4BeXZ6nfWStSAf4AAAA <- U4BeXZ6nfWStSAf4AAAA
+[adapter] delete-room U4BeXZ6nfWStSAf4AAAA
+[adapter] leave-room lobby <- U4BeXZ6nfWStSAf4AAAA
+[server] /chat disconnect U4BeXZ6nfWStSAf4AAAA (client namespace disconnect)
+[adapter] leave-room 7q2r2wBdk1Vm0XbsAAAB <- 7q2r2wBdk1Vm0XbsAAAB
+[adapter] delete-room 7q2r2wBdk1Vm0XbsAAAB
+[adapter] leave-room lobby <- 7q2r2wBdk1Vm0XbsAAAB
+[adapter] delete-room lobby
+[server] /chat disconnect 7q2r2wBdk1Vm0XbsAAAB (client namespace disconnect)
