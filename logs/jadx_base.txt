@@ -1,0 +1,3 @@
+INFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 3149 (0%)INFO  - progress: 480 of 3149 (15%)INFO  - progress: 808 of 3149 (25%)INFO  - progress: 983 of 3149 (31%)INFO  - progress: 1216 of 3149 (38%)INFO  - progress: 1460 of 3149 (46%)INFO  - progress: 1735 of 3149 (55%)INFO  - progress: 2178 of 3149 (69%)INFO  - progress: 2532 of 3149 (80%)INFO  - progress: 2832 of 3149 (89%)INFO  - progress: 3132 of 3149 (99%)                                                             ERROR - finished with errors, count: 19

@@ -1,0 +1,4 @@
+package:/data/app/~~2t0gN1CAtV4DsDJfFZPdfg==/com.orbitas.cccbr_app-z2WWCsotx8erzkYDV10UFw==/base.apk
+package:/data/app/~~2t0gN1CAtV4DsDJfFZPdfg==/com.orbitas.cccbr_app-z2WWCsotx8erzkYDV10UFw==/split_config.arm64_v8a.apk
+package:/data/app/~~2t0gN1CAtV4DsDJfFZPdfg==/com.orbitas.cccbr_app-z2WWCsotx8erzkYDV10UFw==/split_config.es.apk
+package:/data/app/~~2t0gN1CAtV4DsDJfFZPdfg==/com.orbitas.cccbr_app-z2WWCsotx8erzkYDV10UFw==/split_config.xhdpi.apk

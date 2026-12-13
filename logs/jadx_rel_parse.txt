@@ -1,0 +1,7 @@
+v1.5.7
+jadx-1.5.7.zip https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip
+jadx-gui-1.5.7-mac-aarch64.dmg https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-gui-1.5.7-mac-aarch64.dmg
+jadx-gui-1.5.7-mac-x86_64.dmg https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-gui-1.5.7-mac-x86_64.dmg
+jadx-gui-1.5.7-win.zip https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-gui-1.5.7-win.zip
+jadx-gui-1.5.7-with-jre-win.zip https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-gui-1.5.7-with-jre-win.zip
+jadx-gui-1.5.7.msi https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-gui-1.5.7.msi

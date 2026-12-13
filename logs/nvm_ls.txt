@@ -1,0 +1,6 @@
+0.40.1
+       v24.22.1  [0;37m (LTS: Krypton)[0m
+       v24.22.2  [0;37m (LTS: Krypton)[0m
+       v24.22.3  [0;37m (LTS: Krypton)[0m
+       v24.23.0  [0;37m (LTS: Krypton)[0m
+       v24.24.0  [1;32m (Latest LTS: Krypton)[0m

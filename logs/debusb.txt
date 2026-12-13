@@ -1,0 +1,7 @@
+total 0
+drwxr-xr-x 6 root root 120 Dec 13 13:35 .
+drwxr-xr-x 3 root root  60 Dec 13 13:35 ..
+drwxr-xr-x 2 root root  60 Dec 13 13:35 001
+drwxr-xr-x 2 root root 100 Dec 13 13:38 002
+drwxr-xr-x 2 root root 200 Dec 13 13:43 003
+drwxr-xr-x 2 root root  60 Dec 13 13:35 004

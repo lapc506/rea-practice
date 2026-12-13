@@ -1,0 +1,2 @@
+v3.0.3
+apktool_3.0.3.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar

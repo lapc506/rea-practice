@@ -1,0 +1,34 @@
+java          : /usr/lib/jvm/java-17-openjdk-amd64/bin/java
+python3       : /usr/bin/python3
+pip3          : /usr/bin/pip3
+git           : /usr/bin/git
+curl          : /usr/bin/curl
+wget          : /usr/bin/wget
+jadx          : MISSING
+apktool       : MISSING
+apkanalyzer   : MISSING
+aapt          : MISSING
+aapt2         : MISSING
+apksigner     : MISSING
+zipalign      : MISSING
+adb           : /usr/bin/adb
+frida         : MISSING
+objection     : MISSING
+r2            : MISSING
+radare2       : MISSING
+ghidra        : MISSING
+cargo         : /home/kvttvrsis/.cargo/bin/cargo
+go            : /snap/bin/go
+node          : /home/kvttvrsis/.local/bin/node
+npm           : /home/kvttvrsis/.local/bin/npm
+npx           : /home/kvttvrsis/.local/bin/npx
+docker        : /usr/bin/docker
+podman        : /usr/bin/podman
+unzip         : /usr/bin/unzip
+zip           : /usr/bin/zip
+file          : /usr/bin/file
+sha256sum     : /usr/bin/sha256sum
+strings       : /usr/bin/strings
+Python 3.14.4
+v26.8.2
+11.19.1

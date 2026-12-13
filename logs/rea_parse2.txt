@@ -1,0 +1,126 @@
+== evidence/rea_search_main_raw.txt
+{
+  "engine": {
+    "name": "jadx-headless-mcp",
+    "version": "0.8.0",
+    "artifact_sha256": "4b9a01c23845c123c217840182d2b5f2c26a7ca20dec3d08810b310fc80a2372",
+    "source_revision": "2b2a560e8035169f75e3c4f1695e773f9c0eebd0",
+    "worker_count": 1,
+    "heap_limit_mib": 7756
+  },
+  "query": "MainActivity",
+  "total_classes": 4620,
+  "matches": [
+    "com.orbitas.cccbr_app.MainActivity"
+  ],
+  "next_offset": null,
+  "duplicate_names": [],
+  "coverage": "complete"
+}
+
+== evidence/rea_mainactivity_raw.txt
+{
+  "engine": {
+    "name": "jadx-headless-mcp",
+    "version": "0.8.0",
+    "artifact_sha256": "4b9a01c23845c123c217840182d2b5f2c26a7ca20dec3d08810b310fc80a2372",
+    "source_revision": "2b2a560e8035169f75e3c4f1695e773f9c0eebd0",
+    "worker_count": 1,
+    "heap_limit_mib": 7756
+  },
+  "class_name": "com.orbitas.cccbr_app.MainActivity",
+  "methods": [
+    {
+      "name": "<init>",
+      "reported_signature": "<init>(): void",
+      "overload_index": 0,
+      "is_constructor": true,
+      "dex_descriptor": "()V"
+    }
+  ],
+  "fields": [],
+  "inner_classes": []
+}
+
+== arm64 artifact summary ==
+{
+  "inspection_id": "ai_d9d8472fc4b980066271d138f41863ab33636d88cbf426101c3c4d36b5e46df6",
+  "subject": {
+    "manifest_id": "agm_95182c6f0a536804d90c9ab9e3c4bb3d9a0fad28d235d4f260d7f4d2e10c220c",
+    "root_artifact_id": "art_88ac15c696fc7e7149f242bcb4827556be4854669b2e4c5b76f736b65fa7ccb2",
+    "root_sha256": "a4df357e732ef6c5e11d52ca08aca4ca78b65af3b3339a48391b7c3d75b62ba2",
+    "root_format": "apk"
+  },
+  "substeps": [
+    {
+      "substep_id": "ais_070e8eaa1923d8dd9cdc539b62a4aa747a1a8f1192bff52b72daf7604ca941e0",
+      "operation": "inventory_artifact",
+      "status": "completed",
+      "evidence_id": "ev_708cd8d18a00762519c82ffe4787e4cead3c60d62210ac32f479cb2852f8d9a7",
+      "evidence": {
+        "evidence_id": "ev_708cd8d18a00762519c82ffe4787e4cead3c60d62210ac32f479cb2852f8d9a7",
+        "evidence_format": 2,
+        "subject": {
+          "identity": {
+            "kind": "file",
+            "sha256": "a4df357e732ef6c5e11d52ca08aca4ca78b65af3b3339a48391b7c3d75b62ba2",
+            "selection": null,
+            "format": "apk",
+            "architecture": null
+          },
+          "name": "split_config.arm64_v8a.apk",
+          "local_path": "/home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/work/apk/split_config.arm64_v8a.apk"
+        },
+        "provider": {
+          "id": "rea-artifact-graph",
+          "name": "REA safe artifact graph provider",
+          "version": "1"
+        },
+        "analysis_profile": null,
+        "predicate_type": "rea.analysis",
+        "operation": "inventory_artifact",
+        "parameters": {
+          "integrity_policy": "fail"
+        },
+        "raw_result": null,
+        "normalized_result": {
+          "manifest": {
+            "manifest_id": "agm_95182c6f0a536804d90c9ab9e3c4bb3d9a0fad28d235d4f260d7f4d2e10c220c",
+            "root_artifact_id": "art_88ac15c696fc7e7149f242bcb4827556be4854669b2e4c5b76f736b65fa7ccb2",
+            "root_sha256": "a4df357e732ef6c5e11d52ca08aca4ca78b65af3b3339a48391b7c3d75b62ba2",
+            "root_format": "apk",
+            "graph_sha256": "189c53c597f73393a40f82219558ba73bbf9a6426f27e97dfc9dc38acc0fd039",
+            "node_count": 13,
+            "occurrence_count": 13,
+            "edge_count": 12
+          },
+          "nodes": [
+            {
+              "artifact_id": "art_085590a6995a9952daccbef107c170504b8c42e7e6faae1af3ec6bf240becb23",
+              "format": "file",
+              "sha256": "1d9c2a02a93816ff5c7ae64f9aad02c23de49dc514620db1a7ad624d2a83679c",
+              "size": 32,
+              "media_type": null,
+              "architecture": null,
+              "content_state": "embedded",
+              "limitations": []
+            },
+            {
+              "artifact_id": "art_41a4f20e7e766a9b36a21114123db9b3fe148b94cffc9cdcdc7ceb3540bcb1f8",
+              "format": "file",
+              "sha256": "0677b7e785df04c8ff6530892c2e522ca9e7ba736e210d83aa965cc0796d45bc",
+              "size": 1040,
+              "media_type": null,
+              "architecture": null,
+              "content_state": "embedded",
+              "limitations": []
+            },
+            {
+              "artifact_id": "art_4a51b41eb2b062a69428a6ce216569e1c8461064a272ec5ff572764075e28605",
+              "format": "elf",
+              "sha256": "d0da22345897703fccea2ac64f57bdf03d4b5c816cfe64629b7de567f2047ed3",
+              "size": 131432,
+              "media_type": null,
+              "architecture": "arm64",
+              "content_state": "embedded",
+       

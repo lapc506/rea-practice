@@ -1,0 +1,2 @@
+total 14M
+-rw-rw-r-- 1 kvttvrsis kvttvrsis 14M Dec 13 13:44 jadx-headless-mcp-0.8.0-all.jar

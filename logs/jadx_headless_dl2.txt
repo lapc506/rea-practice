@@ -1,0 +1,5 @@
+** Resuming transfer from byte position 13856768
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0 25 27.45M  25  7.00M   0      0  5.68M      0   00:04   00:01   00:03  7.00M 66 27.45M  66 18.17M   0      0  8.15M      0   00:03   00:02   00:01  9.09M100 27.45M 100 27.45M   0      0  8.96M      0   00:03   00:03          9.09M100 27.45M 100 27.45M   0      0  8.96M      0   00:03   00:03          9.09M100 27.45M 100 27.45M   0      0  8.96M      0   00:03   00:03          9.09M

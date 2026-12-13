@@ -1,0 +1,4 @@
+<title[^>]*>([^<]+)</title> ['CCCBR - Apps on Google Play']
+itemprop=.name[^>]*content=.([^"]+) []
+"text":"([^"]{10,120})" []
+len 1178700

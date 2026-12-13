@@ -1,0 +1,27 @@
+# Artefactos descargados / extraídos (reproducibles desde el teléfono vía adb pull)
+work/
+tools/jadx-*.zip
+tools/apktool_*.jar
+tools/jadx-dist/
+tools/jadx-headless/
+~/.local/share/rea/
+
+# HTMLs de mirrors/Play descargados como evidencia efímera
+*.html
+
+# Salidas voluminosas de decompiladores
+work/jadx_base/
+work/apktool_base/
+work/apk/
+
+# Evidencia REA completa (contiene manifiesto decodificado con claves de cliente) y datos del dispositivo
+evidence/rea_android_package_full.json
+logs/pm_list.txt
+logs/pm_list2.txt
+logs/pm_thirdparty.txt
+logs/honor_usb.txt
+logs/adb_*.txt
+logs/lsusb.txt
+logs/wlan0_*.txt
+logs/wifi_test.txt
+logs/prop_release.txt

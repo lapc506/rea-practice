@@ -1,0 +1,43 @@
+</span>
+                    
+                </div>
+              
+            </div>
+          </div>
+        </a>
+      
+    </div>
+  </div>
+
+        </div>  
+      </div>
+    </div>
+  </div>
+
+  <div class="captcha-modal">
+    <h2>Verification Code</h2>
+    <p class="desc">Enter the code as you see in the image, and then click &#34;Next&#34;.</p>
+    <div class="captcha">
+      <input type="text" id="captcha" placeholder="Verification code" maxlength="10">
+      <img data-src="https://a.apkpure.com/captcha" src="https://a.apkpure.com/captcha?0.3052554040417912" alt="captcha" class="captcha-img">
+    </div>
+    <div class="error">The verification code is incorrect!</div>
+    <button 
+      class="captcha-send" 
+      data-loading="Downloading"
+      data-url="https://a.apkpure.com/api/v1/region_download"
+    >
+      Next
+    </button>
+  </div>
+  <style>.cmt-top-bg{background:#49ca88;background-image:linear-gradient(90deg, #49ca88 0%, #a3c259 100%);background-position:top right;background-repeat:no-repeat;background-size:contain;padding-bottom:110px;background-attachment:fixed;min-height:360px !important;position:relative}.email_login_box{display:none}.cmt-top-rounded{position:absolute;margin-top:-100px;z-index:9;overflow:hidden}.cmt-popup{z-index:99;padding:0;box-shadow:0px 4px 32px rgba(0,0,0,0.12);position:relative;background:#FFF;width:auto;max-width:400px;margin:-370px auto 50px;border-radius:4px}.cmt-top-rounded path{fill:#fff;stroke:#fff}#googleLoginBtn{margin:0 0 16px 0;height:44px}#googleLoginBtn>div>div>div[role="button"]{height:40px}#googleLoginBtn>div>div>div[ro
+
+---
+
+<form class="formsearch searching-show"
+                  method="get"
+                  action="https://apkpure.com/search"
+                  onsubmit="onSearchSubmit(event)"
+                >
+<form id="login_form">
+<form id="login_form">

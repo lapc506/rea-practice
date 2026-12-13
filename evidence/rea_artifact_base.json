@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "evidence_id": "ev_8d4e8df0550f8d44bc1edd2dc0eda6b9f64e82d0908c463d33f8e6a52cca8897",
+    "evidence_format": 2,
+    "subject": {
+      "identity": {
+        "kind": "file",
+        "sha256": "72525196e79513b6593f127fbf678417e8db70040033697d3763d56587f6a2ac",
+        "selection": null,
+        "format": "apk",
+        "architecture": null
+      },
+      "name": "base.apk",
+      "local_path": "/home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/work/apk/base.apk"
+    },
+    "provider": {
+      "id": "rea-analysis-view",
+      "name": "REA analysis view projection",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis-view",
+    "operation": "inspect_analysis_view",
+    "parameters": {
+      "parent_evidence_id": "ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042",
+      "view": {
+        "kind": "summary"
+      }
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "kind": "summary",
+      "view": {
+        "kind": "summary"
+      },
+      "parent_evidence_id": "ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042",
+      "parent_digest": "a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042",
+      "view_digest": "aeba6d9ceeac6ea2e51554e032ebde79d2aae2fd9089684c13c9a6301e3c2095",
+      "artifact": {
+        "path": "/home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/work/apk/base.apk",
+        "sha256": "72525196e79513b6593f127fbf678417e8db70040033697d3763d56587f6a2ac"
+      },
+      "coverage": {
+        "status": "complete-within-view",
+        "examined": 971,
+        "total": 971,
+        "next_offset": null,
+        "exhausted": true
+      },
+      "limitations": [
+        "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+        "ZIP inventory lists central-directory entries only. Non-entry bytes, including leading bytes before the first entry such as a self-extractor stub, an APK Signing Block before the central directory or a ZIP comment after it, are not occurrences."
+      ],
+      "unknowns": [
+        "Inventory does not establish application runtime behavior or complete format-specific analysis."
+      ],
+      "parent_operation": "inspect_artifact",
+      "summary": {
+        "source_coverage": {
+          "scope": "container-entries",
+          "status": "complete"
+        },
+        "manifest": {
+          "manifest_id": "agm_2b8e04e8e9405334ef0879aaab59eed18f7fe954793f19f362d1ad5ea7328cf3",
+          "root_artifact_id": "art_931d244bb30d25760c4c9b87cc8195a9d3f6dff0b07c9dd2ac04f471a82ea6c7",
+          "root_sha256": "72525196e79513b6593f127fbf678417e8db70040033697d3763d56587f6a2ac",
+          "root_format": "apk",
+          "graph_sha256": "a04bc80ac7ac7fa5c89cb3535216d67b1be8b991615e74b49fff9da941119caa",
+          "node_count": 284,
+          "occurrence_count": 344,
+          "edge_count": 343
+        },
+        "available_counts": {
+          "nodes": 284,
+          "occurrences": 344,
+          "edges": 343,
+          "integrity_contradictions": 0
+        },
+        "observed_entry_kind_counts": {
+          "file": 344,
+          "directory": 0,
+          "symlink": 0,
+          "slice": 0
+        },
+        "source_complete": true,
+        "inventory_evidence_ids": [
+          "ev_1bd89e7442123a609871a528300c9ef1d04f1e49e4aa2e7c11cddbce451fb188"
+        ],
+        "inspection": {
+          "coverage": {
+            "status": "complete-within-substeps",
+            "substeps_completed": 1,
+            "observations_retained": 1,
+            "observations_omitted": 0,
+            "hypotheses_retained": 0,
+            "hypotheses_omitted": 0,
+            "unexplored_branches_retained": 0,
+            "unexplored_branches_omitted": 0,
+            "next_probes_retained": 0,
+            "next_probes_omitted": 0
+          },
+          "unexplored_branches": []
+        },
+        "limitation_count": 2
+      }
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "ZIP inventory lists central-directory entries only. Non-entry bytes, including leading bytes before the first entry such as a self-extractor stub, an APK Signing Block before the central directory or a ZIP comment after it, are not occurrences."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "/home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/work/apk/base.apk"
+      }
+    ],
+    "evidence_links": [
+      "ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042"
+    ],
+    "caller_input_path": "/home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/work/apk/base.apk"
+  },
+  "evidence_bundle": {
+    "path": "/home/kvttvrsis/.cache/rea/evidence/f7f4db8a745bd779f2e70ba558be314fb6edc171800eaf7fa533601e095a2cfb.json",
+    "bytes": 779329,
+    "record_sha256": "9dbdeb4ce41a83060b838297a0dab12fef78db3d3bec4cda5a861701675b8da6"
+  },
+  "delivery": {
+    "kind": "agent-budget-summary",
+    "setting": "delivery.agent_result_budget_bytes",
+    "budget_bytes": 32768,
+    "budget_source": "default",
+    "budget_minimum": 4096,
+    "budget_maximum": 10485760,
+    "complete_bytes": 391294,
+    "estimated_complete_tokens": 130432,
+    "evidence_id": "ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042",
+    "retained": "cache-file",
+    "next": {
+      "operation": "inspect_analysis_view",
+      "arguments": {
+        "source": {
+          "kind": "evidence-file",
+          "path": "/home/kvttvrsis/.cache/rea/evidence/f7f4db8a745bd779f2e70ba558be314fb6edc171800eaf7fa533601e095a2cfb.json",
+          "evidence_id": "ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042"
+        },
+        "view": {
+          "kind": "evidence-json",
+          "offset": 0
+        }
+      }
+    },
+    "note": "Complete inspect_artifact Evidence ev_a152b4ad1f0bedbf247d742ac65258fa30ad262fe856ab4cf7a78fcef02d7042 is 391294 bytes (about 130432 tokens, estimated at 3 bytes per token), over the agent result budget of 32768 bytes (delivery.agent_result_budget_bytes, source default), so its summary was delivered. Nothing was truncated. It was saved to REA's private retained-Evidence cache, named by its Evidence ID: rea inspect-analysis-view with next.arguments pages its exact JSON. The cache keeps at most delivery.cli_retained_evidence_bytes bytes in total and removes records unused for 7 days. Pass --detail complete for all of it inline, --evidence_output <path> to save it elsewhere, or --no-retain to write nothing."
+  }
+}

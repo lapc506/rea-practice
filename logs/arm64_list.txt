@@ -1,0 +1,17 @@
+Archive:  work/apk/split_config.arm64_v8a.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1040  1981-01-01 01:01   AndroidManifest.xml
+ 15008648  1981-01-01 01:01   lib/arm64-v8a/libapp.so
+  1292896  1981-01-01 01:01   lib/arm64-v8a/libc++_shared.so
+   131432  1981-01-01 01:01   lib/arm64-v8a/libdartjni.so
+     7784  1981-01-01 01:01   lib/arm64-v8a/libdatastore_shared_counter.so
+ 11763360  1981-01-01 01:01   lib/arm64-v8a/libflutter.so
+  6957840  1981-01-01 01:01   lib/arm64-v8a/libmapbox-common.so
+ 18693592  1981-01-01 01:01   lib/arm64-v8a/libmapbox-maps.so
+       32  1981-01-01 01:01   stamp-cert-sha256
+      861  1981-01-01 01:01   META-INF/BNDLTOOL.SF
+     2172  1981-01-01 01:01   META-INF/BNDLTOOL.RSA
+      753  1981-01-01 01:01   META-INF/MANIFEST.MF
+---------                     -------
+ 53860410                     12 files
