@@ -26,7 +26,9 @@
 | broker (CRM/comunidad/portfolio) | 44 | 1 | 6 | 2 | 33 | 6 |
 | publication (editor/flyer/import) | 22 | 5 | 4 | 0 | 5 | 8 |
 | auth | 11 | 2 | 2 | 1 | 3 | 3 |
-| app_version, chat, notifications, brands, offers | 4–6 c/u | 1 c/u | 1 c/u | 0–1 | 1–4 | 0–2 |
+| app_version, chat, notifications, brands* , offers | 4–6 c/u | 1 c/u | 1 c/u | 0–1 | 1–4 | 0–2 |
+
+\* `brands` es el nombre del modelo en el código; en el dominio son **agencias de corredores** (ej. HELCOR Real Estate), no marcas de producto (ver finding 09).
 
 Lectura: cada feature agrupa su UI + estado + servicios + modelos, y `core/` concentra lo
 compartido (`network/dio_client`, `utils/auth_storage|preferences|whatsapp`, `services/google_maps|pdf`,
@@ -58,7 +60,10 @@ uso puntual/transitivo (ej. servicios de Places)—, pero la arquitectura de red
 Tiempo real para chat/presencia: **`socket_io_client`** (21 archivos, ruta `/socket.io`).
 
 Las rutas recuperadas muestran **dos convenciones**, compatibles con los **dos backends Azure** del `.env`
-(la asignación ruta↔host exacta requiere captura de tráfico o Blutter; se marca como inferencia):
+(la asignación ruta↔host exacta requiere captura de tráfico o Blutter; se marca como inferencia).
+**Corrección (finding 08, captura en vivo):** en el happy-path de cliente solo se observó el host
+`cccbr-prod-api.azurewebsites.net`; las familias de rutas conviven posiblemente bajo ese único host.
+Los otros hosts Azure de los strings no aparecieron en la sesión (posiblemente flujos de rol broker).
 
 **Familia A — PascalCase (estilo controladores .NET, property-manager):**
 `Auth/login|register|social-signin|token refresh`, `PropertyAd/featured|ai-search|smart-search{,/map}|by-broker/|my-ad/|chat/conversations|publication-import|publication-review`,

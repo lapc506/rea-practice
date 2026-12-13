@@ -10,7 +10,7 @@
 | Título | APARTAMENTO EN ALQUILER, HEREDIA, LAGUNILLA, TORRES BAMBÚ 106 | idéntico |
 | Precio | ₡385.000 /mes | idéntico |
 | Specs | 1 hab · 1 baño · 1 parq · 48 m² · Condominio Bambú 106 | idéntico |
-| Marca | HELCOR Real Estate (brand 1) | HELCOR Real Estate (brand 1) |
+| Agencia | HELCOR Real Estate — agencia de corredores (en la plataforma figura como *brand* 1, ver nota) | HELCOR Real Estate — agencia de corredores (*brand* 1) |
 | Descripción (og:description) | «APARTAMENTO EN ALQUILER… Precio: ₡385.000 Mide: 48 m²…» | **idéntica** (199 chars comparados) |
 | Fotos (24) | `…/api/storage/imported/wasi/properties/3522/<hash>.jpeg` | `…/api/storage/imported/wasi/properties/5365/<hash>.jpeg` — **mismos hashes** (og:image `f89b82be…` en ambas; galería 1–6 con nombres idénticos) |
 | Origen | «Propiedad importada desde WASI» | «Propiedad importada desde WASI» |
@@ -28,8 +28,12 @@
    registro importado, sin clave única anti-duplicado (dirección+unidad, hash de fotos, precio+specs).
    Alguien (otro agente de la misma marca) volvió a importar/publicar la misma unidad el 12-dic
    sin retirar la ficha del 26-nov.
-2. **Relevos entre agentes de la misma marca (compatible con 1).** HELCOR concentra a ambas
-   agentes: la segunda pudo retomar la captación y republicar; la ficha vieja nunca se desactivó.
+2. **Relevos entre agentes de la misma agencia (compatible con 1).** HELCOR Real Estate es una
+   agencia de corredores de bienes raíces que agrupa a ambas agentes: la segunda pudo retomar
+   la captación y republicar; la ficha vieja nunca se desactivó.
+   *Nota de terminología:* el marketplace modela a las agencias como `brands`
+   (`brandIds=1`, `/marcas/helcor-real-estate`, `storage/brands/1/logo`) — es la etiqueta del
+   sistema, no su naturaleza: HELCOR es una agencia inmobiliaria, no una marca de producto.
 3. **Co-listing deliberado / competencia interna (sin evidencia de intención).** Nada en las fichas
    indica acuerdo de co-listing; a falta de prueba, no se afirma.
 
