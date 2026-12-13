@@ -45,6 +45,19 @@ generada (`/docs/api/…`, con sidebar por tags + badges de método, schema camp
 derecho de request/response con samples cURL/Dart/Go y botón Send**, layout `classic`) va primero
 tanto en sidebar como en navbar; la narrativa quedó como sección secundaria. Verificado con
 screenshot (Chrome DevTools MCP) en `GET /docs/api/get-category-get-all`.
+
+**Ajustes pedidos sobre el panel derecho (verificados con screenshot en `POST /property-offers`):**
+1. **Dart primero:** `themeConfig.languageTabs` empieza con `{language:"dart", variant:"dio"}` —
+   el theme fusiona esa lista sobre la suya y la usa como orden y default.
+2. **REQUEST encima de las opciones:** CSS en `src/css/custom.css` reordena los hijos de
+   `.openapi-right-panel__container` con flexbox (`request-form` 1º, tabs de código 2º, response 3º;
+   la caja de Authorization queda arriba por defecto).
+3. **Samples estilo-app:** el spec incluye `x-codeSamples` Dart «Dio (app)» por operación
+   (instancia compartida + Bearer + `X-CCCBR-*`). **Limitación verificada:** el plugin 5.3 los
+   descarta al generar el MDX (no aparecen en el blob serializado de la operación, con o sin
+   `externalJsonProps`), así que hoy se ven los samples generados (Dart→DIO sí existe como
+   sub-tab); los custom quedan en el `openapi.json` para renderers que sí los honren, sin inventar
+   que la app usa exactamente ese código (el patrón real de `dio_client.dart` se confirma en Fase 2).
 La Fase 2 (Frida Gadget) actualizará los métodos/payloads hoy marcados `detected/inferred`
 directamente sobre el spec, y un `x-evidence` pasará a `observed-app`.
 

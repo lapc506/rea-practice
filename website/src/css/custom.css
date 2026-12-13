@@ -7,3 +7,20 @@
   --ifm-color-primary-lighter: #38497f;
   --ifm-color-primary-lightest: #54679e;
 }
+
+/* Panel derecho de la referencia API: REQUEST (Base URL) encima de las
+   opciones de código; RESPONSE debajo. Estructura del theme:
+   .openapi-right-panel__container > [tabs(code), request-form, response] */
+.openapi-right-panel__container {
+  display: flex;
+  flex-direction: column;
+}
+.openapi-explorer__request-form {
+  order: 1;
+}
+.openapi-tabs__code-container {
+  order: 2;
+}
+.openapi-explorer__response-container {
+  order: 3;
+}

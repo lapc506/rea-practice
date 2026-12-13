@@ -96,7 +96,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Category/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Amenity/get-all": {
@@ -142,7 +149,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Amenity/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/LandUse/get-all": {
@@ -188,7 +202,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/LandUse/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Mode/get-all": {
@@ -234,7 +255,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Mode/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Service/get-all": {
@@ -280,7 +308,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Service/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyStatus/get-all": {
@@ -326,7 +361,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyStatus/get-all',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/exchange-rate/current": {
@@ -369,7 +411,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/exchange-rate/current',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/location/provinces": {
@@ -415,7 +464,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/location/provinces',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyAd/smart-search": {
@@ -518,7 +574,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/smart-search',\n  queryParameters: {'page': 0, 'pageSize': 0, 'sortBy': '<string>', 'typeOperation': '<string>', 'categoryIds': '<string>', 'brandIds': '<string>', 'province': '<string>'},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyAd/active/categories": {
@@ -587,7 +650,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/active/categories',\n  queryParameters: {'brandIds': '<string>', 'province': '<string>', 'typeOperation': '<string>'},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyAd/catalog-counts": {
@@ -664,7 +734,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/catalog-counts',\n  queryParameters: {'typeOperation': '<string>', 'categoryIds': '<string>', 'brandIds': '<string>', 'province': '<string>'},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyAdLikes/summary": {
@@ -719,7 +796,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAdLikes/summary',\n  queryParameters: {'adIds': '<string>'},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/marketplace/presence": {
@@ -774,7 +858,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/marketplace/presence',\n  queryParameters: {'ids': '<string>'},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/brands/public": {
@@ -836,7 +927,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brands/public',\n  queryParameters: {'page': 0, 'pageSize': 0},\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyAd/featured": {
@@ -883,6 +981,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/featured',\n);\nprint(response.data);"
           }
         ]
       }
@@ -932,6 +1037,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/ai-search',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -979,6 +1091,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/smart-search/map',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1038,6 +1157,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/by-broker/<brokerId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1095,6 +1221,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/by-property/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1154,6 +1287,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/my-ad/<adId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1201,6 +1341,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/views',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1250,6 +1397,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/stats/province',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1298,6 +1452,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/chat/conversations',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1345,6 +1506,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/chat/search',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1403,6 +1571,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/conversation/<conversationId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1463,6 +1638,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/PropertyAd/publication-import',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1510,6 +1692,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/publication-import/access',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1559,6 +1748,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/PropertyAd/publication-review',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1607,6 +1803,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAd/publication-review/draft',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1654,6 +1857,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyAdLikes/my-liked-ads',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1711,7 +1921,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/storage/<filePath>',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/PropertyListing/get-property/{propertyId}": {
@@ -1769,6 +1986,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyListing/get-property/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1816,6 +2040,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyListing/my-properties',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1875,6 +2106,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyListing/my-property/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -1922,6 +2160,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyListing/publications',\n);\nprint(response.data);"
           }
         ]
       }
@@ -1981,6 +2226,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/PropertyListing/generate-pdf/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2038,6 +2290,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-title/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2097,6 +2356,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-price/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2154,6 +2420,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-location/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2213,6 +2486,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-photos/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2270,6 +2550,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-video/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2329,6 +2616,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-specs/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2386,6 +2680,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-amenities/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2445,6 +2746,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-description/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2502,6 +2810,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-land-use/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2561,6 +2876,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-property-type/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2618,6 +2940,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-owner-info/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2677,6 +3006,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-social-url/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2734,6 +3070,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-label/<propertyId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -2793,6 +3136,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.patch(\n  '/PropertyListing/update-visibility/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -2848,7 +3198,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/login',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/register": {
@@ -2903,7 +3260,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/register',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/forgot-password": {
@@ -2958,7 +3322,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/forgot-password',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/reset-password-with-otp": {
@@ -3013,7 +3384,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/reset-password-with-otp',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/resend-verification": {
@@ -3068,7 +3446,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/resend-verification',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/social-signin": {
@@ -3123,7 +3508,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Auth/social-signin',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/login": {
@@ -3178,7 +3570,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/login',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/register": {
@@ -3233,7 +3632,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/register',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/email-signin": {
@@ -3288,7 +3694,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/email-signin',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/broker-login": {
@@ -3343,7 +3756,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/broker-login',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/refresh": {
@@ -3398,7 +3818,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/refresh',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/send-otp": {
@@ -3453,7 +3880,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/send-otp',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/verify-otp": {
@@ -3508,7 +3942,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/verify-otp',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/reset-password-with-otp": {
@@ -3563,7 +4004,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/reset-password-with-otp',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/social-signin": {
@@ -3618,7 +4066,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/social-signin',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/auth/social-signup": {
@@ -3673,7 +4128,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/auth/social-signup',\n  data: {...},  // payload según esquema\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/Auth/social-status": {
@@ -3720,6 +4182,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Auth/social-status',\n);\nprint(response.data);"
           }
         ]
       }
@@ -3769,6 +4238,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/users/me',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -3816,6 +4292,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brokers/me',\n);\nprint(response.data);"
           }
         ]
       }
@@ -3865,6 +4348,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brokers/profile',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -3912,6 +4402,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brokers/active',\n);\nprint(response.data);"
           }
         ]
       }
@@ -3961,6 +4458,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brokers/province/count',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4008,6 +4512,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brands/mine',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4063,7 +4574,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/brands/public/<brandRef>',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/chats/direct": {
@@ -4110,6 +4628,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/chats/direct',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4159,6 +4684,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/chats/groups',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4206,6 +4738,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/chats/discover',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4255,6 +4794,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/chats/online/users',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4303,6 +4849,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/feed/posts',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4350,6 +4903,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/notifications/unread-count',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4409,6 +4969,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/feed/posts/<postId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4467,6 +5034,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/feed/comments/<postId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4514,6 +5088,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/notifications/read-all',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4564,6 +5145,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/crm/contacts',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4622,6 +5210,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/crm/contacts/<contactId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4671,6 +5266,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/crm/deals',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4729,6 +5331,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/crm/deals/<dealId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4778,6 +5387,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/crm/deal-stages',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4838,6 +5454,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/Appointment/create',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4885,6 +5508,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/Appointment/my',\n);\nprint(response.data);"
           }
         ]
       }
@@ -4944,6 +5574,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/property-offers',\n  data: {'offeredAmount': 0.0, 'amount': 0.0, 'conversationId': '<string>', 'adId': 0},\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -4993,6 +5630,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/property-offers/received',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5052,6 +5696,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/property-offers/ad/<adId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5108,6 +5759,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/property-offers/conversation/<conversationId>',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5178,6 +5836,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/property-offers/<offerId>/counteroffer',\n  data: {'amount': 0.0, 'offeredAmount': 0.0},\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5235,6 +5900,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/property-offers/<offerId>/accept',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5294,6 +5966,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/property-offers/<offerId>/reject',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5352,6 +6031,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/property-offers/<offerId>/cancel',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5399,6 +6085,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/broker-website/properties',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5458,6 +6151,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/broker-website/properties/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5505,6 +6205,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/broker-website/settings',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5560,7 +6267,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/broker-website/settings/public/<brandRef>',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/allies/suggestions": {
@@ -5607,6 +6321,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/allies/suggestions',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5656,6 +6377,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/allies/properties',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5703,6 +6431,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/allies/request',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5752,6 +6487,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/allies/requests/sent',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5799,6 +6541,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/allies/requests/received',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5848,6 +6597,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/allies/status/bulk',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -5895,6 +6651,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/homogeneous-zones/map',\n);\nprint(response.data);"
           }
         ]
       }
@@ -5962,6 +6725,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/homogeneous-zones/at',\n  queryParameters: {'lat': '<string>', 'lng': '<string>'},\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -6009,6 +6779,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/opportunities/customer-requests',\n);\nprint(response.data);"
           }
         ]
       }
@@ -6068,6 +6845,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/opportunities/marketplace/<opportunityId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -6126,6 +6910,13 @@
           {
             "BearerAuth": []
           }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/rewards/shares/<propertyId>',\n);\nprint(response.data);"
+          }
         ]
       }
     },
@@ -6173,6 +6964,13 @@
         "security": [
           {
             "BearerAuth": []
+          }
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.get(\n  '/app-version/latest',\n);\nprint(response.data);"
           }
         ]
       }
@@ -6229,7 +7027,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/analytics/session',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/analytics/page-view": {
@@ -6284,7 +7089,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/analytics/page-view',\n);\nprint(response.data);"
+          }
+        ]
       }
     },
     "/analytics/event": {
@@ -6339,7 +7151,14 @@
             }
           }
         },
-        "security": []
+        "security": [],
+        "x-codeSamples": [
+          {
+            "lang": "dart",
+            "label": "Dio (app)",
+            "source": "// Patrón de la app: instancia Dio compartida (core/network/dio_client.dart)\n// con interceptores Authorization + X-CCCBR-Client/Session/Visitor.\nfinal response = await dio.post(\n  '/analytics/event',\n);\nprint(response.data);"
+          }
+        ]
       }
     }
   },

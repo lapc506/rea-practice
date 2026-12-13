@@ -12,7 +12,21 @@ const config = {
     api: {
       layout: "classic",
       sidebarMethodBadges: true,
+      hideGeneratedSnippets: true,
     },
+    languageTabs: [
+      { language: "dart", variant: "dio" },
+      { language: "curl" },
+      { language: "http" },
+      { language: "javascript" },
+      { language: "go" },
+      { language: "java" },
+      { language: "csharp" },
+      { language: "php" },
+      { language: "python" },
+      { language: "nodejs" },
+      { language: "shell" },
+    ],
     navbar: {
       title: "CCCBR API",
       items: [
