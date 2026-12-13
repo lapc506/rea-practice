@@ -1,0 +1,57 @@
+=== A. Repository ===
+archivos Dart propios con 'repository' en el nombre: []
+strings con 'Repository': 0 total; con 'cccbr_app': 0
+
+=== B. Patrones GoF: tokens en strings y en archivos propios ===
+AbstractFactory: strings=0 archivos-propios=[]
+Prototype: strings=5 archivos-propios=[]
+    _RenderSliverPrototypeExtentList@475197657
+    _SliverPrototypeExtentListElement@475197657
+    _caretPrototype@77245603
+    _computeCaretPrototype@77245603
+Flyweight: strings=0 archivos-propios=[]
+Memento: strings=0 archivos-propios=[]
+Visitor: strings=27 archivos-propios=[]
+    TreeVisitor
+    X-CCCBR-Visitor
+    XmlEventVisitor
+    XmlHasVisitor
+TemplateMethod: strings=0 archivos-propios=[]
+Template Method: strings=0 archivos-propios=[]
+Builder (palabra): strings=2 con-contexto-cccbr_app=0 ej=['Builder', 'There are several ways to avoid this problem. The simplest is to use a Builder to get a context that is "under" the Scaffold. For an example of this, please see the documentation for Scaffold.of():']
+Bridge (palabra): strings=0 con-contexto-cccbr_app=0 ej=[]
+Command (palabra): strings=0 con-contexto-cccbr_app=0 ej=[]
+Iterator (palabra): strings=3 con-contexto-cccbr_app=0 ej=['()Ljava/util/Iterator;', 'Iterator', 'java/util/Iterator']
+
+=== C. Servicios (rol repositorio) ===
+archivos *_service.dart propios: 30
+   package:cccbr_app/core/analytics/analytics_service.dart
+   package:cccbr_app/core/services/google_maps_service.dart
+   package:cccbr_app/core/services/property_pdf_service.dart
+   package:cccbr_app/core/services/user_location_service.dart
+   package:cccbr_app/features/app_version/services/app_version_service.dart
+   package:cccbr_app/features/auth/services/auth_service.dart
+   package:cccbr_app/features/auth/services/google_sign_in_service.dart
+   package:cccbr_app/features/brands/services/brand_service.dart
+   package:cccbr_app/features/broker/services/broker_ad_service.dart
+   package:cccbr_app/features/broker/services/broker_crm_service.dart
+   package:cccbr_app/features/broker/services/broker_property_service.dart
+   package:cccbr_app/features/broker/services/broker_website_service.dart
+   package:cccbr_app/features/broker/services/community_chat_service.dart
+   package:cccbr_app/features/broker/services/homogeneous_zone_service.dart
+   package:cccbr_app/features/chat/services/chat_service.dart
+   package:cccbr_app/features/main/services/ai_search_service.dart
+   package:cccbr_app/features/main/services/boundary_service.dart
+   package:cccbr_app/features/main/services/broker_service.dart
+   package:cccbr_app/features/main/services/catalog_service.dart
+   package:cccbr_app/features/main/services/customer_request_service.dart
+   package:cccbr_app/features/main/services/exchange_rate_service.dart
+   package:cccbr_app/features/main/services/favorite_collections_service.dart
+   package:cccbr_app/features/main/services/google_places_service.dart
+   package:cccbr_app/features/main/services/listing_match_service.dart
+   package:cccbr_app/features/main/services/property_service.dart
+   package:cccbr_app/features/notifications/services/notification_service.dart
+   package:cccbr_app/features/offers/services/property_offer_service.dart
+   package:cccbr_app/features/publication/services/publication_import_service.dart
+   package:cccbr_app/features/publication/services/publication_rewards_service.dart
+   package:cccbr_app/features/publication/services/publication_service.dartl

@@ -21,5 +21,7 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 14 | `14-wasi-crm-comunicacion.md` | WASI: la APK no habla con el CRM (`wasi`=0 en el binario); el backend importa server-to-server con `id_company`/`wasi_token` de la agencia hacia registros `IMP-*` |
 | 15 | `15-api-schema-openapi-docusaurus.md` | Schema completo reconstruido (`website/openapi.json`, 117 operaciones con `x-evidence`) renderizado estilo Holocron con docusaurus-openapi-docs (build estático OK) |
 | 16 | `16-dogfood-api-testing.md` | Dogfood con subagentes herdr (Playwright/Newman/Dart-Dio): catálogos y PropertyAd verificados en vivo (13+29+7 PASS), forma real de smart-search/brands y 401 volcados al spec; resto sigue sin verificar |
+| 17 | `17-bff-y-patrones.md` | ¿BFF o backend compartido? (veredicto: compartido, monolito modular) + patrones observables con nivel de confianza por patrón |
+| 18 | `18-verify-evidence-ishikawa-patrones.md` | /verify-evidence + /ishikawa sobre «sin evidencia de estos patrones / *Repository=0 / backend caja negra»: PASS acotado, NOT VERIFIABLE absoluto, causa raíz y contra-medida (Fase 2/3) |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.
