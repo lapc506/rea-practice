@@ -1,0 +1,142 @@
+/oferta/: 43 unicas
+    Aceptar oferta
+    Cancelar mi oferta
+    Cancelar oferta
+    Cancelaste esta oferta.
+    Cancelaste la oferta
+    Contraoferta de
+    Contraoferta del corredor
+    Contraoferta enviada.
+    Contraoferta recibida
+    Contraofertar
+    Cuando recibas una oferta por una propiedad, aparecer
+    El corredor hizo una contraoferta. Puedes aceptarla, rechazarla o proponer otro monto.
+    Enviar contraoferta
+    Enviar oferta
+
+/contraoferta/: 10 unicas
+    Contraoferta de
+    Contraoferta del corredor
+    Contraoferta enviada.
+    Contraoferta recibida
+    Contraofertar
+    El corredor hizo una contraoferta. Puedes aceptarla, rechazarla o proponer otro monto.
+    Enviar contraoferta
+    Enviaste una contraoferta. Ahora responde el comprador.
+    Monto de tu contraoferta
+    Tu contraoferta
+
+/negoci/: 17 unicas
+    Cerrar negocio
+    Crear negocio
+    Editar negocio
+    Eliminar negocio
+    En negociaci
+    Error al cargar negocios
+    Historial de negociaci
+    La negociaci
+    Monto en negociaci
+    Negocio sin nombre
+    Negocios
+    No se pudo guardar el negocio
+    Nuevo negocio
+    Se acepta negociaci
+
+/firma/: 22 unicas
+    Confirma los datos antes de publicar.
+    Confirma tu contrase
+    Confirma tu correo
+    Confirmada
+    Confirmar
+    Confirmar Contrase
+    Confirmar contrase
+    Confirmar eliminaci
+    Cuenta creada! Revisa tu correo para confirmarla.
+    Cuenta creada. Revisa tu correo para confirmarla.
+    Datos por confirmar
+    Debes confirmar tu correo antes de iniciar sesi
+    Google sign-in: canceled (revisar SHA-1 de firma y OAuth client si el usuario no cancel
+    No pudimos confirmar el anuncio. Selecciona la propiedad de nuevo para comprobar su estado.
+
+/firmar/: 13 unicas
+    Confirmar
+    Confirmar Contrase
+    Confirmar contrase
+    Confirmar eliminaci
+    Cuenta creada! Revisa tu correo para confirmarla.
+    Cuenta creada. Revisa tu correo para confirmarla.
+    Datos por confirmar
+    Debes confirmar tu correo antes de iniciar sesi
+    No pudimos confirmar el anuncio. Selecciona la propiedad de nuevo para comprobar su estado.
+    No pudimos confirmar que se descart
+    confirmar tu correo
+    sin confirmar. Al reintentar, comprobaremos su estado antes de volver a enviarla.
+    un estado que no se pudo confirmar.
+
+/acuerdo/: 3 unicas
+    Hay un acuerdo registrado con el comprador.
+    sin acuerdo.
+    un acuerdo por
+
+/\bpago\b/: 0 unicas
+
+/pagar/: 0 unicas
+
+/sinpe/: 0 unicas
+
+/transferencia/: 0 unicas
+
+/cita/: 16 unicas
+    Citas
+    Crear cita
+    Editar cita
+    Eliminar cita
+    Eliminar la cita de
+    No se pudo actualizar la cita
+    No se pudo guardar la cita. Verifica que no se solape con otra.
+    Nueva cita
+    Precio solicitado
+    SOLICITAR ALIANZA
+    Sin citas este d
+    Solicitada
+    Solicitar
+    Solicitar Alianza
+
+/agendar/: 0 unicas
+
+/visita/: 7 unicas
+    Enlace listo. Esperando una visita v
+    Se agrega al mensaje. Una visita de otra cuenta con correo confirmado valida el compartido.
+    _visitActionsAncestors@63441002
+    disponible para visitar este fin de semana?
+    visitAncestorElements
+    visitAncestors
+    visitAttribute
+
+/llaves/: 0 unicas
+
+/inventario/: 8 unicas
+    Cargando inventario
+    Compartir una propiedad de tu inventario
+    No se pudo cargar tu inventario
+    No tienes propiedades en tu inventario
+    Publica una propiedad que ya tienes en tu inventario.
+    Publicar desde inventario
+    a no tienes inmuebles en el inventario.
+    en tu inventario.
+
+/entrega/: 0 unicas
+
+/documento/: 5 unicas
+    Agregar documentos (
+    Planos y documentos
+    Selecciona una imagen o un documento PDF, DOC o DOCX.
+    Video, redes, etiqueta, folio y documentos
+    documento
+
+/adjuntar/: 4 unicas
+    Adjuntar fotos (
+    Adjuntar imagen, video o audio
+    Puedes adjuntar hasta 10 archivos por mensaje.H
+    s adjuntar hasta 5 fotos JPG, PNG o WebP de hasta 4 MB cada una.
+

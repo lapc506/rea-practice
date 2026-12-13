@@ -1,0 +1,35 @@
+/firma\s+(digital|electr)/: 0
+
+/expira/: 6
+    Expira en
+    Expira pronto
+    Expirado
+    Expirados
+    digo incorrecto o expirado. Solicita uno nuevo.
+    expirationDate
+
+/vigencia/: 0
+
+/plazo/: 0
+
+/monto/: 10
+    El corredor hizo una contraoferta. Puedes aceptarla, rechazarla o proponer otro monto.
+    Escribe el monto sin separadores de miles.
+    Escribe un monto
+    Ingresa un monto mayor a cero, con hasta dos decimales.
+    Monto acordado
+    Monto de la oferta
+    Monto de tu contraoferta
+    Monto en negociaci
+    Monto ofrecido
+    un monto v
+
+/precio solicitado/: 1
+    Precio solicitado
+
+/se acepta/: 1
+    Se acepta negociaci
+
+/historial/: 1
+    Historial de negociaci
+
