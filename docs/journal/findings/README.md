@@ -15,5 +15,6 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 08 | `08-fase1-captura-hosts.md` | Resultados Fase 1: host API único en vivo (`cccbr-prod-api.azurewebsites.net`), auth/mapbox por ventana, anomalía del mensaje enviado, hallazgo UX de login |
 | 09 | `09-duplicado-torres-bambu-106.md` | Caso real: mismo apartamento (Torres Bambú 106) publicado dos veces por dos agentes HELCOR (clasificados 3464 y 5306, importados de WASI sin deduplicar) |
 | 10 | `10-categorias-web-vs-app.md` | Categorías web (59, con conteos de faceta) vs app (8 chips horneados): misma API `Category/get-all`, distinta presentación; mapeo etiqueta→ID y el caso «Casa» sin ID exacto |
+| 11 | `11-ley7527-deep-research.md` | Deep research Ley 7527 (arrendamientos urbanos/suburbanos): cero menciones en binario, DEX, recursos, assets y web examinada; únicos hits de «7527» son falsos positivos documentados |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.

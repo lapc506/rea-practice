@@ -1,0 +1,26 @@
+/arrendamiento/: 0
+/privacidad/: 2
+    tica de privacidad
+    Privacidad
+/t[eé]rminos/: 0
+/contrato/: 0
+/garant[ií]a/: 0
+/dep[oó]sito/: 0
+/legal/: 23
+    Illegal IPv6 address, an IPv6 part can contain a maximum of 4 hex digits
+    Numeric entity represents an illegal codepoint: U+%(charAsInt)08x.
+    Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts
+    illegal-codepoint-for-numeric-entity
+    ) would result in an illegal infinite size (
+    Illegal IPv6 address, invalid start colon
+    Illegal IPv6 address, an address must contain at most 8 parts
+    Illegal character in path:
+    Illegal IPv6 address, missing part
+    Illegal IPv6 address, only one wildcard `::` is allowed
+    Entity used with illegal number (windows-1252 reference).
+    Illegal IPv6 address, address is too short
+    Illegal path character
+    Illegal drive letter
+    Illegal attachments
+/consejos de seguridad/: 1
+    Consejos de seguridad

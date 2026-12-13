@@ -1,0 +1,11 @@
+== libapp_strings: 72141 lineas ==
+  /7527/ : 0
+  /arrendamientos\s+urbanos/ : 0
+  /ley\s+general\s+de\s+arrendamientos/ : 0
+  /\bLey\s+N[ºo°.]?\s*\d+/ : 0
+  /\bLey\s+\d{3,4}\b/ : 0
+  /arrendador/ : 0
+  /inquilino/ : 0
+  /desahucio/ : 0
+  /c[oó]digo\s+civil/ : 0
+  /dep[oó]sito[^ ]*\s+(de\s+garant[ií]a|garant[ií]a)/ : 0

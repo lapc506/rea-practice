@@ -1,0 +1,31 @@
+/7527/:
+   work/marketplace/3464.html: 2
+   work/marketplace/5306.html: 2
+   work/marketplace/clasificados_heredia.html: 1
+/arrendador/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+/inquilino/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+/desahucio/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+/arrendamientos\s+urbanos/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+/dep[oó]sito\s+de\s+garant/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+/\bLey\s+N/:
+   work/marketplace/3464.html: 0
+   work/marketplace/5306.html: 0
+   work/marketplace/clasificados_heredia.html: 0
+
+terminos en payload descripcion (3464):
+ ctx: po Estudio 💫 📍Sabana Norte Torre SKY Garden Sabana Precio de Alquiler: $1.050 + Depósito (Cuota de Mantenimiento incluida) ¡Totalmente amueblado!🌟 🛏️ 1 Habitaci

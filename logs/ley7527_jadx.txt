@@ -1,0 +1,2 @@
+work/jadx_base/sources/p102x/b.java:129:                        TypedArray typedArrayObtainAttributes2 = resources.obtainAttributes(Xml.asAttributeSet(xmlResourceParser), p092u.a.f7527c);
+work/jadx_base/sources/p092u/a.java:15:    public static final int[] f7527c = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, com.orbitas.cccbr_app.R.attr.font, com.orbitas.cccbr_app.R.attr.fontStyle, com.orbitas.cccbr_app.R.attr.fontVariationSettings, com.orbitas.cccbr_app.R.attr.fontWeight, com.orbitas.cccbr_app.R.attr.ttcIndex};
