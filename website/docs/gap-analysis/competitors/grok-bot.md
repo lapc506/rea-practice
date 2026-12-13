@@ -51,3 +51,7 @@ Para CCCBR sirve únicamente el patrón **min/max + objetivo** aplicado a revisi
 mensuales del `rentPrice` (p. ej. banda [piso, techo] revisada por demanda y
 días en plaza), no el mecanismo nightly. La señal competitiva es que el pricing
 dinámico acotado ya se vende como bot de consumo barato.
+
+## Hipótesis Soroban propio (transversal)
+
+El bot es un patrón de pricing nightly (min/max + target de ocupación): un contrato/oracle Soroban no lo integra ni lo valida, y su ficha no declara sync ni API reales. Lo único transferible sigue siendo la banda de precios con objetivo, a granularidad mensual. Ver [Hipótesis Soroban](/docs/soroban-propio).

@@ -46,3 +46,7 @@ Webprop es el análogo local CR más útil como referencia **comercial y de bill
 (factura con cédula jurídica vía Dodo, firma electrónica, red MLS entre agencias),
 pero no prueba un PRM de alquiler: ni vacation rentals ni administración de largo
 plazo aparecen como producto en pricing/deck.
+
+## Hipótesis Soroban propio (transversal)
+
+Webprop es CRM de agencias con billing de suscripción (Dodo Payments) y firma electrónica: unos contratos Soroban no reemplazan ni la facturación SaaS ni la firma. El único cruce razonable es el patrón Fidu de registrar evidencias/acuerdos por hash on-chain manteniendo la custodia fuera de cadena. Ver [Hipótesis Soroban](/docs/soroban-propio).

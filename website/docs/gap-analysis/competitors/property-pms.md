@@ -55,3 +55,7 @@ todo lo posterior al contacto: pipeline/tours/screening, contrato, cobro,
 contabilidad, mantenimiento, portal y renovaciones — con el depósito sin evidencia
 en el corpus. Precios y marcos legales de estas fuentes son US; no transferibles
 sin más a Costa Rica.
+
+## Hipótesis Soroban propio (transversal)
+
+Acá la hipótesis sí muerde: rent collection, depósito y tenant portal **son** flujos de custodia. Un escrow Soroban propio reemplazaría el riel de cobro (tipo Stripe), pero exige contratos auditados, operación multisig, conversión colones/USDC y encaje legal CR — exactamente la fase nueva que el precedente Fidu evitó. Ver [Hipótesis Soroban](/docs/soroban-propio).

@@ -49,6 +49,7 @@ const config = {
             { label: "CCCBR vs Property PMS", to: "/docs/gap-analysis/competitors/property-pms" },
           ],
         },
+        { type: "docSidebar", sidebarId: "sorobanSidebar", label: "Hipótesis Soroban", position: "left" },
         { type: "docSidebar", sidebarId: "labsSidebar", label: "Labs", position: "left" },
       ],
     },
