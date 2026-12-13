@@ -9,6 +9,11 @@ const config = {
   organizationName: "rea-practice",
   projectName: "cccbr-api",
   themeConfig: {
+    colorMode: {
+      defaultMode: "dark",
+      disableSwitch: false,
+      respectPrefersColorScheme: false,
+    },
     api: {
       layout: "classic",
       sidebarMethodBadges: true,
@@ -30,10 +35,8 @@ const config = {
     navbar: {
       title: "CCCBR API",
       items: [
-        { to: "/docs/api/cccbr-marketplace-api-reconstruida", label: "API Reference", position: "left" },
-        { to: "/docs/intro", label: "Docs", position: "left" },
-        { to: "/docs/arquitectura", label: "Arquitectura", position: "left" },
-        { to: "/docs/flows", label: "Flujos", position: "left" },
+        { type: "docSidebar", sidebarId: "apiSidebar", label: "API Reference", position: "left" },
+        { type: "docSidebar", sidebarId: "ingenieriaSidebar", label: "Ingeniería", position: "left" },
         { type: "docSidebar", sidebarId: "gapSidebar", label: "Gap Analysis", position: "left" },
         {
           label: "Competidores",
@@ -50,7 +53,6 @@ const config = {
           ],
         },
         { type: "docSidebar", sidebarId: "sorobanSidebar", label: "Hipótesis Soroban", position: "left" },
-        { type: "docSidebar", sidebarId: "labsSidebar", label: "Labs", position: "left" },
         { type: "docSidebar", sidebarId: "bitacoraSidebar", label: "Bitácora", position: "left" },
       ],
     },

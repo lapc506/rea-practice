@@ -1,11 +1,13 @@
+/* Fuente de verdad de color: la paleta MUI (src/components/MuiTheme).
+   Infima queda solo como respaldo si las variables MUI aún no montaron. */
 :root {
-  --ifm-color-primary: #202d59;
-  --ifm-color-primary-dark: #1a2549;
-  --ifm-color-primary-darker: #18213f;
-  --ifm-color-primary-darkest: #121a33;
-  --ifm-color-primary-light: #2b3a6e;
-  --ifm-color-primary-lighter: #38497f;
-  --ifm-color-primary-lightest: #54679e;
+  --ifm-color-primary: var(--mui-palette-primary-main, #202d59);
+  --ifm-color-primary-dark: var(--mui-palette-primary-dark, #1a2549);
+  --ifm-color-primary-darker: color-mix(in srgb, var(--mui-palette-primary-main, #202d59) 82%, black);
+  --ifm-color-primary-darkest: color-mix(in srgb, var(--mui-palette-primary-main, #202d59) 68%, black);
+  --ifm-color-primary-light: var(--mui-palette-primary-light, #2b3a6e);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--mui-palette-primary-main, #202d59) 72%, white);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--mui-palette-primary-main, #202d59) 55%, white);
 }
 
 /* Panel derecho de la referencia API: REQUEST (Base URL) encima de las
@@ -25,17 +27,17 @@
   order: 3;
 }
 
-/* Pele (Mermaid renderer): variables de tema mapeadas a Infima */
+/* Pele (Mermaid renderer): variables de tema mapeadas desde MUI (fallback Infima) */
 .pele {
-  --pele-bg: var(--ifm-background-color);
-  --pele-fg: var(--ifm-font-color-base);
-  --pele-muted: var(--ifm-color-emphasis-700);
-  --pele-line: var(--ifm-color-emphasis-600);
-  --pele-surface: var(--ifm-card-background-color);
-  --pele-surface-alt: var(--ifm-color-emphasis-200);
-  --pele-border: var(--ifm-color-emphasis-300);
-  --pele-accent: var(--ifm-color-primary);
-  --pele-font: var(--ifm-font-family-base);
+  --pele-bg: var(--mui-palette-background-default, var(--ifm-background-color));
+  --pele-fg: var(--mui-palette-text-primary, var(--ifm-font-color-base));
+  --pele-muted: var(--mui-palette-text-secondary, var(--ifm-color-emphasis-700));
+  --pele-line: var(--mui-palette-divider, var(--ifm-color-emphasis-600));
+  --pele-surface: var(--mui-palette-background-paper, var(--ifm-card-background-color));
+  --pele-surface-alt: var(--mui-palette-action-hover, var(--ifm-color-emphasis-200));
+  --pele-border: var(--mui-palette-divider, var(--ifm-color-emphasis-300));
+  --pele-accent: var(--mui-palette-primary-main, var(--ifm-color-primary));
+  --pele-font: var(--mui-typography-fontFamily, var(--ifm-font-family-base));
   --pele-radius: 6px;
   text-align: center;
   margin: 1rem 0;
@@ -101,7 +103,7 @@
 }
 .mermaid-modal-content {
   margin: 0 auto;
-  background: var(--ifm-background-color);
+  background: var(--mui-palette-background-paper, var(--ifm-background-color));
   border-radius: 8px;
   padding: 12px;
 }
