@@ -1,0 +1,1 @@
+{"title":"Body","body":{"required":true,"content":{"application/json":{"schema":{"type":"object","required":["offeredAmount"],"x-evidence":"inferred-from-ui (monto validado >0, 2 decimales)","properties":{"offeredAmount":{"type":"number"},"amount":{"type":"number"},"conversationId":{"type":"string"},"adId":{"type":"integer"}},"title":"CreateOfferRequest"}}}}}

@@ -1,0 +1,6710 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "CCCBR Marketplace API (reconstruida)",
+    "version": "2026-12-13-reconstructed",
+    "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). Verificar métodos/payloads exactos en Fase 2 (SSL en claro con Frida Gadget).",
+    "x-evidence-policy": "observed > probed > detected > inferred"
+  },
+  "servers": [
+    {
+      "url": "https://cccbr-prod-api.azurewebsites.net/api",
+      "description": "Azure App Service (Express) — único host observado en vivo (Fase 1)"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Catalogs"
+    },
+    {
+      "name": "PropertyAd"
+    },
+    {
+      "name": "PropertyListing"
+    },
+    {
+      "name": "Auth"
+    },
+    {
+      "name": "Chat"
+    },
+    {
+      "name": "CRM"
+    },
+    {
+      "name": "Offers"
+    },
+    {
+      "name": "Brokers"
+    },
+    {
+      "name": "Publication"
+    },
+    {
+      "name": "Analytics"
+    },
+    {
+      "name": "System"
+    }
+  ],
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ],
+  "paths": {
+    "/Category/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar categorías (59)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_category_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Category"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Amenity/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar amenidades (9)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_amenity_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/NamedCatalog"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/LandUse/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar usos de suelo (18)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_landuse_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/NamedCatalog"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Mode/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar modos de operación (Venta/Alquiler)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_mode_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Mode"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Service/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar servicios (6)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_service_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/NamedCatalog"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyStatus/get-all": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Listar estados de propiedad (6)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_propertystatus_get_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/NamedCatalog"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/exchange-rate/current": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Tipo de cambio BCCR del día",
+        "x-evidence": "probed-public-200 + observed-web",
+        "operationId": "get_exchange_rate_current",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExchangeRate"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/location/provinces": {
+      "get": {
+        "tags": [
+          "Catalogs"
+        ],
+        "summary": "Provincias → cantones → distritos (7)",
+        "x-evidence": "probed-public-200-2026-12-13",
+        "operationId": "get_location_provinces",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Province"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyAd/smart-search": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Buscar clasificados (smart-search)",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_propertyad_smart_search",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sortBy",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "typeOperation",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "categoryIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "brandIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "province",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "description": "Listado paginado de anuncios (forma exacta por confirmar Fase 2)"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyAd/active/categories": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Conteos por categoría en contexto (facetas)",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_propertyad_active_categories",
+        "parameters": [
+          {
+            "name": "brandIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "province",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "typeOperation",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActiveCategories"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyAd/catalog-counts": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Contadores de catálogo (all/featured/new/promotion)",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_propertyad_catalog_counts",
+        "parameters": [
+          {
+            "name": "typeOperation",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "categoryIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "brandIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "province",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogCounts"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyAdLikes/summary": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Resumen de Me gusta por anuncio",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_propertyadlikes_summary",
+        "parameters": [
+          {
+            "name": "adIds",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Repetido: adIds=1&adIds=2…"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/marketplace/presence": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Presencia / última conexión de agentes",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_marketplace_presence",
+        "parameters": [
+          {
+            "name": "ids",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "IDs de broker separados por coma"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/brands/public": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Agencias (marcas) públicas",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "get_brands_public",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyAd/featured": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Destacados (Home)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_featured",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/ai-search": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Búsqueda IA",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_ai_search",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/smart-search/map": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Smart-search modo mapa",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_smart_search_map",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/by-broker/{brokerId}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Anuncios por corredor",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_by_broker_brokerid",
+        "parameters": [
+          {
+            "name": "brokerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/by-property/{propertyId}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Anuncios por propiedad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_by_property_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/my-ad/{adId}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Mi anuncio",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_my_ad_adid",
+        "parameters": [
+          {
+            "name": "adId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/views": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Registrar/ver vistas",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_views",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/stats/province": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Estadísticas por provincia",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_stats_province",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/chat/conversations": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Conversaciones de anuncios",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_chat_conversations",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/chat/search": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Buscar en chats de anuncios",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_chat_search",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/conversation/{conversationId}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Conversación de un anuncio",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_conversation_conversationid",
+        "parameters": [
+          {
+            "name": "conversationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/publication-import": {
+      "post": {
+        "tags": [
+          "Publication"
+        ],
+        "summary": "Importar propiedades (origen WASI)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_propertyad_publication_import",
+        "description": "El servidor descarga desde WASI (server-to-server, finding 14) y crea registros IMP-*. La app envía el externalId del corredor, no credenciales WASI.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicationImportRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/publication-import/access": {
+      "get": {
+        "tags": [
+          "Publication"
+        ],
+        "summary": "Acceso/qué puede importar el broker",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_publication_import_access",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/publication-review": {
+      "post": {
+        "tags": [
+          "Publication"
+        ],
+        "summary": "Revisar/publicar importación",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_propertyad_publication_review",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAd/publication-review/draft": {
+      "get": {
+        "tags": [
+          "Publication"
+        ],
+        "summary": "Borrador de publicación",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyad_publication_review_draft",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyAdLikes/my-liked-ads": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Me gusta del usuario",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertyadlikes_my_liked_ads",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/storage/{filePath}": {
+      "get": {
+        "tags": [
+          "PropertyAd"
+        ],
+        "summary": "Archivos servidos (fotos/logos/documentos)",
+        "x-evidence": "observed-web-html-2026-12-13",
+        "operationId": "get_storage_filepath",
+        "description": "Rutas reales observadas: /storage/imported/wasi/properties/<impId>/<hash>.jpeg · /storage/imported/camara/properties/… · /storage/brands/<id>/logo/… · /storage/brokers/photos/…",
+        "parameters": [
+          {
+            "name": "filePath",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "p. ej. imported/wasi/properties/3522/<hash>.jpeg"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/PropertyListing/get-property/{propertyId}": {
+      "get": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Detalle de propiedad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertylisting_get_property_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/my-properties": {
+      "get": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Mis propiedades (broker)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertylisting_my_properties",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/my-property/{propertyId}": {
+      "get": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Mi propiedad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertylisting_my_property_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/publications": {
+      "get": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Publicaciones de la propiedad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertylisting_publications",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/generate-pdf/{propertyId}": {
+      "get": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Generar PDF/flyer de la propiedad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_propertylisting_generate_pdf_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-title/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar title",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_title_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-price/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar price",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_price_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-location/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar location",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_location_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-photos/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar photos",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_photos_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-video/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar video",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_video_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-specs/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar specs",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_specs_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-amenities/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar amenities",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_amenities_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-description/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar description",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_description_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-land-use/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar land-use",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_land_use_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-property-type/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar property-type",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_property_type_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-owner-info/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar owner-info",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_owner_info_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-social-url/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar social-url",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_social_url_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-label/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar label",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_label_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/PropertyListing/update-visibility/{propertyId}": {
+      "patch": {
+        "tags": [
+          "PropertyListing"
+        ],
+        "summary": "Actualizar visibility",
+        "x-evidence": "detected-strings-app; metodo PATCH inferido (CORS lo permite)",
+        "operationId": "patch_propertylisting_update_visibility_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Login (correo)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_login",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/register": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Registro",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_register",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/forgot-password": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Olvidé mi contraseña",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_forgot_password",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/reset-password-with-otp": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Restablecer con OTP",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_reset_password_with_otp",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/resend-verification": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Reenviar verificación",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_resend_verification",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/social-signin": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Login social (Google/Firebase)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_social_signin",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Login (minúsculas)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_login",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Registro (minúsculas)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_register",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/email-signin": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Login por correo",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_email_signin",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/broker-login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Login de corredor",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_broker_login",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/refresh": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Refrescar token",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_refresh",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/send-otp": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Enviar OTP",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_send_otp",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/verify-otp": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Verificar OTP",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_verify_otp",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/reset-password-with-otp": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Restablecer con OTP (minúsculas)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_reset_password_with_otp",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/social-signin": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Social sign-in (minúsculas)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_social_signin",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/auth/social-signup": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Social sign-up (minúsculas)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_auth_social_signup",
+        "description": "Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/Auth/social-status": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Estado del login social",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_auth_social_status",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/users/me": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Perfil del usuario autenticado",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_users_me",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brokers/me": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Perfil del corredor autenticado",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_brokers_me",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brokers/profile": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Perfil público del corredor",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_brokers_profile",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brokers/active": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Corredores activos",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_brokers_active",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brokers/province/count": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Conteo de corredores por provincia",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_brokers_province_count",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brands/mine": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Agencias del corredor (brands)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_brands_mine",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/brands/public/{brandRef}": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Agencia pública por id/slug",
+        "x-evidence": "detected-strings-app (ruta brands/public/); metodo inferido",
+        "operationId": "get_brands_public_brandref",
+        "parameters": [
+          {
+            "name": "brandRef",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/chats/direct": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Chats directos",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_chats_direct",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/chats/groups": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Chats grupales",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_chats_groups",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/chats/discover": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Descubrir chats/comunidad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_chats_discover",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/chats/online/users": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Usuarios en línea (presencia)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_chats_online_users",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/feed/posts": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Posts de la comunidad",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_feed_posts",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/notifications/unread-count": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Notificaciones sin leer",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_notifications_unread_count",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/feed/posts/{postId}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Post de la comunidad",
+        "x-evidence": "detected-strings-app (feed/posts/); metodo inferido",
+        "operationId": "get_feed_posts_postid",
+        "parameters": [
+          {
+            "name": "postId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/feed/comments/{postId}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Comentarios de un post",
+        "x-evidence": "detected-strings-app (feed/comments/); metodo inferido",
+        "operationId": "get_feed_comments_postid",
+        "parameters": [
+          {
+            "name": "postId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/notifications/read-all": {
+      "post": {
+        "tags": [
+          "Chat"
+        ],
+        "summary": "Marcar todas como leídas",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_notifications_read_all",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/crm/contacts": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Contactos del CRM del broker",
+        "x-evidence": "detected-strings-app",
+        "operationId": "get_crm_contacts",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CrmContact"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/crm/contacts/{contactId}": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Contacto del CRM",
+        "x-evidence": "detected-strings-app (crm/contacts/); metodo inferido",
+        "operationId": "get_crm_contacts_contactid",
+        "parameters": [
+          {
+            "name": "contactId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CrmContact"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/crm/deals": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Negocios (deals) del broker",
+        "x-evidence": "detected-strings-app",
+        "operationId": "get_crm_deals",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CrmDeal"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/crm/deals/{dealId}": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Negocio del CRM",
+        "x-evidence": "detected-strings-app (crm/deals/); metodo inferido",
+        "operationId": "get_crm_deals_dealid",
+        "parameters": [
+          {
+            "name": "dealId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CrmDeal"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/crm/deal-stages": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Etapas del pipeline comercial",
+        "x-evidence": "detected-strings-app",
+        "operationId": "get_crm_deal_stages",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DealStage"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/Appointment/create": {
+      "post": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Crear cita (agenda del broker)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_appointment_create",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/Appointment/my": {
+      "get": {
+        "tags": [
+          "CRM"
+        ],
+        "summary": "Mis citas (broker)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_appointment_my",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers": {
+      "post": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Crear oferta (monto)",
+        "x-evidence": "detected-strings-app (ruta property-offers + createOffer); metodo inferido",
+        "operationId": "post_property_offers",
+        "description": "UI: PropertyOfferSheet — monto > 0, máx. 2 decimales, sin separadores. Lenguaje de rol «comprador» aunque sea alquiler.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateOfferRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyOffer"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/received": {
+      "get": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Ofertas recibidas (broker)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_property_offers_received",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PropertyOffer"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/ad/{adId}": {
+      "get": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Ofertas de un anuncio",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_property_offers_ad_adid",
+        "parameters": [
+          {
+            "name": "adId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/conversation/{conversationId}": {
+      "get": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Ofertas de una conversación",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_property_offers_conversation_conversationid",
+        "parameters": [
+          {
+            "name": "conversationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyOffer"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/{offerId}/counteroffer": {
+      "post": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Contraofertar (ruta de acción NO observada)",
+        "x-evidence": "inferred-action-path; verbos UI observados en strings",
+        "operationId": "post_property_offers_offerid_counteroffer",
+        "description": "Ruta de acción inferida desde los verbos de UI (Contraofertar/Enviar contraoferta). Confirmar método/ruta exactos en Fase 2.",
+        "parameters": [
+          {
+            "name": "offerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CounterOfferRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/{offerId}/accept": {
+      "post": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Aceptar oferta (ruta inferida)",
+        "x-evidence": "inferred-action-path; verbo UI 'Aceptar oferta'",
+        "operationId": "post_property_offers_offerid_accept",
+        "parameters": [
+          {
+            "name": "offerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/{offerId}/reject": {
+      "post": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Rechazar oferta (ruta inferida)",
+        "x-evidence": "inferred-action-path; verbo UI 'Rechazar oferta'",
+        "operationId": "post_property_offers_offerid_reject",
+        "parameters": [
+          {
+            "name": "offerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/property-offers/{offerId}/cancel": {
+      "post": {
+        "tags": [
+          "Offers"
+        ],
+        "summary": "Cancelar oferta (ruta inferida)",
+        "x-evidence": "inferred-action-path; verbos UI 'Cancelar oferta'/'Cancelar mi oferta'",
+        "operationId": "post_property_offers_offerid_cancel",
+        "parameters": [
+          {
+            "name": "offerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/broker-website/properties": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Propiedades del sitio público del corredor",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_broker_website_properties",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/broker-website/properties/{propertyId}": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Propiedad del sitio del corredor",
+        "x-evidence": "detected-strings-app (broker-website/properties/); metodo inferido",
+        "operationId": "get_broker_website_properties_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/broker-website/settings": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Configuración del sitio del corredor",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_broker_website_settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/broker-website/settings/public/{brandRef}": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Configuración pública del sitio",
+        "x-evidence": "detected-strings-app (broker-website/settings/public/); metodo inferido",
+        "operationId": "get_broker_website_settings_public_brandref",
+        "parameters": [
+          {
+            "name": "brandRef",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/allies/suggestions": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Sugerencias de aliados",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_allies_suggestions",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/allies/properties": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Propiedades de aliados",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_allies_properties",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/allies/request": {
+      "post": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Solicitar alianza",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_allies_request",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/allies/requests/sent": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Solicitudes enviadas",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_allies_requests_sent",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/allies/requests/received": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Solicitudes recibidas",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_allies_requests_received",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/allies/status/bulk": {
+      "post": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Actualizar estados en bloque (aliados/presencia)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "post_allies_status_bulk",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/homogeneous-zones/map": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Zonas homogéneas (mapa)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_homogeneous_zones_map",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/homogeneous-zones/at": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Zona homogénea en un punto",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_homogeneous_zones_at",
+        "parameters": [
+          {
+            "name": "lat",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "lng",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/opportunities/customer-requests": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Solicitudes de clientes (oportunidades)",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_opportunities_customer_requests",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/opportunities/marketplace/{opportunityId}": {
+      "get": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Oportunidad del marketplace",
+        "x-evidence": "detected-strings-app (opportunities/marketplace/); metodo inferido",
+        "operationId": "get_opportunities_marketplace_opportunityid",
+        "parameters": [
+          {
+            "name": "opportunityId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/rewards/shares/{propertyId}": {
+      "post": {
+        "tags": [
+          "Brokers"
+        ],
+        "summary": "Registrar compartir (recompensas)",
+        "x-evidence": "detected-strings-app (rewards/shares/); metodo inferido",
+        "operationId": "post_rewards_shares_propertyid",
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/app-version/latest": {
+      "get": {
+        "tags": [
+          "System"
+        ],
+        "summary": "Versión mínima / última de la app",
+        "x-evidence": "detected-strings-app; metodo inferido",
+        "operationId": "get_app_version_latest",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      }
+    },
+    "/analytics/session": {
+      "post": {
+        "tags": [
+          "Analytics"
+        ],
+        "summary": "Evento analytics: session",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "post_analytics_session",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/analytics/page-view": {
+      "post": {
+        "tags": [
+          "Analytics"
+        ],
+        "summary": "Evento analytics: page-view",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "post_analytics_page_view",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/analytics/event": {
+      "post": {
+        "tags": [
+          "Analytics"
+        ],
+        "summary": "Evento analytics: event",
+        "x-evidence": "observed-web-network-2026-12-13",
+        "operationId": "post_analytics_event",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error de validacion",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No encontrado",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResp"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Token de sesión (login correo/OTP/Google). Formato exacto por confirmar Fase 2."
+      },
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "Header permitido por CORS (preflight observado); uso por confirmar."
+      }
+    },
+    "schemas": {
+      "ErrorResp": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "example": "Cannot GET /api/docs"
+          },
+          "error": {
+            "type": "string",
+            "example": "Not Found"
+          },
+          "statusCode": {
+            "type": "integer",
+            "example": 404
+          }
+        },
+        "x-evidence": "observed-404-probe"
+      },
+      "Category": {
+        "type": "object",
+        "properties": {
+          "id_Category": {
+            "type": "integer",
+            "example": 23
+          },
+          "name": {
+            "type": "string",
+            "example": "Apartamento"
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "x-evidence": "probed-public"
+      },
+      "NamedCatalog": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "isActive": {
+            "type": "boolean"
+          }
+        },
+        "x-evidence": "probed-public (Amenity/LandUse/Service/PropertyStatus)"
+      },
+      "Mode": {
+        "type": "object",
+        "properties": {
+          "id_Mode": {
+            "type": "integer"
+          },
+          "description": {
+            "type": "string",
+            "enum": [
+              "Venta",
+              "Alquiler"
+            ]
+          }
+        },
+        "x-evidence": "probed-public"
+      },
+      "ExchangeRate": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "buyRate": {
+            "type": "number"
+          },
+          "sellRate": {
+            "type": "number"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-evidence": "probed-public"
+      },
+      "Province": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "example": "San José"
+          },
+          "cantons": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "districts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-evidence": "probed-public"
+      },
+      "ActiveCategories": {
+        "type": "object",
+        "properties": {
+          "total": {
+            "type": "integer"
+          },
+          "counts": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "description": "categoryId -> anuncios en el contexto filtrado",
+            "example": {
+              "23": 11,
+              "24": 13,
+              "29": 53
+            }
+          }
+        },
+        "x-evidence": "observed-web-response"
+      },
+      "CatalogCounts": {
+        "type": "object",
+        "properties": {
+          "all": {
+            "type": "integer"
+          },
+          "featured": {
+            "type": "integer"
+          },
+          "new": {
+            "type": "integer"
+          },
+          "promotion": {
+            "type": "integer"
+          }
+        },
+        "x-evidence": "observed-web-response"
+      },
+      "PropertyAdSummary": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "Forma parcial observada en tarjetas web/app; esquema completo por confirmar (Fase 2).",
+        "x-evidence": "observed-web-html+cards",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "operation": {
+            "type": "string",
+            "example": "Alquiler"
+          },
+          "price": {
+            "type": "number"
+          },
+          "categoryId": {
+            "type": "integer"
+          },
+          "categoryName": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "PropertyOfferBuyer": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model; campos por confirmar Fase 2",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "PropertyOfferProperty": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model; campos por confirmar Fase 2",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "PropertyOfferHistoryItem": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model; campos por confirmar Fase 2",
+        "properties": {
+          "amount": {
+            "type": "number"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "PropertyOffer": {
+        "type": "object",
+        "x-evidence": "reconstructed-from-dart-model-tokens (finding 13)",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "inferido"
+          },
+          "buyer": {
+            "$ref": "#/components/schemas/PropertyOfferBuyer"
+          },
+          "property": {
+            "$ref": "#/components/schemas/PropertyOfferProperty"
+          },
+          "offeredAmount": {
+            "type": "number",
+            "description": "monto inicial del cliente"
+          },
+          "currentAmount": {
+            "type": "number",
+            "description": "monto vigente tras contraofertas"
+          },
+          "agreedAmount": {
+            "type": "number",
+            "nullable": true,
+            "description": "monto acordado al aceptar"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "status": {
+            "type": "string",
+            "description": "valor crudo del servidor por confirmar; etiquetas UI: Pendiente/Enviada/Recibida/Aceptada/Rechazada/Cancelada"
+          },
+          "finalStatus": {
+            "type": "string"
+          },
+          "estatus": {
+            "type": "string",
+            "description": "clave en español vista en el snapshot (uso por confirmar)"
+          },
+          "expirationDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "expires": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "isExpired": {
+            "type": "boolean"
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PropertyOfferHistoryItem"
+            }
+          }
+        }
+      },
+      "CreateOfferRequest": {
+        "type": "object",
+        "required": [
+          "offeredAmount"
+        ],
+        "x-evidence": "inferred-from-ui (monto validado >0, 2 decimales)",
+        "properties": {
+          "offeredAmount": {
+            "type": "number"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "conversationId": {
+            "type": "string"
+          },
+          "adId": {
+            "type": "integer"
+          }
+        }
+      },
+      "CounterOfferRequest": {
+        "type": "object",
+        "required": [
+          "amount"
+        ],
+        "x-evidence": "inferred-from-ui (Monto de tu contraoferta)",
+        "properties": {
+          "amount": {
+            "type": "number"
+          },
+          "offeredAmount": {
+            "type": "number"
+          }
+        }
+      },
+      "AuthRequest": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "inferred; forma exacta por confirmar Fase 2"
+      },
+      "PublicationImportRequest": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model PublicationImportPlan/Result + externalId; campos por confirmar Fase 2"
+      },
+      "CrmContact": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model CrmContact.fromJson; campos por confirmar Fase 2"
+      },
+      "CrmDeal": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos por confirmar Fase 2"
+      },
+      "DealStage": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "detected-model; campos por confirmar Fase 2"
+      }
+    }
+  }
+}

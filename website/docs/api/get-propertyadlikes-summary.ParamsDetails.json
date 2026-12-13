@@ -1,0 +1,1 @@
+{"parameters":[{"name":"adIds","in":"query","required":false,"schema":{"type":"string"},"description":"Repetido: adIds=1&adIds=2…"}]}

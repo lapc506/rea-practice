@@ -1,9 +1,11 @@
+import apiSidebar from "./docs/api/sidebar.ts";
+
 const sidebars = {
   tutorialSidebar: [
     "intro",
     {
       type: "category",
-      label: "Endpoints reconstruidos",
+      label: "Endpoints reconstruidos (narrativa)",
       items: [
         "endpoints/catalogs",
         "endpoints/propertyads",
@@ -13,6 +15,7 @@ const sidebars = {
       ],
     },
     "flows",
+    ...apiSidebar,
   ],
 };
 export default sidebars;

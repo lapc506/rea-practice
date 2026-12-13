@@ -1,0 +1,1 @@
+{"parameters":[{"name":"typeOperation","in":"query","required":false,"schema":{"type":"string"}},{"name":"categoryIds","in":"query","required":false,"schema":{"type":"string"}},{"name":"brandIds","in":"query","required":false,"schema":{"type":"string"}},{"name":"province","in":"query","required":false,"schema":{"type":"string"}}]}

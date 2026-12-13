@@ -1,0 +1,1 @@
+{"parameters":[{"name":"lat","in":"query","required":false,"schema":{"type":"string"}},{"name":"lng","in":"query","required":false,"schema":{"type":"string"}}]}

@@ -1,0 +1,1 @@
+{"parameters":[{"name":"brandRef","in":"path","required":true,"schema":{"type":"string"}}]}

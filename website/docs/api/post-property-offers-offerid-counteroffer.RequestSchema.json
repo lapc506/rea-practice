@@ -1,0 +1,1 @@
+{"title":"Body","body":{"required":true,"content":{"application/json":{"schema":{"type":"object","required":["amount"],"x-evidence":"inferred-from-ui (Monto de tu contraoferta)","properties":{"amount":{"type":"number"},"offeredAmount":{"type":"number"}},"title":"CounterOfferRequest"}}}}}

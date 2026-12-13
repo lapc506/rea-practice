@@ -1,0 +1,1 @@
+{"parameters":[{"name":"filePath","in":"path","required":true,"schema":{"type":"string"},"description":"p. ej. imported/wasi/properties/3522/<hash>.jpeg"}]}

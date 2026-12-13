@@ -1,0 +1,1 @@
+{"title":"Body","body":{"required":true,"content":{"application/json":{"schema":{"type":"object","additionalProperties":true,"x-evidence":"inferred; forma exacta por confirmar Fase 2","title":"AuthRequest"}}}}}

@@ -1,0 +1,1 @@
+{"parameters":[{"name":"propertyId","in":"path","required":true,"schema":{"type":"string"}}]}

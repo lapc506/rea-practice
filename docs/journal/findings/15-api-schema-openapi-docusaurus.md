@@ -1,0 +1,49 @@
+# 15 — API Schema completo reconstruido + documentación OpenAPI en Docusaurus (estilo Holocron)
+
+> Pregunta: ¿cómo es todo el API Schema de `cccbr-prod-api`? ¿Se puede ver como la referencia de
+> Holocron (`holocron.so/api/<metodo>-<ruta>`: sidebar con badges, schema campo por campo, ejemplo cURL)?
+> Hallazgo del usuario: `PaloAltoNetworks/docusaurus-openapi-docs` genera exactamente eso dentro de Docusaurus.
+
+## Entregable: `website/openapi.json` (117 operaciones, 20 schemas)
+
+Especificación OpenAPI 3.0.3 reconstruida (servidor único `https://cccbr-prod-api.azurewebsites.net/api`),
+generada por `work/build_openapi.py`. Cada operación lleva **`x-evidence`**:
+
+- `probed-public-200` — catálogos verificados con respuesta real (Category 59, Amenity 9, LandUse 18,
+  Mode 2, Service 6, PropertyStatus 6, exchange-rate, location/provinces).
+- `observed-web-*` — capturado con Chrome DevTools MCP (`smart-search`, `active/categories`,
+  `catalog-counts`, `PropertyAdLikes/summary`, `marketplace/presence`, `brands/public`, `analytics/*`).
+- `detected-strings` — rutas presentes en `libapp.so` (método inferido, por confirmar en Fase 2).
+- `inferred-action-path` — solo las acciones de ofertas (accept/reject/cancel/counteroffer),
+  derivadas de verbos de UI; marcadas como no observadas.
+
+Grupos: **Catalogs · PropertyAd · PropertyListing · Auth · Chat · CRM · Offers · Brokers · Publication · Analytics · System**.
+Seguridad: `BearerAuth` + `ApiKeyAuth` (`X-API-Key`, del preflight CORS observado).
+Schemas clave: `Category`, `ActiveCategories`, `CatalogCounts`, `PropertyOffer` (reconstruido en finding 13:
+`offeredAmount/currentAmount/agreedAmount/expirationDate/status/history`), `ErrorResp` (forma real del 404 Express).
+
+## Render estilo Holocron dentro de Docusaurus
+
+Pila instalada y verificada (**build estático SUCCESS** + smoke test sirviendo en local):
+
+- `@docusaurus/core`/`preset-classic` **3.10.2** + `@docusaurus/faster` (el combo exacto del demo oficial).
+- `docusaurus-plugin-openapi-docs` + `docusaurus-theme-openapi-docs` **5.3.0**.
+- Configuración necesaria (documentada también en `website/README.md`):
+  `future: { faster: true, v4: true }`, plugin `docusaurus-plugin-sass` presente,
+  `docItemComponent: "@theme/ApiItem"`, `layout: "classic"`, `sidebarMethodBadges: true`,
+  spec `cccbr` → `docs/api` agrupado por tag. Sin `faster+v4`, el bundle del cliente falla
+  con errores `__esModule` en componentes del theme (verificado empíricamente).
+- Generación: `npx docusaurus gen-api-docs cccbr` → 113 páginas `.api.mdx` + sidebar por tags +
+  **118 páginas markdown exportadas** en el build. Smoke test: `GET /docs/api/post-property-offers` → 200,
+  con `offeredAmount` en el HTML estático.
+
+Flujo de trabajo: editar `website/openapi.json` → `gen-api-docs cccbr` → `npm run build`.
+La Fase 2 (Frida Gadget) actualizará los métodos/payloads hoy marcados `detected/inferred`
+directamente sobre el spec, y un `x-evidence` pasará a `observed-app`.
+
+## Nota Holocron
+
+Se evaluó Holocron (plugin de Vite open-source, compatible Mintlify; verificado en su README):
+es una alternativa válida y su sitio oficial usa este mismo estilo. Se adoptó Docusaurus +
+el plugin de Palo Alto Networks porque el usuario lo propuso como solución y ya teníamos el
+sitio Docusaurus compilando; el contenido (OpenAPI) es portable entre ambos.

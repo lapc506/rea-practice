@@ -1,0 +1,1 @@
+{"parameters":[{"name":"ids","in":"query","required":false,"schema":{"type":"string"},"description":"IDs de broker separados por coma"}]}
