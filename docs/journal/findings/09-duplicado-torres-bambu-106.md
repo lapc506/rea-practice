@@ -41,6 +41,14 @@ En los tres casos el defecto observable es del **marketplace**: dos anuncios act
 distinto responsable y fecha — el consumidor ve dos veces la misma unidad (aquí al mismo precio,
 por lo que el daño es confusión/duplicidad de inventario, no diferencia de precio).
 
+## Actualización: hay al menos un tercer duplicado
+
+En el feed de Inicio de la app (exploración 2026-12-13) la misma tarjeta aparece también
+firmada por **CARLOS EDUARDO UMAÑA ARAYA** («Hace 19 días», mismo precio/título/HELCOR).
+Es decir, además de 3464 (Hellen, 26-nov) y 5306 (Ana Lucía, 12-dic), existe un tercer anuncio
+de la misma unidad por un tercer agente de la misma agencia. Refuerza la hipótesis de
+importaciones WASI repetidas sin deduplicación ni baja de la ficha anterior.
+
 ## Conexión con la arquitectura ya documentada
 
 - Encaja con el modelo de strings del finding 04: `PropertyListing` importado (`IMP-3522/5365`)

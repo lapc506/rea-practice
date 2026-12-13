@@ -1,0 +1,60 @@
+total: 59
+23 Apartamento True
+63 Bar - Restaurante True
+76 Bodega True
+30 Bodega Comercial True
+31 Bodega Independiente True
+32 Bodega Industrial (Nave) True
+89 Cabañas True
+69 Casa de Lujo True
+33 Casa de Playa True
+27 Casa en Condominio True
+34 Casa en Residencial True
+24 Casa Independiente True
+78 Condominio True
+64 Condominio Horizontal True
+35 Condominio Vertical True
+86 Consultorio True
+84 Cortijo True
+71 Edificio True
+37 Edificio Comercial True
+36 Edificio de Apartamentos True
+83 Finca True
+91 Finca - Hoteles True
+26 Finca Agrícola True
+75 Finca de recreo True
+38 Finca en Producción True
+82 Finca ganadera True
+88 Finca Industrial True
+90 Hostal True
+40 Hotel True
+41 Hotel de Paso True
+85 Isla True
+29 Local Comercial True
+74 Lote comercial True
+43 Lote en Condominio True
+25 Lote en Residencial / Urbanización True
+45 Lote Independiente True
+81 Lote industrial True
+73 Lote residencial True
+72 lote_residencial_/_comercial True
+65 Ofi-Bodega True
+66 Oficentro True
+77 Oficina True
+46 Oficina(s) Independiente True
+68 Parque Industrial True
+70 Penthouse True
+47 Propiedad Comercial True
+48 Propiedad Desarrollo Industrial True
+49 Propiedad Desarrollo Residencial True
+87 Propiedad para Desarrollo True
+50 Propiedad para Inversión True
+80 Proyecto True
+51 Proyectos Nuevos True
+79 Quinta True
+52 Quinta de Recreo True
+61 Terreno Comercial True
+67 Terreno en Playa True
+39 Terreno Industrial True
+28 Terreno Uso Mixto (Residencial / Comercial) True
+53 Zona Franca True
