@@ -33,4 +33,6 @@ Notas de configuración que fueron necesarias (verificado 2026-12-13):
 - `docusaurus-plugin-sass` debe estar en `plugins` (peer requerido por el theme).
 - Layout `classic` + `sidebarMethodBadges: true` en `themeConfig.api`.
 
-El generador del OpenAPI vive en `../work/build_openapi.py` (no es parte del sitio).
+El generador del OpenAPI es `build_openapi.py` en esta carpeta: `python3 build_openapi.py` regenera `openapi.json`.
+
+Tras editar el spec: `npx docusaurus gen-api-docs cccbr` y `npm run build`.

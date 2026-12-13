@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Genera website/openapi.json — API reconstruida de cccbr-prod-api.
+Cada operacion lleva extension x-evidence: observed-* | probed-public | detected-strings | inferred
+"""
+import json
+
+def ref(n): return {"$ref": f"#/components/schemas/{n}"}
+def q(name, typ="string", req=False, desc=""):
+    return {"name": name, "in": "query", "required": req, "schema": {"type": typ}, **({"description": desc} if desc else {})}
+def pth(name, desc=""):
+    return {"name": name, "in": "path", "required": True, "schema": {"type": "string"}, **({"description": desc} if desc else {})}
+def resp(schema, desc="OK"):
+    return {"description": desc, "content": {"application/json": {"schema": schema}}}
+def op(tag, summary, evidence, params=None, body=None, response=None, security=None, desc=""):
+    o = {"tags": [tag], "summary": summary, "x-evidence": evidence, "operationId": None}
+    if desc: o["description"] = desc
+    if params: o["parameters"] = params
+    if body is not None:
+        o["requestBody"] = {"required": True, "content": {"application/json": {"schema": body}}}
+    o["responses"] = {"200": resp(response or {"type": "object", "additionalProperties": True}), "400": resp(ref("ErrorResp"), "Error de validacion"), "404": resp(ref("ErrorResp"), "No encontrado")}
+    if security is not None: o["security"] = security
+    return o
+
+BEARER = [{"BearerAuth": []}]
+paths = {}
+def add(method, path, *a, **kw):
+    o = op(*a, **kw)
+    slug = (method + path).lower().replace("/", "_").replace("{", "").replace("}", "").replace("-", "_")
+    o["operationId"] = slug.strip("_")
+    paths.setdefault(path, {})[method] = o
+
+# ---------- Catalogs (probed 200, public) ----------
+add("get", "/Category/get-all", "Catalogs", "Listar categorías (59)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Category")}, security=[])
+add("get", "/Amenity/get-all", "Catalogs", "Listar amenidades (9)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
+add("get", "/LandUse/get-all", "Catalogs", "Listar usos de suelo (18)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
+add("get", "/Mode/get-all", "Catalogs", "Listar modos de operación (Venta/Alquiler)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Mode")}, security=[])
+add("get", "/Service/get-all", "Catalogs", "Listar servicios (6)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
+add("get", "/PropertyStatus/get-all", "Catalogs", "Listar estados de propiedad (6)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
+add("get", "/exchange-rate/current", "Catalogs", "Tipo de cambio BCCR del día", "probed-public-200 + observed-web", response=ref("ExchangeRate"), security=[])
+add("get", "/location/provinces", "Catalogs", "Provincias → cantones → distritos (7)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Province")}, security=[])
+
+# ---------- PropertyAd (web observed) ----------
+smart_params = [q("page", "integer"), q("pageSize", "integer"), q("sortBy"), q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")]
+add("get", "/PropertyAd/smart-search", "PropertyAd", "Buscar clasificados (smart-search)", "observed-web-network-2026-12-13", params=smart_params, response={"type": "object", "additionalProperties": True, "description": "Listado paginado de anuncios (forma exacta por confirmar Fase 2)"}, security=[])
+add("get", "/PropertyAd/active/categories", "PropertyAd", "Conteos por categoría en contexto (facetas)", "observed-web-network-2026-12-13", params=[q("brandIds"), q("province"), q("typeOperation")], response=ref("ActiveCategories"), security=[])
+add("get", "/PropertyAd/catalog-counts", "PropertyAd", "Contadores de catálogo (all/featured/new/promotion)", "observed-web-network-2026-12-13", params=[q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")], response=ref("CatalogCounts"), security=[])
+add("get", "/PropertyAdLikes/summary", "PropertyAd", "Resumen de Me gusta por anuncio", "observed-web-network-2026-12-13", params=[q("adIds", desc="Repetido: adIds=1&adIds=2…")], security=[])
+add("get", "/marketplace/presence", "PropertyAd", "Presencia / última conexión de agentes", "observed-web-network-2026-12-13", params=[q("ids", desc="IDs de broker separados por coma")], security=[])
+add("get", "/brands/public", "PropertyAd", "Agencias (marcas) públicas", "observed-web-network-2026-12-13", params=[q("page", "integer"), q("pageSize", "integer")], security=[])
+
+# ---------- PropertyAd (detected in app strings) ----------
+for path, summary in [
+    ("/PropertyAd/featured", "Destacados (Home)"), ("/PropertyAd/ai-search", "Búsqueda IA"),
+    ("/PropertyAd/smart-search/map", "Smart-search modo mapa"), ("/PropertyAd/by-broker/{brokerId}", "Anuncios por corredor"),
+    ("/PropertyAd/by-property/{propertyId}", "Anuncios por propiedad"), ("/PropertyAd/my-ad/{adId}", "Mi anuncio"),
+    ("/PropertyAd/views", "Registrar/ver vistas"), ("/PropertyAd/stats/province", "Estadísticas por provincia"),
+    ("/PropertyAd/chat/conversations", "Conversaciones de anuncios"), ("/PropertyAd/chat/search", "Buscar en chats de anuncios"),
+]:
+    pp = [pth("brokerId")] if "{brokerId}" in path else [pth("propertyId")] if "{propertyId}" in path else [pth("adId")] if "{adId}" in path else None
+    add("get", path, "PropertyAd", summary, "detected-strings-app; metodo inferido", params=pp, security=BEARER)
+add("get", "/PropertyAd/conversation/{conversationId}", "PropertyAd", "Conversación de un anuncio", "detected-strings-app; metodo inferido", params=[pth("conversationId")], security=BEARER)
+add("post", "/PropertyAd/publication-import", "Publication", "Importar propiedades (origen WASI)", "detected-strings-app; metodo inferido", body=ref("PublicationImportRequest"), security=BEARER,
+    desc="El servidor descarga desde WASI (server-to-server, finding 14) y crea registros IMP-*. La app envía el externalId del corredor, no credenciales WASI.")
+add("get", "/PropertyAd/publication-import/access", "Publication", "Acceso/qué puede importar el broker", "detected-strings-app; metodo inferido", security=BEARER)
+add("post", "/PropertyAd/publication-review", "Publication", "Revisar/publicar importación", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/PropertyAd/publication-review/draft", "Publication", "Borrador de publicación", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/PropertyAdLikes/my-liked-ads", "PropertyAd", "Me gusta del usuario", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/storage/{filePath}", "PropertyAd", "Archivos servidos (fotos/logos/documentos)", "observed-web-html-2026-12-13", params=[pth("filePath", "p. ej. imported/wasi/properties/3522/<hash>.jpeg")], security=[], desc="Rutas reales observadas: /storage/imported/wasi/properties/<impId>/<hash>.jpeg · /storage/imported/camara/properties/… · /storage/brands/<id>/logo/… · /storage/brokers/photos/…")
+
+# ---------- PropertyListing (detected) ----------
+add("get", "/PropertyListing/get-property/{propertyId}", "PropertyListing", "Detalle de propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
+add("get", "/PropertyListing/my-properties", "PropertyListing", "Mis propiedades (broker)", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/PropertyListing/my-property/{propertyId}", "PropertyListing", "Mi propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
+add("get", "/PropertyListing/publications", "PropertyListing", "Publicaciones de la propiedad", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/PropertyListing/generate-pdf/{propertyId}", "PropertyListing", "Generar PDF/flyer de la propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
+for field in ["title", "price", "location", "photos", "video", "specs", "amenities", "description", "land-use", "property-type", "owner-info", "social-url", "label", "visibility"]:
+    add("patch", f"/PropertyListing/update-{field}/{{propertyId}}", "PropertyListing", f"Actualizar {field}", "detected-strings-app; metodo PATCH inferido (CORS lo permite)", params=[pth("propertyId")], security=BEARER)
+
+# ---------- Auth (detected; duplicadas PascalCase/minúsculas) ----------
+auth_posts = [
+    ("/Auth/login", "Login (correo)"), ("/Auth/register", "Registro"), ("/Auth/forgot-password", "Olvidé mi contraseña"),
+    ("/Auth/reset-password-with-otp", "Restablecer con OTP"), ("/Auth/resend-verification", "Reenviar verificación"),
+    ("/Auth/social-signin", "Login social (Google/Firebase)"),
+    ("/auth/login", "Login (minúsculas)"), ("/auth/register", "Registro (minúsculas)"),
+    ("/auth/email-signin", "Login por correo"), ("/auth/broker-login", "Login de corredor"),
+    ("/auth/refresh", "Refrescar token"), ("/auth/send-otp", "Enviar OTP"), ("/auth/verify-otp", "Verificar OTP"),
+    ("/auth/reset-password-with-otp", "Restablecer con OTP (minúsculas)"),
+    ("/auth/social-signin", "Social sign-in (minúsculas)"), ("/auth/social-signup", "Social sign-up (minúsculas)"),
+]
+for path, summary in auth_posts:
+    add("post", path, "Auth", summary, "detected-strings-app; metodo inferido", body=ref("AuthRequest"), security=[],
+        desc="Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.")
+add("get", "/Auth/social-status", "Auth", "Estado del login social", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/users/me", "Auth", "Perfil del usuario autenticado", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brokers/me", "Brokers", "Perfil del corredor autenticado", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brokers/profile", "Brokers", "Perfil público del corredor", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brokers/active", "Brokers", "Corredores activos", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brokers/province/count", "Brokers", "Conteo de corredores por provincia", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brands/mine", "Brokers", "Agencias del corredor (brands)", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/brands/public/{brandRef}", "Brokers", "Agencia pública por id/slug", "detected-strings-app (ruta brands/public/); metodo inferido", params=[pth("brandRef")], security=[])
+
+# ---------- Chat / feed / notifications ----------
+for path, summary in [
+    ("/chats/direct", "Chats directos"), ("/chats/groups", "Chats grupales"),
+    ("/chats/discover", "Descubrir chats/comunidad"), ("/chats/online/users", "Usuarios en línea (presencia)"),
+    ("/feed/posts", "Posts de la comunidad"), ("/notifications/unread-count", "Notificaciones sin leer"),
+]:
+    add("get", path, "Chat", summary, "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/feed/posts/{postId}", "Chat", "Post de la comunidad", "detected-strings-app (feed/posts/); metodo inferido", params=[pth("postId")], security=BEARER)
+add("get", "/feed/comments/{postId}", "Chat", "Comentarios de un post", "detected-strings-app (feed/comments/); metodo inferido", params=[pth("postId")], security=BEARER)
+add("post", "/notifications/read-all", "Chat", "Marcar todas como leídas", "detected-strings-app; metodo inferido", security=BEARER)
+
+# ---------- CRM + Appointments ----------
+add("get", "/crm/contacts", "CRM", "Contactos del CRM del broker", "detected-strings-app", response={"type": "array", "items": ref("CrmContact")}, security=BEARER)
+add("get", "/crm/contacts/{contactId}", "CRM", "Contacto del CRM", "detected-strings-app (crm/contacts/); metodo inferido", params=[pth("contactId")], response=ref("CrmContact"), security=BEARER)
+add("get", "/crm/deals", "CRM", "Negocios (deals) del broker", "detected-strings-app", response={"type": "array", "items": ref("CrmDeal")}, security=BEARER)
+add("get", "/crm/deals/{dealId}", "CRM", "Negocio del CRM", "detected-strings-app (crm/deals/); metodo inferido", params=[pth("dealId")], response=ref("CrmDeal"), security=BEARER)
+add("get", "/crm/deal-stages", "CRM", "Etapas del pipeline comercial", "detected-strings-app", response={"type": "array", "items": ref("DealStage")}, security=BEARER)
+add("post", "/Appointment/create", "CRM", "Crear cita (agenda del broker)", "detected-strings-app; metodo inferido", body={"type": "object", "additionalProperties": True}, security=BEARER)
+add("get", "/Appointment/my", "CRM", "Mis citas (broker)", "detected-strings-app; metodo inferido", security=BEARER)
+
+# ---------- Offers (deep-dissected, finding 13) ----------
+add("post", "/property-offers", "Offers", "Crear oferta (monto)", "detected-strings-app (ruta property-offers + createOffer); metodo inferido", body=ref("CreateOfferRequest"), response=ref("PropertyOffer"), security=BEARER,
+    desc="UI: PropertyOfferSheet — monto > 0, máx. 2 decimales, sin separadores. Lenguaje de rol «comprador» aunque sea alquiler.")
+add("get", "/property-offers/received", "Offers", "Ofertas recibidas (broker)", "detected-strings-app; metodo inferido", response={"type": "array", "items": ref("PropertyOffer")}, security=BEARER)
+add("get", "/property-offers/ad/{adId}", "Offers", "Ofertas de un anuncio", "detected-strings-app; metodo inferido", params=[pth("adId")], security=BEARER)
+add("get", "/property-offers/conversation/{conversationId}", "Offers", "Ofertas de una conversación", "detected-strings-app; metodo inferido", params=[pth("conversationId")], response=ref("PropertyOffer"), security=BEARER)
+add("post", "/property-offers/{offerId}/counteroffer", "Offers", "Contraofertar (ruta de acción NO observada)", "inferred-action-path; verbos UI observados en strings", params=[pth("offerId")], body=ref("CounterOfferRequest"), security=BEARER,
+    desc="Ruta de acción inferida desde los verbos de UI (Contraofertar/Enviar contraoferta). Confirmar método/ruta exactos en Fase 2.")
+add("post", "/property-offers/{offerId}/accept", "Offers", "Aceptar oferta (ruta inferida)", "inferred-action-path; verbo UI 'Aceptar oferta'", params=[pth("offerId")], security=BEARER)
+add("post", "/property-offers/{offerId}/reject", "Offers", "Rechazar oferta (ruta inferida)", "inferred-action-path; verbo UI 'Rechazar oferta'", params=[pth("offerId")], security=BEARER)
+add("post", "/property-offers/{offerId}/cancel", "Offers", "Cancelar oferta (ruta inferida)", "inferred-action-path; verbos UI 'Cancelar oferta'/'Cancelar mi oferta'", params=[pth("offerId")], security=BEARER)
+
+# ---------- Broker website / allies / zones / misc ----------
+add("get", "/broker-website/properties", "Brokers", "Propiedades del sitio público del corredor", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/broker-website/properties/{propertyId}", "Brokers", "Propiedad del sitio del corredor", "detected-strings-app (broker-website/properties/); metodo inferido", params=[pth("propertyId")], security=BEARER)
+add("get", "/broker-website/settings", "Brokers", "Configuración del sitio del corredor", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/broker-website/settings/public/{brandRef}", "Brokers", "Configuración pública del sitio", "detected-strings-app (broker-website/settings/public/); metodo inferido", params=[pth("brandRef")], security=[])
+add("get", "/allies/suggestions", "Brokers", "Sugerencias de aliados", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/allies/properties", "Brokers", "Propiedades de aliados", "detected-strings-app; metodo inferido", security=BEARER)
+add("post", "/allies/request", "Brokers", "Solicitar alianza", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/allies/requests/sent", "Brokers", "Solicitudes enviadas", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/allies/requests/received", "Brokers", "Solicitudes recibidas", "detected-strings-app; metodo inferido", security=BEARER)
+add("post", "/allies/status/bulk", "Brokers", "Actualizar estados en bloque (aliados/presencia)", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/homogeneous-zones/map", "Brokers", "Zonas homogéneas (mapa)", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/homogeneous-zones/at", "Brokers", "Zona homogénea en un punto", "detected-strings-app; metodo inferido", params=[q("lat"), q("lng")], security=BEARER)
+add("get", "/opportunities/customer-requests", "Brokers", "Solicitudes de clientes (oportunidades)", "detected-strings-app; metodo inferido", security=BEARER)
+add("get", "/opportunities/marketplace/{opportunityId}", "Brokers", "Oportunidad del marketplace", "detected-strings-app (opportunities/marketplace/); metodo inferido", params=[pth("opportunityId")], security=BEARER)
+add("post", "/rewards/shares/{propertyId}", "Brokers", "Registrar compartir (recompensas)", "detected-strings-app (rewards/shares/); metodo inferido", params=[pth("propertyId")], security=BEARER)
+add("get", "/app-version/latest", "System", "Versión mínima / última de la app", "detected-strings-app; metodo inferido", security=BEARER)
+for a in ["session", "page-view", "event"]:
+    add("post", f"/analytics/{a}", "Analytics", f"Evento analytics: {a}", "observed-web-network-2026-12-13", body={"type": "object", "additionalProperties": True}, security=[])
+
+schemas = {
+    "ErrorResp": {"type": "object", "properties": {"message": {"type": "string", "example": "Cannot GET /api/docs"}, "error": {"type": "string", "example": "Not Found"}, "statusCode": {"type": "integer", "example": 404}}, "x-evidence": "observed-404-probe"},
+    "Category": {"type": "object", "properties": {"id_Category": {"type": "integer", "example": 23}, "name": {"type": "string", "example": "Apartamento"}, "isActive": {"type": "boolean"}}, "x-evidence": "probed-public"},
+    "NamedCatalog": {"type": "object", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "isActive": {"type": "boolean"}}, "x-evidence": "probed-public (Amenity/LandUse/Service/PropertyStatus)"},
+    "Mode": {"type": "object", "properties": {"id_Mode": {"type": "integer"}, "description": {"type": "string", "enum": ["Venta", "Alquiler"]}}, "x-evidence": "probed-public"},
+    "ExchangeRate": {"type": "object", "properties": {"id": {"type": "integer"}, "date": {"type": "string", "format": "date"}, "buyRate": {"type": "number"}, "sellRate": {"type": "number"}, "createdAt": {"type": "string", "format": "date-time"}}, "x-evidence": "probed-public"},
+    "Province": {"type": "object", "properties": {"name": {"type": "string", "example": "San José"}, "cantons": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "districts": {"type": "array", "items": {"type": "string"}}}}}} , "x-evidence": "probed-public"},
+    "ActiveCategories": {"type": "object", "properties": {"total": {"type": "integer"}, "counts": {"type": "object", "additionalProperties": {"type": "integer"}, "description": "categoryId -> anuncios en el contexto filtrado", "example": {"23": 11, "24": 13, "29": 53}}}, "x-evidence": "observed-web-response"},
+    "CatalogCounts": {"type": "object", "properties": {"all": {"type": "integer"}, "featured": {"type": "integer"}, "new": {"type": "integer"}, "promotion": {"type": "integer"}}, "x-evidence": "observed-web-response"},
+    "PropertyAdSummary": {"type": "object", "additionalProperties": True, "description": "Forma parcial observada en tarjetas web/app; esquema completo por confirmar (Fase 2).", "x-evidence": "observed-web-html+cards", "properties": {"id": {"type": "integer"}, "title": {"type": "string"}, "operation": {"type": "string", "example": "Alquiler"}, "price": {"type": "number"}, "categoryId": {"type": "integer"}, "categoryName": {"type": "string"}, "image": {"type": "string", "format": "uri"}}},
+    "PropertyOfferBuyer": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}}},
+    "PropertyOfferProperty": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2", "properties": {"id": {"type": "integer"}, "title": {"type": "string"}}},
+    "PropertyOfferHistoryItem": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2", "properties": {"amount": {"type": "number"}, "createdAt": {"type": "string", "format": "date-time"}}},
+    "PropertyOffer": {"type": "object", "x-evidence": "reconstructed-from-dart-model-tokens (finding 13)", "properties": {
+        "id": {"type": "integer", "description": "inferido"}, "buyer": ref("PropertyOfferBuyer"), "property": ref("PropertyOfferProperty"),
+        "offeredAmount": {"type": "number", "description": "monto inicial del cliente"}, "currentAmount": {"type": "number", "description": "monto vigente tras contraofertas"},
+        "agreedAmount": {"type": "number", "nullable": True, "description": "monto acordado al aceptar"}, "amount": {"type": "number"},
+        "status": {"type": "string", "description": "valor crudo del servidor por confirmar; etiquetas UI: Pendiente/Enviada/Recibida/Aceptada/Rechazada/Cancelada"},
+        "finalStatus": {"type": "string"}, "estatus": {"type": "string", "description": "clave en español vista en el snapshot (uso por confirmar)"},
+        "expirationDate": {"type": "string", "format": "date-time"}, "expires": {"type": "string", "format": "date-time"}, "isExpired": {"type": "boolean"},
+        "history": {"type": "array", "items": ref("PropertyOfferHistoryItem")}}},
+    "CreateOfferRequest": {"type": "object", "required": ["offeredAmount"], "x-evidence": "inferred-from-ui (monto validado >0, 2 decimales)", "properties": {"offeredAmount": {"type": "number"}, "amount": {"type": "number"}, "conversationId": {"type": "string"}, "adId": {"type": "integer"}}},
+    "CounterOfferRequest": {"type": "object", "required": ["amount"], "x-evidence": "inferred-from-ui (Monto de tu contraoferta)", "properties": {"amount": {"type": "number"}, "offeredAmount": {"type": "number"}}},
+    "AuthRequest": {"type": "object", "additionalProperties": True, "x-evidence": "inferred; forma exacta por confirmar Fase 2"},
+    "PublicationImportRequest": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model PublicationImportPlan/Result + externalId; campos por confirmar Fase 2"},
+    "CrmContact": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmContact.fromJson; campos por confirmar Fase 2"},
+    "CrmDeal": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos por confirmar Fase 2"},
+    "DealStage": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2"},
+}
+
+spec = {
+    "openapi": "3.0.3",
+    "info": {
+        "title": "CCCBR Marketplace API (reconstruida)",
+        "version": "2026-12-13-reconstructed",
+        "description": "Especificación reconstruida por ingeniería inversa de la app Flutter com.orbitas.cccbr_app y la web marketplace.camara.cr. Cada operación lleva x-evidence: observed-* (red/sonda en vivo), detected-strings (presente en libapp.so, método por confirmar), inferred (deducción de UI/modelos). Verificar métodos/payloads exactos en Fase 2 (SSL en claro con Frida Gadget).",
+        "x-evidence-policy": "observed > probed > detected > inferred",
+    },
+    "servers": [{"url": "https://cccbr-prod-api.azurewebsites.net/api", "description": "Azure App Service (Express) — único host observado en vivo (Fase 1)"}],
+    "tags": [{"name": t} for t in ["Catalogs", "PropertyAd", "PropertyListing", "Auth", "Chat", "CRM", "Offers", "Brokers", "Publication", "Analytics", "System"]],
+    "security": [{"BearerAuth": []}],
+    "paths": paths,
+    "components": {
+        "securitySchemes": {
+            "BearerAuth": {"type": "http", "scheme": "bearer", "description": "Token de sesión (login correo/OTP/Google). Formato exacto por confirmar Fase 2."},
+            "ApiKeyAuth": {"type": "apiKey", "in": "header", "name": "X-API-Key", "description": "Header permitido por CORS (preflight observado); uso por confirmar."},
+        },
+        "schemas": schemas,
+    },
+}
+
+with open("website/openapi.json", "w") as f:
+    json.dump(spec, f, indent=2, ensure_ascii=False)
+print(f"paths={len(paths)} operations={sum(len(v) for v in paths.values())} schemas={len(schemas)}")
