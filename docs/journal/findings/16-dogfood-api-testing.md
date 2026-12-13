@@ -50,7 +50,7 @@ nivel «rechaza sin token» hay **3 más**. El resto permanece `detected-strings
 ## Sobre `flutter_test` (referencia aportada por el usuario)
 
 `flutter_test`/`integration_test` exigen el código fuente de la app (widgets importables);
-con una APK cerrada no aplican (ver `labs/api-testing/NOTAS-flutter-testing.md`).
+con una APK cerrada no aplican (ver `website/docs/labs/api-testing/notas-flutter-testing.md`).
 El equivalente válido hoy fue el worker Dart: mismo Dio/transporte que la APK, sin su UI.
 La capa UI black-box (Maestro) queda como track futuro sobre el teléfono.
 

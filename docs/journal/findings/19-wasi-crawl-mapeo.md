@@ -3,7 +3,7 @@
 > Delegado con /subagents-opencode a `wasi-worker` (packet `labs/wasi-crawl/packets/wasi-crawl.md`).
 > Crawler: `labs/wasi-crawl/crawl_wasi.py` (Scrapling Fetcher) → espejo local en
 > `work/wasi-docs-mirror/` (gitignored; `index.json` con sha256 por página).
-> Reporte completo del worker: `labs/wasi-crawl/RESULTADOS.md`.
+> Reporte completo del worker: `website/docs/labs/wasi-crawl/crawl-resultados.md`.
 
 ## Cobertura del crawl
 

@@ -2,8 +2,8 @@
 
 > Delegado con /subagents-opencode a 5 workers (`prm-cloudbeds`, `prm-pricelabs`,
 > `prm-xamplify`, `prm-market`, `prm-webprop`; packets y ledger en
-> `labs/prm-research/packets/` + `labs/prm-research/LEDGER.md`).
-> Síntesis integradora del controlador: `labs/prm-research/SINTESIS.md`.
+> `labs/prm-research/packets/` + `website/docs/labs/prm-research/ledger.md`).
+> Síntesis integradora del controlador: `website/docs/labs/prm-research/index.md`.
 > Método: Scrapling en los 5 slices (markitdown vía `uvx` solo para el PDF de Webprop);
 > clones xAmplify únicamente en `/tmp/opencode/xamplify-prm-core` y `...-prm-ui`.
 > Sin credenciales: la contraseña de cuenta ofrecida por chat **no** se recibió, guardó ni usó.
@@ -23,7 +23,7 @@
 ## ¿Dónde está el gap-analysis?
 
 No hay un archivo llamado «gap-analysis»: el análisis es la tabla de mapeo de
-`labs/wasi-crawl/RESULTADOS.md` §4–§5 (destilada en el finding 19, puntos 3–4, y resumida
+`website/docs/labs/wasi-crawl/crawl-resultados.md` §4–§5 (destilada en el finding 19, puntos 3–4, y resumida
 en `docs/arquitectura.md` / `website/docs/endpoints/wasi-import.md`).
 
 ## Veredicto PRM (por slice)
@@ -43,4 +43,4 @@ en `docs/arquitectura.md` / `website/docs/endpoints/wasi-import.md`).
 
 **Conclusión**: CCCBR es marketplace de discovery/contacto/ofertas/chat; frente a un PRM
 le faltan las capas de inventario fiel (gap WASI), contrato/pago, operación post-firma y
-revenue por duración. Detalle y límites en `labs/prm-research/SINTESIS.md`.
+revenue por duración. Detalle y límites en `website/docs/labs/prm-research/index.md`.
