@@ -2,7 +2,7 @@
 
 > Delegado con /subagents-opencode a 4 workers (`comp-chozi-search`, `comp-chozi-rent`,
 > `comp-lendara`, `comp-grok-bot`; packets/ledger en `labs/competitors-research/`).
-> Síntesis del controlador: `labs/competitors-research/SINTESIS.md`.
+> Síntesis del controlador: `website/docs/labs/competitors-research/index.md`.
 > Solo tráfico público del navegador (DevTools MCP + Scrapling), sin login, sin mutaciones
 > iniciadas por los workers, sin credenciales; datos de contacto redactados.
 > Árbol del sitio **validado por el usuario**: A competidores adentro del Gap Analysis,

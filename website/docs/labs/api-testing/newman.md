@@ -75,5 +75,5 @@ Distribución: 12 requests públicos con `200 OK` + 3 de auth con `401 Unauthori
 - `cccbr.postman_environment.json` — environment con `baseUrl` (sin secrets).
 - `report.html` — reporte generado con `newman-reporter-htmlextra`.
 - `newman-run.log` — salida de consola completa de la corrida.
-- `RESULTADOS.md` — este archivo.
+- `newman.md` — este archivo.
 - `package.json` / `package-lock.json` / `node_modules/` — instalación local de `newman` y `newman-reporter-htmlextra`.

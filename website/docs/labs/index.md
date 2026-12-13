@@ -13,19 +13,19 @@ Fase 2 Frida). Los artefactos no-markdown (scripts, `raw/`) quedan fuera del sit
 
 ## Índices principales
 
-- [PRM research — síntesis](./prm-research/SINTESIS.md)
-- [WASI crawl — resultados](./wasi-crawl/RESULTADOS.md)
-- [Competidores — Chozi búsqueda](./competitors-research/chozi-search/RESULTADOS.md)
-- [Competidores — Lendara](./competitors-research/lendara/RESULTADOS.md)
-- [Competidores — Grok Bot Directory](./competitors-research/grok-bot/RESULTADOS.md)
-- [API testing (Newman) — resultados](./api-testing/newman/RESULTADOS.md)
-- [API testing (Playwright) — resultados](./api-testing/playwright/RESULTADOS.md)
-- [API testing (Dart) — resultados](./api-testing/dart/RESULTADOS.md)
-- [Socket.IO lab](./socketio-lab/README.md)
+- [PRM research — síntesis](./prm-research/index.md)
+- [WASI crawl — resultados](./wasi-crawl/crawl-resultados.md)
+- [Competidores — Chozi búsqueda](./competitors-research/chozi.md)
+- [Competidores — Lendara](./competitors-research/lendara.md)
+- [Competidores — Grok Bot Directory](./competitors-research/grok-bot.md)
+- [API testing (Newman) — resultados](./api-testing/newman.md)
+- [API testing (Playwright) — resultados](./api-testing/playwright.md)
+- [API testing (Dart) — resultados](./api-testing/dart-dogfood.md)
+- [Socket.IO lab](./socketio-lab/index.md)
 
 ## Regla de navegación
 
-- Cada `RESULTADOS.md` es la evidencia de su slice; los `packets/` son el contrato de delegación.
+- Cada archivo-tema (p. ej. `chozi-search.md`) es la evidencia de su slice; los `packets/` son el contrato de delegación.
 - Los artefactos `raw/` (HTML/JSON/PDF) quedan como archivos del repo, no como páginas.
 - La pestaña **Gap Analysis** del sitio sintetiza WASI→CCCBR + PRM + competidores;
   esta sección Labs es la evidencia cruda navegable detrás de esa síntesis.

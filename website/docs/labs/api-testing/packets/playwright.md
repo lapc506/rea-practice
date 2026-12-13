@@ -27,7 +27,7 @@ spec son ciertas hoy y cuáles fallan.
 
 ## Entregables
 - `website/docs/labs/api-testing/playwright/package.json` + script ejecutable y su salida corrida (`node api-check.mjs`).
-- `website/docs/labs/api-testing/playwright/RESULTADOS.md`: tabla check → esperado vs real (status, valores clave),
+- `website/docs/labs/api-testing/playwright.md`: tabla check → esperado vs real (status, valores clave),
   conteos, y cualquier divergencia con lo documentado en `website/openapi.json`
   (p. ej. forma real de smart-search). Exit code no-cero si algún check FAIL.
 - Al terminar, respondé con resumen de 5 líneas: checks totales/pass/fail y divergencias encontradas.

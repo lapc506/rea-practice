@@ -18,10 +18,10 @@
 - PDF: convertilo con microsoft/markitdown si está disponible (`markitdown` en PATH, o
   `work/scrapling-venv/bin/python -m markitdown`, o uvx). Verificá qué hay; si ninguna vía
   funciona, usá pdftotext y decilo. Guardá salida en
-  `website/docs/labs/prm-research/prm-webprop/raw/webprop-billing-deck.md` y el PDF original descargado.
+  `website/docs/labs/prm-research/raw/webprop-billing-deck.md` y el PDF original descargado.
 - Sin credenciales. No edites ningún otro archivo.
 
-## Entregable: website/docs/labs/prm-research/prm-webprop/RESULTADOS.md (español)
+## Entregable: website/docs/labs/prm-research/webprop.md (español)
 1. Resumen ejecutivo (≤5 bullets), foco: ¿vacation rentals Tamarindo vs alquiler largo plazo?
 2. Fuentes: tabla URL | método | estado | fecha | artefacto.
 3. Producto según fuentes: módulos/features para agencias, pricing (planes/montos/moneda),

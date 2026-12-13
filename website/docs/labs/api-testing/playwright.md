@@ -52,4 +52,4 @@ npm install   # instala playwright-core desde package.json (sin browsers)
 node api-check.mjs   # exit != 0 si algun check FAIL; escribe results.json
 ```
 
-Archivos de esta carpeta: `package.json`, `package-lock.json`, `api-check.mjs`, `salida.txt` (salida de la corrida final), `results.json` (evidencia estructurada), `RESULTADOS.md` (este archivo). No se tocó ningún archivo fuera de `website/docs/labs/api-testing/playwright/`.
+Archivos de esta carpeta: `package.json`, `package-lock.json`, `api-check.mjs`, `salida.txt` (salida de la corrida final), `results.json` (evidencia estructurada), `playwright.md` (este archivo). No se tocó ningún archivo fuera de `website/docs/labs/api-testing/`.

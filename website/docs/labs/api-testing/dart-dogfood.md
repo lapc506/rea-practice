@@ -54,4 +54,4 @@ Matices / huecos menores de la spec reconstruida (no fallan ningún test):
 | `test/api_dogfood_test.dart` | Los 7 checks con `test()`/`expect()` de `package:test`, modelo `CategoryOption.fromJson` e instancia `Dio` compartida |
 | `dart-test.log` | Salida completa de `dart test --reporter expanded` (7 PASS) |
 | `pub-get.log`, `analyze.log` | Evidencia de `dart pub get` y `dart analyze` ("No issues found!") |
-| `RESULTADOS.md` | Este documento |
+| `dart-dogfood.md` | Este documento |

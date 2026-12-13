@@ -20,7 +20,7 @@
   históricos conservan la referencia a la ruta de su momento).
 - Workers en vuelo (SDK/Fidu) fueron frenados con orden Jidoka de no escribir en
   `labs/`: su evidencia quedó en `/tmp/opencode/…` y se integró **directamente**
-  a `website/docs/labs/competitors-research/{lendara-sdk,fidu-soroban}/`.
+  a `website/docs/labs/competitors-research/{lendara,fidu-soroban}/`.
 - Build Docusaurus verde tras el move (38 rutas `/docs/labs/**`).
 
 Lo que queda en `labs/` fuera del sitio: scripts y artefactos no-markdown
@@ -49,7 +49,7 @@ Pregunta del usuario: «en vez de gitignorear `logs/` ¿no debería anonimizarlo
 
 Evidencia: paquetes/repo analizados estáticamente (sin ejecutar código del SDK, sin
 builds de Fidu, sin claves). Detalle navegable en
-`/docs/labs/competitors-research/lendara-sdk/RESULTADOS` y `…/fidu-soroban/RESULTADOS`;
+`/docs/labs/competitors-research/lendara` y `…/fidu-soroban/RESULTADOS`;
 síntesis en la página «CCCBR vs Lendara» de la pestaña Gap Analysis.
 
 - **`@lendara/sdk@0.1.0` (npm, REA managed-code)**: cliente **delegado en Trustless

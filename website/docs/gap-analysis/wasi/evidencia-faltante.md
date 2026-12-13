@@ -38,4 +38,4 @@ capturar los flujos autenticados (login, contactar, hoja de oferta,
 conversaciones): siguen *detected/inferred*, con credenciales solo en el teléfono,
 nunca por chat. El build Gadget fue desinstalado; la reinstalación limpia desde
 Play Store queda como único paso manual (PairIP redirige los sideloads a Play).
-Detalle: finding 22 y `website/docs/labs/fase2-frida/CAPTURE-SUMMARY.md`.
+Detalle: finding 22 y `website/docs/labs/fase2-frida/capture-summary.md`.

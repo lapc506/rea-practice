@@ -29,7 +29,7 @@
    REDACTÁ emails/teléfonos/personas si aparecieran (roles sí, datos de contacto no).
 4. Scrapling/webfetch solo si un enlace del repo es imprescindible; la evidencia es repo+PDF.
 
-## Entregable: website/docs/labs/competitors-research/fidu-soroban/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/fidu-soroban.md (español)
 1. Resumen ejecutivo (≤5 bullets) — foco: ¿Fidu probó contratos Soroban propios sin Trustless Work?
 2. Método/fuentes: tabla con artefactos (ruta clon, commit HEAD, PDF páginas/bytes, conversión).
 3. Repo: stack, contratos (tabla: módulo, responsabilidad, funciones clave, eventos, tests),

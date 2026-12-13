@@ -24,7 +24,7 @@
    PROHIBIDO: login/registro, contacto, formularios, POSTs mutantes, forzar endpoints.
    Sin scraping masivo (paginación: máx. la página inicial + 1 detalle).
 
-## Entregable: website/docs/labs/competitors-research/chozi-rent/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/chozi-rent.md (español)
 1. Resumen ejecutivo (≤5 bullets).
 2. Método y fuentes: tabla técnica | evidencia | artefacto.
 3. API calls observadas (tabla) + endpoints SSR/JSON embebido si la data viene ahí.

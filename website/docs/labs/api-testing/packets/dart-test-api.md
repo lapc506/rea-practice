@@ -35,7 +35,7 @@ confianza de transporte que la APK (Dio), no con Node.
 
 ## Ejecución y entregables
 - Corré `dart test` (salida completa a `dart-test.log`).
-- `website/docs/labs/api-testing/dart/RESULTADOS.md`: tabla test → esperado vs real (status/valores),
+- `website/docs/labs/api-testing/dart-dogfood.md`: tabla test → esperado vs real (status/valores),
   divergencias con `website/openapi.json`, y nota de qué tan parecido es el cliente de prueba
   al de la app (instancia Dio compartida vs `dart:io HttpClient` directo).
 - Al terminar, respondé con resumen de 5 líneas: tests totales/pass/fail y divergencias.

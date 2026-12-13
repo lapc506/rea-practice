@@ -21,7 +21,7 @@
    y, si un enlace es documentación pública de solo lectura, ni eso: quedate en la ficha.
    Si la ficha está vacía/login-wall: documentalo como evidencia y cerrá el slice.
 
-## Entregable: website/docs/labs/competitors-research/grok-bot/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/grok-bot.md (español)
 1. Resumen ejecutivo (≤5 bullets).
 2. Método/fuentes: tabla técnica | evidencia | artefacto; API/content calls observadas;
    outbound links (plataforma + URL, sin shorteners resueltos a ciegas: marcalos si no resuelven).

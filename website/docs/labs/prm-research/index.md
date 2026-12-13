@@ -3,7 +3,7 @@
 Fecha: 2026-12-13. Método: 5 workers herdr (`website/docs/labs/prm-research/packets/*`) con Scrapling
 (markitdown vía `uvx` solo para el PDF de Webprop; clones xAmplify solo en `/tmp/opencode`).
 Reportes por slice: `prm-cloudbeds/`, `prm-pricelabs/`, `prm-xamplify/`, `prm-market/`,
-`prm-webprop/` (cada uno con `RESULTADOS.md` + `raw/`). Este documento integra y responde
+`prm-webprop/` (cada uno con su archivo-tema + `raw/`). Este documento integra y responde
 las dos frases preguntadas por el usuario.
 
 ## 1. Qué significan las dos frases
@@ -56,7 +56,7 @@ No existe un archivo titulado literalmente «gap-analysis». El análisis de bre
 
 | Capa | Archivo | Qué contiene |
 |---|---|---|
-| Evidencia completa (worker) | `website/docs/labs/wasi-crawl/RESULTADOS.md` §4 (tabla campo a campo), §5 «Foco: áreas», §7 pull-vs-push y evidencia faltante | Las dos frases salen de ahí, fila por fila |
+| Evidencia completa (worker) | `website/docs/labs/wasi-crawl/crawl-resultados.md` §4 (tabla campo a campo), §5 «Foco: áreas», §7 pull-vs-push y evidencia faltante | Las dos frases salen de ahí, fila por fila |
 | Destilado (finding) | `docs/journal/findings/19-wasi-crawl-mapeo.md` puntos 3–4 | Resumen ejecutivo de las pérdidas |
 | Superficie sitio/docs | `docs/arquitectura.md`, `website/docs/arquitectura.md`, `website/docs/endpoints/wasi-import.md` | Mencionan la pérdida de `private_area`/unidades |
 
@@ -135,7 +135,7 @@ Property (RealPage/Buildium/TurboTenant/RPM Pro); para pricing por duración, Pr
 
 ## 7. Artefactos y límites
 
-- Workers: 5/5 `done` verificados (RESULTADOS.md + marcador + raw/); tabs herdr retiradas.
+- Workers: 5/5 `done` verificados (archivo-tema + marcador + raw/); tabs herdr retiradas.
 - Clones: `/tmp/opencode/xamplify-prm-core` (23 MB) y `/tmp/opencode/xamplify-prm-ui` (637 MB),
   `--depth 1`, solo en /tmp/opencode como se pidió; no se ejecutó build/runtime.
 - Fuentes comerciales (marketing/rankings con disclosure): describen promesa de categoría,

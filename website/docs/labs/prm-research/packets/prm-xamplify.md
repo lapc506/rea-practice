@@ -22,7 +22,7 @@
   migraciones/controllers), licencia, actividad (últimos commits), qué falta para correrlo.
 - Guardá textos web en `website/docs/labs/prm-research/prm-xamplify/raw/`. No edites ningún otro archivo.
 
-## Entregable: website/docs/labs/prm-research/prm-xamplify/RESULTADOS.md (español)
+## Entregable: website/docs/labs/prm-research/xamplify.md (español)
 1. Resumen ejecutivo (≤5 bullets) — incluye veredicto: ¿Property Rental o Partner Relationship?
 2. Fuentes: tabla URL/repo | método | estado | artefacto (rutas clonadas).
 3. Dominio modelado en el código: entidades relacionadas con propiedades/inquilinos/rentas/

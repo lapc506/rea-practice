@@ -10,8 +10,8 @@ sidebar_position: 1
 > Hipótesis **transversal** (aplica a todo competidor, no solo a Lendara): CCCBR
 > construye y opera sus propios smart contracts Soroban para la custodia de
 > alquiler/depósito, eliminando la dependencia de las API keys de Trustless Work.
-> Evidencia: [RE del SDK `@lendara/sdk`](/docs/labs/competitors-research/lendara-sdk/RESULTADOS)
-> y [precedente Fidu + SOW](/docs/labs/competitors-research/fidu-soroban/RESULTADOS);
+> Evidencia: [RE del SDK `@lendara/sdk`](/docs/labs/competitors-research/lendara)
+> y [precedente Fidu + SOW](/docs/labs/competitors-research/fidu-soroban);
 > detalle por competidor en las páginas «CCCBR vs XYZ» del Gap Analysis (cada una trae
 > su sección «Hipótesis Soroban propio (transversal)»).
 

@@ -26,7 +26,7 @@
 - webfetch/Chrome MCP solo como fallback documentado. Sin credenciales (no llames la API real).
 - Guardá textos en `website/docs/labs/prm-research/prm-pricelabs/raw/`. No edites ningún otro archivo.
 
-## Entregable: website/docs/labs/prm-research/prm-pricelabs/RESULTADOS.md (español)
+## Entregable: website/docs/labs/prm-research/pricelabs.md (español)
 1. Resumen ejecutivo (≤5 bullets) — foco: ¿PriceLabs cubre estadías medias/mensuales o solo corta?
 2. Fuentes: tabla URL | método | estado | fecha | artefacto.
 3. Customer API: catálogo de endpoints (agrupados), auth, modelo de precios (daily/monthly/custom),

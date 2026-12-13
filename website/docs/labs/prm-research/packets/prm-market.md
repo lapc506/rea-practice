@@ -20,7 +20,7 @@
 - Scrapling primero (`work/scrapling-venv/bin/python`); webfetch/Chrome MCP solo fallback documentado.
 - Guardá textos en `website/docs/labs/prm-research/prm-market/raw/`. Sin credenciales. No edites otros archivos.
 
-## Entregable: website/docs/labs/prm-research/prm-market/RESULTADOS.md (español)
+## Entregable: website/docs/labs/prm-research/market.md (español)
 1. Resumen ejecutivo (≤5 bullets) — incluye mapa de homónimos PRM (Property vs Partner).
 2. Fuentes: tabla URL | método | estado | fecha | artefacto | PRM = ¿qué significa acá?
 3. Por fuente: qué producto/categoría describe, módulos que menciona (leasing, rent collection,

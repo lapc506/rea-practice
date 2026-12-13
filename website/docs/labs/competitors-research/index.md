@@ -2,7 +2,7 @@
 
 Fecha: 2026-12-13. Método: 4 workers herdr con Chrome DevTools MCP (network/perfomance)
 + Scrapling; solo tráfico público, sin login/mutaciones, datos de contacto redactados.
-Reportes: `chozi-search/`, `chozi-rent/`, `lendara/`, `grok-bot/` (RESULTADOS.md + raw/).
+Reportes (un archivo por competidor): `chozi.md`, `lendara.md`, `grok-bot.md`, `fidu-soroban.md` (+ `raw/`).
 
 ## Veredictos por slice
 
@@ -42,4 +42,4 @@ Reportes: `chozi-search/`, `chozi-rent/`, `lendara/`, `grok-bot/` (RESULTADOS.md
 
 Páginas «CCCBR vs XYZ» dentro de la pestaña Gap Analysis (`/docs/gap-analysis/competitors/*`),
 con dropdown «Competidores» en el navbar que enlaza a las mismas rutas (decisión A:
-adentro, fuente única). Los `RESULTADOS.md` crudos son navegables en `/labs/competitors-research/*`.
+adentro, fuente única). Los reportes crudos son navegables en `/docs/labs/competitors-research/*`.

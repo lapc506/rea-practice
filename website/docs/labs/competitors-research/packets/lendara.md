@@ -26,7 +26,7 @@
 4. Chrome MCP snapshot/`evaluate_script` para sortear SPA si Scrapling trae shell vacío:
    documentá qué técnica funcionó.
 
-## Entregable: website/docs/labs/competitors-research/lendara/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/lendara.md (español)
 1. Resumen ejecutivo (≤5 bullets): qué es Lendara en 2 líneas según la doc.
 2. Método/fuentes: tabla técnica | evidencia | artefacto; hosts API observados.
 3. Ejemplo rental paso a paso: actores, secuencia de llamadas (método+path+body ejemplo),

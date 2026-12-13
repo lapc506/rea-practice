@@ -25,14 +25,14 @@ al que expone CCCBR (payloads web/app ya recolectados en este repo).
      `{url, file, title, status, len, sha256}`.
    - Límite de seguridad: máx. 120 páginas, delay 0.3s entre requests, reintento x2.
    - Al finalizar, imprimir resumen: visitadas/ok/fallidas.
-2. **Análisis** (`website/docs/labs/wasi-crawl/RESULTADOS.md`):
+2. **Análisis** (`website/docs/labs/wasi-crawl/crawl-resultados.md`):
    - Inventario de endpoints WASI documentados (método + URI + para qué), agrupados.
    - Modelo de autenticación (id_company/wasi_token, planes, errores) en 5 líneas.
    - **Tabla de campos de propiedad**: extraer de `fields/property.html` los campos con su
      tipo/significado (los que la página liste), y de `fields/areas.html` las áreas.
    - **Mapeo WASI → CCCBR**: contra la evidencia local —
      `work/marketplace/3464.html` y `5306.html` (payload Nuxt: buscar claves del objeto propiedad),
-     ítem de `smart-search` en `website/docs/labs/api-testing/newman/RESULTADOS.md`,
+     ítem de `smart-search` en `website/docs/labs/api-testing/newman.md`,
      y `logs/category_getall.json` (categorías CCCBR).
      Para cada campo WASI relevante (id_property, id_company, id_user, for_rent/for_sale,
      id_property_type, rent_price/sale_price, bedrooms/bathrooms/garages, area/built_area,
@@ -45,6 +45,6 @@ al que expone CCCBR (payloads web/app ya recolectados en este repo).
      falta (Fase 2).
 
 ## Entregables
-- `website/docs/labs/wasi-crawl/crawl_wasi.py`, `RESULTADOS.md`, espejo en `work/wasi-docs-mirror/` con `index.json`.
+- `labs/wasi-crawl/crawl_wasi.py`, `website/docs/labs/wasi-crawl/crawl-resultados.md`, espejo en `work/wasi-docs-mirror/` con `index.json`.
 - Al terminar, respondé con resumen de ≤8 líneas: páginas croleadas, endpoints encontrados,
   hallazgos de mapeo clave (áreas y tipos), divergencias.

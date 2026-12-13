@@ -2,7 +2,7 @@
 
 ## Contexto (standalone)
 - Repo: rea-practice (Gap Analysis CCCBR, ver `website/docs/gap-analysis/competitors/lendara.md`
-  y `website/docs/labs/competitors-research/lendara/RESULTADOS.md`: Lendara = SDK/protocolo de inversión
+  y `website/docs/labs/competitors-research/lendara.md`: Lendara = SDK/protocolo de inversión
   on-chain testnet con escrow por hitos, template `real-estate-rental`, fee 2 %).
 - Pregunta madre (gap-analysis): ¿qué pasaría si CCCBR quisiera **no usar las API keys de
   Trustless Work** y programar sus **propios smart contracts Soroban**?
@@ -38,7 +38,7 @@ sin wallets ni claves reales (si hubiera claves de ejemplo/test, solo citá su f
    `website/docs/labs/competitors-research/lendara-sdk/raw/` SOLO si son texto derivado de menos de 100 KB total;
    el tarball y el paquete descomprimido quedan en /tmp (fuera del repo).
 
-## Entregable: website/docs/labs/competitors-research/lendara-sdk/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/lendara-sdk-npm.md (español)
 1. Resumen ejecutivo (≤5 bullets) — foco: ¿SDK delegado en Trustless Work o cliente Soroban directo?
 2. Método REA aplicado + tabla fuente/versión analizada/artefacto.
 3. Paquete: estructura, entrypoints, tipos, sourcemaps, licencia, dependencias relevantes.

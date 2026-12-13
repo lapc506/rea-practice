@@ -18,7 +18,7 @@
 - Guardá texto extraído en `website/docs/labs/prm-research/prm-cloudbeds/raw/`.
 - Sin credenciales. Sin tocar el teléfono ni la app CCCBR. No edites ningún otro archivo.
 
-## Entregable: website/docs/labs/prm-research/prm-cloudbeds/RESULTADOS.md (español)
+## Entregable: website/docs/labs/prm-research/cloudbeds.md (español)
 1. Resumen ejecutivo (≤5 bullets).
 2. Fuentes: tabla URL | método | estado HTTP | fecha | artefacto local.
 3. Estrategias de revenue que propone: taxonomía (pricing dinámico, forecast, segmentación,

@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # CCCBR vs Lendara
 
-> Adyacente, no rival de marketplace. Evidencia: `website/docs/labs/competitors-research/lendara/RESULTADOS.md`
+> Adyacente, no rival de marketplace. Evidencia: `website/docs/labs/competitors-research/lendara.md`
 > (solo lectura documental del ejemplo GitBook; ninguna llamada ejecutada, sin wallets ni firmas).
 
 ## Qué es
@@ -54,8 +54,8 @@ placeholders, evidencia IPFS placeholder, API key de TrustlessWork placeholder).
 Reverse-engineering del paquete npm `@lendara/sdk@0.1.0` (26 KB, metodología REA para
 managed code: desempaquetar sin ejecutar, `.d.ts` como metadatos, strings/endpoints por
 `grep`) y del precedente Fidu (repo Soroban propio + SOW Instawards en PDF). Evidencia
-completa navegable: [SDK REA](/docs/labs/competitors-research/lendara-sdk/RESULTADOS) y
-[Fidu + SOW](/docs/labs/competitors-research/fidu-soroban/RESULTADOS).
+completa navegable: [SDK REA](/docs/labs/competitors-research/lendara) y
+[Fidu + SOW](/docs/labs/competitors-research/fidu-soroban).
 
 **Qué es realmente el SDK:** un cliente **delegado en Trustless Work**. El ciclo del
 escrow (deploy multi-release, fondeo, milestones, disputa, envío de la tx firmada) va

@@ -143,7 +143,7 @@ Unidades posibles (`id_unit_area`/`id_unit_built_area`): `1`=m² (`M2`), `2`=Cua
 ## 4. Mapeo WASI → CCCBR
 
 Evidencia local cruzada: payload Nuxt (`__NUXT_DATA__`, deserializado: objeto anuncio → `property` con **77 claves**)
-en `work/marketplace/3464.html` y `5306.html`; ítem `smart-search` en `website/docs/labs/api-testing/newman/RESULTADOS.md`
+en `work/marketplace/3464.html` y `5306.html`; ítem `smart-search` en `website/docs/labs/api-testing/newman.md`
 (claves del anuncio: `id, brokerExternalId, visibility, property, status, createdDate, … isFeatured` — `property` anidado,
 forma interna no detallada allí; en `related-*` el `property` de listado usa `descriptionExcerpt` en vez de `description`,
 o sea DTO de listado ≠ DTO de detalle); `logs/category_getall.json` (59 categorías); catálogos Newman

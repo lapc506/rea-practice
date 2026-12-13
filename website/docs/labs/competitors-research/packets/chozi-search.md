@@ -26,7 +26,7 @@
    PROHIBIDO: crear cuenta, login, formularios con datos, POSTs mutantes, forzar endpoints
    no observados, scraping masivo. Si hay login wall: documentá y seguí con lo público.
 
-## Entregable: website/docs/labs/competitors-research/chozi-search/RESULTADOS.md (español)
+## Entregable: website/docs/labs/competitors-research/chozi-search.md (español)
 1. Resumen ejecutivo (≤5 bullets).
 2. Fuentes/método: tabla con técnica por evidencia (network / performance / Scrapling).
 3. API calls observadas: tabla método+path, params relevantes, status, forma de respuesta

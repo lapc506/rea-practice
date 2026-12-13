@@ -37,7 +37,7 @@ Solo lectura de código: no se ejecutaron builds ni tests.
 | Commit HEAD | `1ee13c2751e72f30789da0d16276f1a575c51b2f1f6711d101f5728cdf783314` (2026‑12‑10, «Fix link to Instaward SOW document») |
 | PDF SOW (crudo) | `https://raw.githubusercontent.com/alejandroqueru/fidu/main/Fidu%20-%20Instawards%20SOW.pdf` → `/tmp/opencode/fidu-rea/Fidu-SOW-Instawards.pdf`; 154075 bytes, 8 págs., md5 `e968040fd55cd6edfa3fe9212465ea7d` (idéntico al PDF ya presente en el clon) |
 | Conversión PDF | `uvx --from "markitdown[pdf]" markitdown` → 12377 bytes; control cruzado `pdftotext -layout` → 22250 bytes |
-| Derivado guardado | `website/docs/labs/competitors-research/fidu-soroban/raw/fidu-sow-markitdown.md` (12544 bytes, menos de 200 KB), con **redacción de contactos**: email y nombres de personas reemplazados por `[REDACTED_EMAIL]`/`[REDACTED_PERSON]`; se conservan roles (§1 del SOW: builder/contacto principal, segundo builder, ambassador chapter lead) |
+| Derivado guardado | `website/docs/labs/competitors-research/raw/fidu-sow-markitdown.md` (12544 bytes, menos de 200 KB), con **redacción de contactos**: email y nombres de personas reemplazados por `[REDACTED_EMAIL]`/`[REDACTED_PERSON]`; se conservan roles (§1 del SOW: builder/contacto principal, segundo builder, ambassador chapter lead) |
 | Grep de acoplamiento | Sobre fuentes `.ts/.tsx/.rs/.md/.toml/.sql/.env.example` excl. `.git`/`node_modules`/`package-lock.json`: `trustless` 52 hits/15 archivos, `apiKey` 13/6, `horizon` 85/16 (incl. 5 falsos positivos `horizontal`), `soroban-rpc` 0 literal, `stellar` 256/75. El RPC Soroban entra por env `NEXT_PUBLIC_STELLAR_RPC_URL` + `@stellar/stellar-sdk` |
 | Ejecución | Ninguna: sin `cargo build/test`, sin `npm install/test`. Solo manifest + lectura |
 

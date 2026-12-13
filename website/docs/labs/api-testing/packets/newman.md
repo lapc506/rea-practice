@@ -36,7 +36,7 @@ npx newman run cccbr-public.postman_collection.json -e cccbr.postman_environment
 
 ## Entregables
 - Colección + environment + `report.html` generado + salida de consola guardada en `newman-run.log`.
-- `website/docs/labs/api-testing/newman/RESULTADOS.md`: tabla request → esperado vs real (status), conteos
+- `website/docs/labs/api-testing/newman.md`: tabla request → esperado vs real (status), conteos
   de assertions pass/fail de Newman, divergencias con `website/openapi.json`
   (p. ej. forma real de smart-search) y cualquier error de ejecución literal.
 - Al terminar, respondé con resumen de 5 líneas: requests totales, assertions pass/fail, divergencias.
