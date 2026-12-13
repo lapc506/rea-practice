@@ -61,6 +61,14 @@ screenshot (Chrome DevTools MCP) en `GET /docs/api/get-category-get-all`.
 La Fase 2 (Frida Gadget) actualizará los métodos/payloads hoy marcados `detected/inferred`
 directamente sobre el spec, y un `x-evidence` pasará a `observed-app`.
 
+**Refactor DRY de `build_openapi.py`:** los bloques repetitivos por grupo (catálogos, PropertyListing,
+perfiles/brokers, chat, CRM, broker/misc y la asignación de schemas por prefijo) pasaron a
+**tablas de datos + un solo loop por grupo** (una sola definición de método/seguridad/evidencia
+por defecto). Verificación: tras el refactor, `website/openapi.json` regenerado es
+**byte-idéntico** (sha256 `d68d58bc…` antes y después; deep-equal True). Lo que queda como
+literales son los datos propios de cada endpoint (resumen/evidencia), que no son duplicación
+de lógica sino el registro declarativo en sí.
+
 ## Nota Holocron
 
 Se evaluó Holocron (plugin de Vite open-source, compatible Mintlify; verificado en su README):

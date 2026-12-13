@@ -35,14 +35,18 @@ def add(method, path, *a, **kw):
     paths.setdefault(path, {})[method] = o
 
 # ---------- Catalogs (probed 200, public) ----------
-add("get", "/Category/get-all", "Catalogs", "Listar categorías (59)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Category")}, security=[])
-add("get", "/Amenity/get-all", "Catalogs", "Listar amenidades (9)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
-add("get", "/LandUse/get-all", "Catalogs", "Listar usos de suelo (18)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
-add("get", "/Mode/get-all", "Catalogs", "Listar modos de operación (Venta/Alquiler)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Mode")}, security=[])
-add("get", "/Service/get-all", "Catalogs", "Listar servicios (6)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
-add("get", "/PropertyStatus/get-all", "Catalogs", "Listar estados de propiedad (6)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("NamedCatalog")}, security=[])
-add("get", "/exchange-rate/current", "Catalogs", "Tipo de cambio BCCR del día", "probed-public-200 + observed-web", response=ref("ExchangeRate"), security=[])
-add("get", "/location/provinces", "Catalogs", "Provincias → cantones → distritos (7)", "probed-public-200-2026-12-13", response={"type": "array", "items": ref("Province")}, security=[])
+# Tabla DRY: (ruta, resumen, schema de respuesta, evidencia). Todos GET sin auth.
+for _path, _summary, _resp, _ev in [
+    ("/Category/get-all", "Listar categorías (59)", {"type": "array", "items": ref("Category")}, "probed-public-200-2026-12-13"),
+    ("/Amenity/get-all", "Listar amenidades (9)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
+    ("/LandUse/get-all", "Listar usos de suelo (18)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
+    ("/Mode/get-all", "Listar modos de operación (Venta/Alquiler)", {"type": "array", "items": ref("Mode")}, "probed-public-200-2026-12-13"),
+    ("/Service/get-all", "Listar servicios (6)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
+    ("/PropertyStatus/get-all", "Listar estados de propiedad (6)", {"type": "array", "items": ref("NamedCatalog")}, "probed-public-200-2026-12-13"),
+    ("/exchange-rate/current", "Tipo de cambio BCCR del día", ref("ExchangeRate"), "probed-public-200 + observed-web"),
+    ("/location/provinces", "Provincias → cantones → distritos (7)", {"type": "array", "items": ref("Province")}, "probed-public-200-2026-12-13"),
+]:
+    add("get", _path, "Catalogs", _summary, _ev, response=_resp, security=[])
 
 # ---------- PropertyAd (web observed) ----------
 smart_params = [q("page", "integer"), q("pageSize", "integer"), q("sortBy"), q("typeOperation"), q("categoryIds"), q("brandIds"), q("province")]
@@ -73,11 +77,15 @@ add("get", "/PropertyAdLikes/my-liked-ads", "PropertyAd", "Me gusta del usuario"
 add("get", "/storage/{filePath}", "PropertyAd", "Archivos servidos (fotos/logos/documentos)", "observed-web-html-2026-12-13", params=[pth("filePath", "p. ej. imported/wasi/properties/3522/<hash>.jpeg")], security=[], desc="Rutas reales observadas: /storage/imported/wasi/properties/<impId>/<hash>.jpeg · /storage/imported/camara/properties/… · /storage/brands/<id>/logo/… · /storage/brokers/photos/…")
 
 # ---------- PropertyListing (detected) ----------
-add("get", "/PropertyListing/get-property/{propertyId}", "PropertyListing", "Detalle de propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
-add("get", "/PropertyListing/my-properties", "PropertyListing", "Mis propiedades (broker)", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/PropertyListing/my-property/{propertyId}", "PropertyListing", "Mi propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
-add("get", "/PropertyListing/publications", "PropertyListing", "Publicaciones de la propiedad", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/PropertyListing/generate-pdf/{propertyId}", "PropertyListing", "Generar PDF/flyer de la propiedad", "detected-strings-app; metodo inferido", params=[pth("propertyId")], security=BEARER)
+for _path, _summary, _has_param in [
+    ("/PropertyListing/get-property/{propertyId}", "Detalle de propiedad", True),
+    ("/PropertyListing/my-properties", "Mis propiedades (broker)", False),
+    ("/PropertyListing/my-property/{propertyId}", "Mi propiedad", True),
+    ("/PropertyListing/publications", "Publicaciones de la propiedad", False),
+    ("/PropertyListing/generate-pdf/{propertyId}", "Generar PDF/flyer de la propiedad", True),
+]:
+    add("get", _path, "PropertyListing", _summary, "detected-strings-app; metodo inferido",
+        params=[pth("propertyId")] if _has_param else None, security=BEARER)
 for field in ["title", "price", "location", "photos", "video", "specs", "amenities", "description", "land-use", "property-type", "owner-info", "social-url", "label", "visibility"]:
     add("patch", f"/PropertyListing/update-{field}/{{propertyId}}", "PropertyListing", f"Actualizar {field}", "detected-strings-app; metodo PATCH inferido (CORS lo permite)", params=[pth("propertyId")], security=BEARER)
 
@@ -95,34 +103,44 @@ auth_posts = [
 for path, summary in auth_posts:
     add("post", path, "Auth", summary, "detected-strings-app; metodo inferido", body=ref("AuthRequest"), security=[],
         desc="Existen dos familias de rutas (PascalCase y minúsculas) para operaciones equivalentes; confirmar en Fase 2 si son aliases o controladores distintos.")
-add("get", "/Auth/social-status", "Auth", "Estado del login social", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/users/me", "Auth", "Perfil del usuario autenticado", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brokers/me", "Brokers", "Perfil del corredor autenticado", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brokers/profile", "Brokers", "Perfil público del corredor", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brokers/active", "Brokers", "Corredores activos", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brokers/province/count", "Brokers", "Conteo de corredores por provincia", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brands/mine", "Brokers", "Agencias del corredor (brands)", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/brands/public/{brandRef}", "Brokers", "Agencia pública por id/slug", "detected-strings-app (ruta brands/public/); metodo inferido", params=[pth("brandRef")], security=[])
+# (ruta, tag, resumen, evidencia, params, security) — todos GET
+for _path, _tag, _summary, _ev, _params, _sec in [
+    ("/Auth/social-status", "Auth", "Estado del login social", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/users/me", "Auth", "Perfil del usuario autenticado", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brokers/me", "Brokers", "Perfil del corredor autenticado", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brokers/profile", "Brokers", "Perfil público del corredor", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brokers/active", "Brokers", "Corredores activos", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brokers/province/count", "Brokers", "Conteo de corredores por provincia", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brands/mine", "Brokers", "Agencias del corredor (brands)", "detected-strings-app; metodo inferido", None, BEARER),
+    ("/brands/public/{brandRef}", "Brokers", "Agencia pública por id/slug", "detected-strings-app (ruta brands/public/); metodo inferido", [pth("brandRef")], []),
+]:
+    add("get", _path, _tag, _summary, _ev, params=_params, security=_sec)
 
 # ---------- Chat / feed / notifications ----------
-for path, summary in [
-    ("/chats/direct", "Chats directos"), ("/chats/groups", "Chats grupales"),
-    ("/chats/discover", "Descubrir chats/comunidad"), ("/chats/online/users", "Usuarios en línea (presencia)"),
-    ("/feed/posts", "Posts de la comunidad"), ("/notifications/unread-count", "Notificaciones sin leer"),
+for _method, _path, _summary, _ev, _params in [
+    ("get", "/chats/direct", "Chats directos", "detected-strings-app; metodo inferido", None),
+    ("get", "/chats/groups", "Chats grupales", "detected-strings-app; metodo inferido", None),
+    ("get", "/chats/discover", "Descubrir chats/comunidad", "detected-strings-app; metodo inferido", None),
+    ("get", "/chats/online/users", "Usuarios en línea (presencia)", "detected-strings-app; metodo inferido", None),
+    ("get", "/feed/posts", "Posts de la comunidad", "detected-strings-app; metodo inferido", None),
+    ("get", "/notifications/unread-count", "Notificaciones sin leer", "detected-strings-app; metodo inferido", None),
+    ("get", "/feed/posts/{postId}", "Post de la comunidad", "detected-strings-app (feed/posts/); metodo inferido", [pth("postId")]),
+    ("get", "/feed/comments/{postId}", "Comentarios de un post", "detected-strings-app (feed/comments/); metodo inferido", [pth("postId")]),
+    ("post", "/notifications/read-all", "Marcar todas como leídas", "detected-strings-app; metodo inferido", None),
 ]:
-    add("get", path, "Chat", summary, "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/feed/posts/{postId}", "Chat", "Post de la comunidad", "detected-strings-app (feed/posts/); metodo inferido", params=[pth("postId")], security=BEARER)
-add("get", "/feed/comments/{postId}", "Chat", "Comentarios de un post", "detected-strings-app (feed/comments/); metodo inferido", params=[pth("postId")], security=BEARER)
-add("post", "/notifications/read-all", "Chat", "Marcar todas como leídas", "detected-strings-app; metodo inferido", security=BEARER)
+    add(_method, _path, "Chat", _summary, _ev, params=_params, security=BEARER)
 
 # ---------- CRM + Appointments ----------
-add("get", "/crm/contacts", "CRM", "Contactos del CRM del broker", "detected-strings-app", response={"type": "array", "items": ref("CrmContact")}, security=BEARER)
-add("get", "/crm/contacts/{contactId}", "CRM", "Contacto del CRM", "detected-strings-app (crm/contacts/); metodo inferido", params=[pth("contactId")], response=ref("CrmContact"), security=BEARER)
-add("get", "/crm/deals", "CRM", "Negocios (deals) del broker", "detected-strings-app", response={"type": "array", "items": ref("CrmDeal")}, security=BEARER)
-add("get", "/crm/deals/{dealId}", "CRM", "Negocio del CRM", "detected-strings-app (crm/deals/); metodo inferido", params=[pth("dealId")], response=ref("CrmDeal"), security=BEARER)
-add("get", "/crm/deal-stages", "CRM", "Etapas del pipeline comercial", "detected-strings-app", response={"type": "array", "items": ref("DealStage")}, security=BEARER)
-add("post", "/Appointment/create", "CRM", "Crear cita (agenda del broker)", "detected-strings-app; metodo inferido", body={"type": "object", "additionalProperties": True}, security=BEARER)
-add("get", "/Appointment/my", "CRM", "Mis citas (broker)", "detected-strings-app; metodo inferido", security=BEARER)
+for _method, _path, _summary, _ev, _kw in [
+    ("get", "/crm/contacts", "Contactos del CRM del broker", "detected-strings-app", {"response": {"type": "array", "items": ref("CrmContact")}}),
+    ("get", "/crm/contacts/{contactId}", "Contacto del CRM", "detected-strings-app (crm/contacts/); metodo inferido", {"params": [pth("contactId")], "response": ref("CrmContact")}),
+    ("get", "/crm/deals", "Negocios (deals) del broker", "detected-strings-app", {"response": {"type": "array", "items": ref("CrmDeal")}}),
+    ("get", "/crm/deals/{dealId}", "Negocio del CRM", "detected-strings-app (crm/deals/); metodo inferido", {"params": [pth("dealId")], "response": ref("CrmDeal")}),
+    ("get", "/crm/deal-stages", "Etapas del pipeline comercial", "detected-strings-app", {"response": {"type": "array", "items": ref("DealStage")}}),
+    ("post", "/Appointment/create", "Crear cita (agenda del broker)", "detected-strings-app; metodo inferido", {"body": {"type": "object", "additionalProperties": True}}),
+    ("get", "/Appointment/my", "Mis citas (broker)", "detected-strings-app; metodo inferido", {}),
+]:
+    add(_method, _path, "CRM", _summary, _ev, security=BEARER, **_kw)
 
 # ---------- Offers (deep-dissected, finding 13) ----------
 add("post", "/property-offers", "Offers", "Crear oferta (monto)", "detected-strings-app (ruta property-offers + createOffer); metodo inferido", body=ref("CreateOfferRequest"), response=ref("PropertyOffer"), security=BEARER,
@@ -137,22 +155,26 @@ add("post", "/property-offers/{offerId}/reject", "Offers", "Rechazar oferta (rut
 add("post", "/property-offers/{offerId}/cancel", "Offers", "Cancelar oferta (ruta inferida)", "inferred-action-path; verbos UI 'Cancelar oferta'/'Cancelar mi oferta'", params=[pth("offerId")], security=BEARER)
 
 # ---------- Broker website / allies / zones / misc ----------
-add("get", "/broker-website/properties", "Brokers", "Propiedades del sitio público del corredor", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/broker-website/properties/{propertyId}", "Brokers", "Propiedad del sitio del corredor", "detected-strings-app (broker-website/properties/); metodo inferido", params=[pth("propertyId")], security=BEARER)
-add("get", "/broker-website/settings", "Brokers", "Configuración del sitio del corredor", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/broker-website/settings/public/{brandRef}", "Brokers", "Configuración pública del sitio", "detected-strings-app (broker-website/settings/public/); metodo inferido", params=[pth("brandRef")], security=[])
-add("get", "/allies/suggestions", "Brokers", "Sugerencias de aliados", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/allies/properties", "Brokers", "Propiedades de aliados", "detected-strings-app; metodo inferido", security=BEARER)
-add("post", "/allies/request", "Brokers", "Solicitar alianza", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/allies/requests/sent", "Brokers", "Solicitudes enviadas", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/allies/requests/received", "Brokers", "Solicitudes recibidas", "detected-strings-app; metodo inferido", security=BEARER)
-add("post", "/allies/status/bulk", "Brokers", "Actualizar estados en bloque (aliados/presencia)", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/homogeneous-zones/map", "Brokers", "Zonas homogéneas (mapa)", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/homogeneous-zones/at", "Brokers", "Zona homogénea en un punto", "detected-strings-app; metodo inferido", params=[q("lat"), q("lng")], security=BEARER)
-add("get", "/opportunities/customer-requests", "Brokers", "Solicitudes de clientes (oportunidades)", "detected-strings-app; metodo inferido", security=BEARER)
-add("get", "/opportunities/marketplace/{opportunityId}", "Brokers", "Oportunidad del marketplace", "detected-strings-app (opportunities/marketplace/); metodo inferido", params=[pth("opportunityId")], security=BEARER)
-add("post", "/rewards/shares/{propertyId}", "Brokers", "Registrar compartir (recompensas)", "detected-strings-app (rewards/shares/); metodo inferido", params=[pth("propertyId")], security=BEARER)
-add("get", "/app-version/latest", "System", "Versión mínima / última de la app", "detected-strings-app; metodo inferido", security=BEARER)
+for _method, _path, _tag, _summary, _ev, _kw in [
+    ("get", "/broker-website/properties", "Brokers", "Propiedades del sitio público del corredor", "detected-strings-app; metodo inferido", {}),
+    ("get", "/broker-website/properties/{propertyId}", "Brokers", "Propiedad del sitio del corredor", "detected-strings-app (broker-website/properties/); metodo inferido", {"params": [pth("propertyId")]}),
+    ("get", "/broker-website/settings", "Brokers", "Configuración del sitio del corredor", "detected-strings-app; metodo inferido", {}),
+    ("get", "/broker-website/settings/public/{brandRef}", "Brokers", "Configuración pública del sitio", "detected-strings-app (broker-website/settings/public/); metodo inferido", {"params": [pth("brandRef")], "security": []}),
+    ("get", "/allies/suggestions", "Brokers", "Sugerencias de aliados", "detected-strings-app; metodo inferido", {}),
+    ("get", "/allies/properties", "Brokers", "Propiedades de aliados", "detected-strings-app; metodo inferido", {}),
+    ("post", "/allies/request", "Brokers", "Solicitar alianza", "detected-strings-app; metodo inferido", {}),
+    ("get", "/allies/requests/sent", "Brokers", "Solicitudes enviadas", "detected-strings-app; metodo inferido", {}),
+    ("get", "/allies/requests/received", "Brokers", "Solicitudes recibidas", "detected-strings-app; metodo inferido", {}),
+    ("post", "/allies/status/bulk", "Brokers", "Actualizar estados en bloque (aliados/presencia)", "detected-strings-app; metodo inferido", {}),
+    ("get", "/homogeneous-zones/map", "Brokers", "Zonas homogéneas (mapa)", "detected-strings-app; metodo inferido", {}),
+    ("get", "/homogeneous-zones/at", "Brokers", "Zona homogénea en un punto", "detected-strings-app; metodo inferido", {"params": [q("lat"), q("lng")]}),
+    ("get", "/opportunities/customer-requests", "Brokers", "Solicitudes de clientes (oportunidades)", "detected-strings-app; metodo inferido", {}),
+    ("get", "/opportunities/marketplace/{opportunityId}", "Brokers", "Oportunidad del marketplace", "detected-strings-app (opportunities/marketplace/); metodo inferido", {"params": [pth("opportunityId")]}),
+    ("post", "/rewards/shares/{propertyId}", "Brokers", "Registrar compartir (recompensas)", "detected-strings-app (rewards/shares/); metodo inferido", {"params": [pth("propertyId")]}),
+    ("get", "/app-version/latest", "System", "Versión mínima / última de la app", "detected-strings-app; metodo inferido", {}),
+]:
+    _kw.setdefault("security", BEARER)
+    add(_method, _path, _tag, _summary, _ev, **_kw)
 for a in ["session", "page-view", "event"]:
     add("post", f"/analytics/{a}", "Analytics", f"Evento analytics: {a}", "observed-web-network-2026-12-13", body={"type": "object", "additionalProperties": True}, security=[])
 
@@ -219,17 +241,20 @@ def _assign(path, schema):
     for _m, _o in paths[path].items():
         _o["responses"]["200"]["content"]["application/json"]["schema"] = schema
 
-for _p in list(paths):
-    if _p.startswith(("/auth/", "/Auth/")):
-        _assign(_p, ref("AuthResponse"))
-_assign("/brokers/me", ref("BrokerProfile"))
-_assign("/brokers/profile", ref("BrokerProfile"))
-_assign("/users/me", ref("UserProfile"))
-_assign("/app-version/latest", ref("AppVersionInfo"))
-_assign("/notifications/unread-count", ref("NotificationCount"))
+# Prefijos de ruta -> schema de respuesta (una sola tabla DRY)
+for _prefix in ("/auth/", "/Auth/"):
+    for _p in list(paths):
+        if _p.startswith(_prefix):
+            _assign(_p, ref("AuthResponse"))
 for _p in list(paths):
     if _p.startswith(("/chats/", "/feed/", "/allies/", "/opportunities/", "/broker-website/properties")) or _p in ("/PropertyAd/featured", "/PropertyAdLikes/my-liked-ads", "/brands/mine"):
         _assign(_p, ref("PaginatedTotalCount"))
+for _p, _schema in {
+    "/brokers/me": ref("BrokerProfile"), "/brokers/profile": ref("BrokerProfile"),
+    "/users/me": ref("UserProfile"), "/app-version/latest": ref("AppVersionInfo"),
+    "/notifications/unread-count": ref("NotificationCount"),
+}.items():
+    _assign(_p, _schema)
 # todo lo demas con el generico vacio -> JsonObject documentado (evita el render "property name* any")
 for _p, _ops in paths.items():
     for _m, _o in _ops.items():
