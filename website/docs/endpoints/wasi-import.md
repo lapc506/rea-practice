@@ -29,6 +29,20 @@ sequenceDiagram
     P-->>C: PropertyAd (IMP-<id>-26)
 ```
 
+## Mapeo confirmado por crawl completo (43 páginas, Scrapling — finding 19)
+
+- El payload CCCBR conserva los códigos crudos de WASI: `externalPropertyType`,
+  `externalStatusOnPage`/`externalAvailability` (+ su etiqueta), `importSource: WASI`,
+  `isWasiAlly: false` y `externalSyncedAt` → evidencia a favor de **pull** server-to-server
+  (sin descartar el push de portal aliado; no observado en vivo).
+- **Tipos**: WASI define 31 tipos (`GET /v1/property-type/all`); CCCBR guarda el tipo crudo y lo
+  traduce por tabla propia a su taxonomía de **59 categorías** (`categoryId`) — solo 15 nombres
+  coinciden y los ids no se corresponden (WASI 2=Apartamento → CCCBR 23).
+- **Áreas**: WASI mide terreno/construida/privada con unidad (m², cuadras, hectáreas, varas);
+  CCCBR expone solo `landArea`/`constructionArea` como texto en m² y **descarta `private_area` y unidades**.
+- Se colapsa `for_sale`+`for_rent` en un solo `typeOperation` (se pierde la permuta) y no se
+  exponen `owner`, comisión ni el `id_property` de WASI en el payload.
+
 ## La API de WASI (oficial, https://api.wasi.co/docs/guide/)
 
 - Base: `https://api.wasi.co/v1/` · JSON (`status: success|error` con `code` 0=credenciales, 1=permisos/plan, 2=validación).

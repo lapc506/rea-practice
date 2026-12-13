@@ -23,5 +23,6 @@ Hallazgos documentados a medida que se ejecuta cada paso (con el comando, el por
 | 16 | `16-dogfood-api-testing.md` | Dogfood con subagentes herdr (Playwright/Newman/Dart-Dio): catálogos y PropertyAd verificados en vivo (13+29+7 PASS), forma real de smart-search/brands y 401 volcados al spec; resto sigue sin verificar |
 | 17 | `17-bff-y-patrones.md` | ¿BFF o backend compartido? (veredicto: compartido, monolito modular) + patrones observables con nivel de confianza por patrón |
 | 18 | `18-verify-evidence-ishikawa-patrones.md` | /verify-evidence + /ishikawa sobre «sin evidencia de estos patrones / *Repository=0 / backend caja negra»: PASS acotado, NOT VERIFIABLE absoluto, causa raíz y contra-medida (Fase 2/3) |
+| 19 | `19-wasi-crawl-mapeo.md` | Crawl Scrapling completo de la guía WASI (43 págs. vía subagente herdr) y mapeo WASI→CCCBR: códigos `external*` conservados, tipos 31 vs categorías 59, pérdida de `private_area`/unidades, evidencia a favor de pull |
 
 Evidencia cruda (JSON de REA, logs, strings): `evidence/`, `logs/`, `work/` en la raíz del repo de práctica.

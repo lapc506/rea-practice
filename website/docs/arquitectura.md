@@ -173,15 +173,18 @@ En la **web pública** no se observaron llamadas `/crm/` (superficie de cliente)
 viviría en el portal del corredor (`cccbr-property-manager.vercel.app/asociados/`, string en
 `libapp.so`) — **no confirmado en vivo** todavía.
 
-> **Precisión WASI (finding 14):** la app **no** se comunica con WASI — `wasi`, `api.wasi.co`,
+> **Precisión WASI (findings 14 y 19):** la app **no** se comunica con WASI — `wasi`, `api.wasi.co`,
 > `wasi_token` e `id_company` = **0 strings** en `libapp.so`. La ingesta es **servidor-a-servidor**
-> por el mecanismo oficial de Wasi (**inferido**, no observado en vivo): pull
-> `GET https://api.wasi.co/v1/property/search|get/{id}` *o* push como portal aliado
-> (`portal/send-property`), con credenciales `id_company`+`wasi_token` de la agencia
-> (plan Pro/Enterprise) custodiadas en el servidor; copia fotos/datos a
-> `/api/storage/imported/wasi/properties/<IMP-id>/` y crea el registro `IMP-<id>-26`.
-> La app solo orquesta vía `PropertyAd/publication-import` de prod-api
-> (modelos `PublicationImport*`, campos `externalId/brokerExternalId`).
+> (**inferido** del mecanismo oficial; el crawl completo de la guía lo inclina a **pull**
+> `GET https://api.wasi.co/v1/property/search|get/{id}` — el payload CCCBR conserva códigos crudos
+> `externalPropertyType/StatusOnPage/Availability`, `importSource=WASI`, `isWasiAlly=False` y
+> `externalSyncedAt` — sin descartar el push de portal aliado), con credenciales
+> `id_company`+`wasi_token` de la agencia (plan Pro/Enterprise) custodiadas en el servidor;
+> copia fotos/datos a `/api/storage/imported/wasi/properties/<IMP-id>/` y crea el registro
+> `IMP-<id>-26`, traduciendo el tipo WASI (31 tipos) a su taxonomía propia de 59 categorías
+> y perdiendo `private_area`/unidades de área. La app solo orquesta vía
+> `PropertyAd/publication-import` de prod-api (modelos `PublicationImport*`, campos
+> `externalId/brokerExternalId`).
 
 ## 6. Veredicto de arquitectura (frontend observable / backend caja negra)
 
@@ -239,16 +242,65 @@ sequenceDiagram
 
 ## 8. ¿Backend-For-Frontend? No — backend compartido (+ patrones observables)
 
-Un solo host sirve a la app **y** a la web con las mismas rutas/formas (sin versionado por
-cliente): **no hay BFF** observable; es un *backend-for-all-clients* (monolito modular).
-Las únicas llamadas fuera de `prod-api` son a terceros desde la propia app:
-Firebase Auth, Google Places/Geocode, Nominatim, Mapbox (nativo/telemetría), WhatsApp/teléfono y Play (PairIP).
+### 8.1 ¿Todas las llamadas pasan por `cccbr-prod-api`?
 
-Patrones con respaldo en el binario (detalle y confianza en finding 17): **Facade**
-(servicios), **Adapter** (`fromJson` ×79, platform-interfaces, importador WASI),
-**Observer** (Riverpod/Socket.IO), **Singleton** (`DioClient` + providers), **Proxy** e
-**Chain of Responsibility** (interceptores Dio / middleware Express), **Strategy**
-(auths intercambiables), **State** (ciclo de oferta), **Mediator** (providers).
+**Todo el dominio CCCBR sí** — un solo host confirmado en vivo (Fase 1: 90 SNI / 88 aperturas
+del teléfono al mismo backend) que sirve a la app **y** a la web con las mismas rutas y formas.
+**Excepciones**: llamadas directas de la app a terceros, que nunca pasan por CCCBR:
+
+| Destino directo | Evidencia |
+|---|---|
+| Firebase Auth (`identitytoolkit.googleapis.com`) | SNI en vivo 14:15:20, confirmado en log del relay del teléfono |
+| Google Places (autocomplete/details) y Geocode (`maps.googleapis.com`) | URLs completas en `libapp.so` (`google_maps_service.dart`) |
+| Nominatim / OpenStreetMap | URL completa en strings de la app |
+| Mapbox (tiles nativos + telemetría) | `libmapbox-*.so` en el split; 5× `events.mapbox.com` en Fase 1 |
+| WhatsApp / teléfono | botones de la ficha (intents `wa.me`, `tel:`) |
+| Google Play (licenciamiento PairIP, Sign-In) | DEX `com.pairip.*`, permiso `CHECK_LICENSE` |
+
+### 8.2 ¿Patrón Backend-For-Frontend? No observable
+
+Un BFF implica un backend dedicado por superficie (móvil/web) con despliegue y versionado
+independientes. Acá se observa lo contrario:
+
+- **Mismo host, mismas rutas y mismas formas** para app y web (p. ej. `smart-search` lo consume
+  la web Nuxt desde el navegador — CORS directo al origen `marketplace.camara.cr` — y la app).
+- **Sin versionado por cliente**: no hay `/v1`, `/mobile` ni `/web` en las rutas; conviven
+  convenciones PascalCase y minúsculas en el mismo despliegue (herencia de monolito).
+- Los headers `X-CCCBR-Client/-Session/-Visitor` (y `-App-Version` en CORS) identifican al
+  cliente para tracking/sesión, pero **no** componen respuestas distintas por superficie.
+- El storage es compartido: `/api/storage/…` sirve fotos/logos a ambos canales.
+
+Si dentro del monolito hubiera módulos por superficie, serían invisibles desde fuera y no
+darían los beneficios de un BFF (despliegue y versiones independientes). Veredicto:
+***backend-for-all-clients*** (monolito modular), no BFF.
+
+### 8.3 Patrones de diseño observables (catálogo refactoring.guru)
+
+Solo se listan patrones **respaldados por evidencia** en el binario, la red o las fichas;
+la confianza baja cuando el patrón vive dentro de un framework o no se puede ver la fuente.
+
+| Patrón (familia) | Dónde se observa | Evidencia concreta | Confianza |
+|---|---|---|---|
+| **Facade** (estructural) | Servicios Dart: `CatalogService`, `AuthService`, `BrokerCrmService`, `PropertyOfferService` | La UI habla con un servicio; la complejidad (Dio, Firebase, múltiples endpoints) queda detrás | **Alta** |
+| **Adapter** (estructural) | Modelos `*.fromJson` (79 únicos), platform-interfaces de plugins, importador WASI→IMP | Convierten formatos incompatibles (JSON PascalCase/minúsculas, clave `estatus`, canales Pigeon) a la interfaz interna; WASI→IMP es además un adaptador anti-corrupción en el servidor | **Alta** |
+| **Observer** (conductual) | Riverpod (`StateNotifier`/`NotifierProvider`), Socket.IO, streams de presencia/notificaciones | Suscriptores notificados ante cambios de estado y eventos entrantes | **Alta** |
+| **Singleton** (creacional) | `DioClient` compartido (`core/network/dio_client.dart`) + providers `*ServiceProvider` (56) | Una sola instancia de cliente HTTP/servicios por aplicación | Media-alta |
+| **Proxy** (estructural) | Capa de servicios + interceptores Dio | La UI accede a los datos *a través* de providers/servicios que inyectan `Authorization` y headers `X-CCCBR-*` sin que la UI lo note | Media |
+| **Chain of Responsibility** (conductual) | Interceptores Dio (`Interceptor(s)`, 20 símbolos) y pipeline de middleware Express (CORS/auth) | Cada eslabón procesa/enriquece la petición en orden | Media (patrón del framework) |
+| **Strategy** (conductual) | Login intercambiable (correo/OTP/Google/broker), `HttpClientAdapter` de Dio, implementaciones por plataforma de plugins | Algoritmos intercambiables tras la misma interfaz | Media-alta |
+| **State** (conductual) | Ciclo de vida de la oferta (`finalStatus`, `propertyOfferStatusLabel`, expiración) y estado de sesión | El comportamiento varía según el estado: pendiente → contraoferta → aceptada/rechazada/cancelada/expirada | Media |
+| **Mediator** (conductual) | Providers Riverpod entre widgets y servicios | Los widgets no se referencian entre sí; coordinan por providers | Media |
+| **Factory Method** (creacional, idioma Dart) | Constructores nombrados `*.fromJson` (79) | Creación de objetos desde representación externa; en Dart es el idioma estándar, no un GoF estricto | Baja-media |
+
+**Sin evidencia (no se afirman):** Abstract Factory, Builder, Prototype, Bridge, Flyweight,
+Command, Iterator, Memento, Template Method, Visitor, Composite como diseño propio
+(la UI es un árbol por el framework Flutter, no evidencia de patrón aplicado).
+
+**Arquitectónicos (fuera del catálogo GoF):** clase `*Repository` = 0 — los **servicios cumplen
+el rol de repositorio** (*repository-like*); inyección de dependencias vía Riverpod
+(contenedor DI); en el backend solo son observables las fronteras del monolito modular
+(módulos por ruta, middleware Express, adaptador WASI): que adentro sea hexagonal o por
+capas **no es determinable desde fuera** (finding 13).
 
 ## 9. Despliegue
 
