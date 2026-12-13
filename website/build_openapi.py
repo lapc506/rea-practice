@@ -198,10 +198,44 @@ schemas = {
     "CounterOfferRequest": {"type": "object", "required": ["amount"], "x-evidence": "inferred-from-ui (Monto de tu contraoferta)", "properties": {"amount": {"type": "number"}, "offeredAmount": {"type": "number"}}},
     "AuthRequest": {"type": "object", "additionalProperties": True, "x-evidence": "inferred; forma exacta por confirmar Fase 2"},
     "PublicationImportRequest": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model PublicationImportPlan/Result + externalId; campos por confirmar Fase 2"},
-    "CrmContact": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmContact.fromJson; campos por confirmar Fase 2"},
-    "CrmDeal": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos por confirmar Fase 2"},
-    "DealStage": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos por confirmar Fase 2"},
+    "CrmContact": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmContact.fromJson; campos inferidos de tokens del snapshot, por confirmar Fase 2", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "fullName": {"type": "string"}, "contactName": {"type": "string"}, "email": {"type": "string"}, "phone": {"type": "string"}, "phoneNumber": {"type": "string"}}},
+    "CrmDeal": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos inferidos, por confirmar Fase 2", "properties": {"id": {"type": "integer"}, "title": {"type": "string"}, "amount": {"type": "number"}, "stageId": {"type": "integer"}, "status": {"type": "string"}, "propertyId": {"type": "integer"}}},
+    "DealStage": {"type": "object", "additionalProperties": True, "x-evidence": "detected-model; campos inferidos, por confirmar Fase 2", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "stageName": {"type": "string"}, "order": {"type": "integer"}}},
+    "JsonObject": {"type": "object", "description": "Objeto JSON de respuesta (campos exactos por confirmar en Fase 2).", "example": {}, "x-evidence": "fallback-documentado"},
+    "AuthResponse": {"type": "object", "additionalProperties": True, "x-evidence": "inferred-from-tokens (accessToken/refreshToken/idToken en snapshot)", "properties": {"accessToken": {"type": "string"}, "refreshToken": {"type": "string"}, "idToken": {"type": "string"}, "tokenType": {"type": "string"}, "expiresIn": {"type": "integer"}, "user": ref("UserProfile")}},
+    "UserProfile": {"type": "object", "additionalProperties": True, "x-evidence": "inferred-from-model-tokens (fullName/displayName/avatarUrl/photoUrl/profilePhoto)", "properties": {"id": {"type": "integer"}, "fullName": {"type": "string"}, "displayName": {"type": "string"}, "email": {"type": "string"}, "avatarUrl": {"type": "string"}, "photoUrl": {"type": "string"}, "profilePhoto": {"type": "string"}}},
+    "BrokerProfile": {"type": "object", "additionalProperties": True, "x-evidence": "inferred-from-model-tokens (avatarUrl/photoUrl + perfil público web)", "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "fullName": {"type": "string"}, "displayName": {"type": "string"}, "email": {"type": "string"}, "phone": {"type": "string"}, "whatsapp": {"type": "string"}, "avatarUrl": {"type": "string"}, "photoUrl": {"type": "string"}, "brandId": {"type": "integer"}, "externalId": {"type": "string"}}},
+    "AppVersionInfo": {"type": "object", "additionalProperties": True, "x-evidence": "inferred-from-app-version-model (tokens versionCode/appVersion)", "properties": {"latestVersion": {"type": "string"}, "versionCode": {"type": "integer"}, "minVersion": {"type": "string"}, "forceUpdate": {"type": "boolean"}}},
+    "NotificationCount": {"type": "object", "properties": {"unreadCount": {"type": "integer"}}, "x-evidence": "inferred-from-route-name"},
+    "PaginatedTotalCount": {"type": "object", "additionalProperties": True, "x-evidence": "convention-from-smart-search-observed", "properties": {"items": {"type": "array", "items": {"type": "object", "additionalProperties": True}}, "totalCount": {"type": "integer"}, "currentPage": {"type": "integer"}, "pageSize": {"type": "integer"}, "totalPages": {"type": "integer"}}},
 }
+
+# ---------- Asignacion de schemas de respuesta por grupo (tipado) ----------
+_GENERIC = {"type": "object", "additionalProperties": True}
+def _assign(path, schema):
+    if path not in paths:
+        print("WARN assign unknown path", path)
+        return
+    for _m, _o in paths[path].items():
+        _o["responses"]["200"]["content"]["application/json"]["schema"] = schema
+
+for _p in list(paths):
+    if _p.startswith(("/auth/", "/Auth/")):
+        _assign(_p, ref("AuthResponse"))
+_assign("/brokers/me", ref("BrokerProfile"))
+_assign("/brokers/profile", ref("BrokerProfile"))
+_assign("/users/me", ref("UserProfile"))
+_assign("/app-version/latest", ref("AppVersionInfo"))
+_assign("/notifications/unread-count", ref("NotificationCount"))
+for _p in list(paths):
+    if _p.startswith(("/chats/", "/feed/", "/allies/", "/opportunities/", "/broker-website/properties")) or _p in ("/PropertyAd/featured", "/PropertyAdLikes/my-liked-ads", "/brands/mine"):
+        _assign(_p, ref("PaginatedTotalCount"))
+# todo lo demas con el generico vacio -> JsonObject documentado (evita el render "property name* any")
+for _p, _ops in paths.items():
+    for _m, _o in _ops.items():
+        _s = _o["responses"]["200"]["content"]["application/json"]["schema"]
+        if _s == _GENERIC:
+            _o["responses"]["200"]["content"]["application/json"]["schema"] = ref("JsonObject")
 
 # ---------- Samples Dart estilo-app (x-codeSamples) ----------
 def _placeholder(schema):

@@ -767,8 +767,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -829,8 +828,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -948,8 +946,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -1013,8 +1010,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1078,8 +1074,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1153,8 +1148,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1228,8 +1222,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1303,8 +1296,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1368,8 +1360,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1433,8 +1424,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1498,8 +1488,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1563,8 +1552,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1638,8 +1626,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1714,8 +1701,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1779,8 +1765,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1844,8 +1829,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1909,8 +1893,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -1974,8 +1957,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -2051,8 +2033,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2112,8 +2093,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2177,8 +2157,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2252,8 +2231,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2317,8 +2295,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2392,8 +2369,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2467,8 +2443,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2542,8 +2517,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2617,8 +2591,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2692,8 +2665,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2767,8 +2739,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2842,8 +2813,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2917,8 +2887,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -2992,8 +2961,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3067,8 +3035,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3142,8 +3109,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3217,8 +3183,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3292,8 +3257,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3367,8 +3331,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3442,8 +3405,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -3518,8 +3480,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3580,8 +3541,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3642,8 +3602,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3704,8 +3663,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3766,8 +3724,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3828,8 +3785,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3890,8 +3846,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -3952,8 +3907,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4014,8 +3968,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4076,8 +4029,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4138,8 +4090,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4200,8 +4151,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4262,8 +4212,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4324,8 +4273,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4386,8 +4334,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4448,8 +4395,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4499,8 +4445,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AuthResponse"
                 }
               }
             }
@@ -4564,8 +4509,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/UserProfile"
                 }
               }
             }
@@ -4629,8 +4573,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/BrokerProfile"
                 }
               }
             }
@@ -4694,8 +4637,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/BrokerProfile"
                 }
               }
             }
@@ -4759,8 +4701,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -4824,8 +4765,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -4889,8 +4829,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -4964,8 +4903,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -5015,8 +4953,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5080,8 +5017,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5145,8 +5081,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5210,8 +5145,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5275,8 +5209,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5340,8 +5273,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/NotificationCount"
                 }
               }
             }
@@ -5415,8 +5347,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5490,8 +5421,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -5555,8 +5485,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -5980,8 +5909,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6045,8 +5973,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6262,8 +6189,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6422,8 +6348,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6497,8 +6422,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6572,8 +6496,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6647,8 +6570,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6712,8 +6634,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -6787,8 +6708,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -6852,8 +6772,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6927,8 +6846,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -6978,8 +6896,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7043,8 +6960,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7108,8 +7024,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7173,8 +7088,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7238,8 +7152,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7303,8 +7216,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7368,8 +7280,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -7451,8 +7362,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -7516,8 +7426,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7591,8 +7500,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/PaginatedTotalCount"
                 }
               }
             }
@@ -7666,8 +7574,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -7731,8 +7638,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/AppVersionInfo"
                 }
               }
             }
@@ -7807,8 +7713,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -7869,8 +7774,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -7931,8 +7835,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "additionalProperties": true
+                  "$ref": "#/components/schemas/JsonObject"
                 }
               }
             }
@@ -8481,17 +8384,227 @@
       "CrmContact": {
         "type": "object",
         "additionalProperties": true,
-        "x-evidence": "detected-model CrmContact.fromJson; campos por confirmar Fase 2"
+        "x-evidence": "detected-model CrmContact.fromJson; campos inferidos de tokens del snapshot, por confirmar Fase 2",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "fullName": {
+            "type": "string"
+          },
+          "contactName": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "phoneNumber": {
+            "type": "string"
+          }
+        }
       },
       "CrmDeal": {
         "type": "object",
         "additionalProperties": true,
-        "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos por confirmar Fase 2"
+        "x-evidence": "detected-model CrmDeal/DealStage.fromJson; campos inferidos, por confirmar Fase 2",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "stageId": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string"
+          },
+          "propertyId": {
+            "type": "integer"
+          }
+        }
       },
       "DealStage": {
         "type": "object",
         "additionalProperties": true,
-        "x-evidence": "detected-model; campos por confirmar Fase 2"
+        "x-evidence": "detected-model; campos inferidos, por confirmar Fase 2",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "stageName": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer"
+          }
+        }
+      },
+      "JsonObject": {
+        "type": "object",
+        "description": "Objeto JSON de respuesta (campos exactos por confirmar en Fase 2).",
+        "example": {},
+        "x-evidence": "fallback-documentado"
+      },
+      "AuthResponse": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "inferred-from-tokens (accessToken/refreshToken/idToken en snapshot)",
+        "properties": {
+          "accessToken": {
+            "type": "string"
+          },
+          "refreshToken": {
+            "type": "string"
+          },
+          "idToken": {
+            "type": "string"
+          },
+          "tokenType": {
+            "type": "string"
+          },
+          "expiresIn": {
+            "type": "integer"
+          },
+          "user": {
+            "$ref": "#/components/schemas/UserProfile"
+          }
+        }
+      },
+      "UserProfile": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "inferred-from-model-tokens (fullName/displayName/avatarUrl/photoUrl/profilePhoto)",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "fullName": {
+            "type": "string"
+          },
+          "displayName": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "avatarUrl": {
+            "type": "string"
+          },
+          "photoUrl": {
+            "type": "string"
+          },
+          "profilePhoto": {
+            "type": "string"
+          }
+        }
+      },
+      "BrokerProfile": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "inferred-from-model-tokens (avatarUrl/photoUrl + perfil público web)",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "fullName": {
+            "type": "string"
+          },
+          "displayName": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "whatsapp": {
+            "type": "string"
+          },
+          "avatarUrl": {
+            "type": "string"
+          },
+          "photoUrl": {
+            "type": "string"
+          },
+          "brandId": {
+            "type": "integer"
+          },
+          "externalId": {
+            "type": "string"
+          }
+        }
+      },
+      "AppVersionInfo": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "inferred-from-app-version-model (tokens versionCode/appVersion)",
+        "properties": {
+          "latestVersion": {
+            "type": "string"
+          },
+          "versionCode": {
+            "type": "integer"
+          },
+          "minVersion": {
+            "type": "string"
+          },
+          "forceUpdate": {
+            "type": "boolean"
+          }
+        }
+      },
+      "NotificationCount": {
+        "type": "object",
+        "properties": {
+          "unreadCount": {
+            "type": "integer"
+          }
+        },
+        "x-evidence": "inferred-from-route-name"
+      },
+      "PaginatedTotalCount": {
+        "type": "object",
+        "additionalProperties": true,
+        "x-evidence": "convention-from-smart-search-observed",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "totalCount": {
+            "type": "integer"
+          },
+          "currentPage": {
+            "type": "integer"
+          },
+          "pageSize": {
+            "type": "integer"
+          },
+          "totalPages": {
+            "type": "integer"
+          }
+        }
       }
     }
   }
