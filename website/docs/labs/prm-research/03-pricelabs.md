@@ -308,3 +308,15 @@ fijo de CCCBR, el gap es estructural —calendario, reglas por duración, datos
 de mercado y pipeline de sync— y no se cierra con un campo más.
 
 PRM_PRICELABS_DONE
+
+## Corrección 2026-12-13 — inventario exhaustivo de la lista
+
+El conteo de §5 de este slice (243 entradas `name` y 4 membresías
+`mid-term-rentals`) contaba ocurrencias de strings en todo el HTML. El
+inventario exhaustivo posterior parsea el array `integrations` real:
+**195 entradas / 191 nombres únicos**, con **0 membresías
+`mid-term-rentals`** (las 4 ocurrencias son links de navegación) y
+129 membresías `short-term-rentals` / 89 `hotels`. De 145 potenciales
+según criterio documentado se scrapearon 134 homepages (58 con señales
+de largo/mediano plazo). Detalle y CSV:
+[PriceLabs — inventario exhaustivo](/docs/labs/competitors-research/pricelabs-inventory).

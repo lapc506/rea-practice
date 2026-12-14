@@ -16,6 +16,17 @@ Motor de precios que se sincroniza con PMS/channel managers (declara 200+ integr
 Airbnb/Booking/Vrbo directos). Su API presupone listings ya conectados a un PMS:
 no hay CRUD de inventario propio.
 
+**Inventario exhaustivo de la lista (2026-12-13):** el array real de integraciones trae
+**195 entradas / 191 nombres únicos** — los «~243» del slice previo eran ocurrencias del
+string `"name":` en todo el HTML (navegación incluida), y las 4 menciones
+`mid-term-rentals` son links de navegación, **no membresías**: la categoría mid-term tiene
+**0** integraciones en el array. De 145 potenciales (criterio documentado), 134 homepages
+respondieron al scrape: 58 con señales de largo/mediano plazo en clave vacacional, 40 con
+señal LATAM visible. Los más relevantes para CCCBR: **Streamline** (menciona Costa Rica) y
+**Net2Rent** (Costa Rica explícita), **Stays** (única con `tenant`/`inquilino`), más los
+majors vacacionales Lodgify, Hostaway, Guesty, Smoobu y Hospitable. Inventario completo
+clasificado + CSV en [PriceLabs — inventario exhaustivo](/docs/labs/competitors-research/pricelabs-inventory).
+
 ## API observada (desde el spec publicado)
 
 Customer API OpenAPI 3.1: **37 paths / 47 operaciones** (24 GET, 21 POST, 2 DELETE),
