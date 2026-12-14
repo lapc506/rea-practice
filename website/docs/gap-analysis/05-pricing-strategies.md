@@ -92,6 +92,13 @@ completo en todos los planes. La alternativa por feature/resultado sería cobrar
 publicación, el contrato, el cobro o el matching como eventos medibles, alineado con
 la sección 4 y no con el asiento.
 
+**Caso aplicado — CCCBR:** el dogfood del skill «precio por outcome» sobre la APK
+`com.orbitas.cccbr_app` (Labs → pricing-dogfood) descifra desde el disassembly cómo
+monetizarían Cámara y Orbitas: sin riel de pago in-app, con un único gate de feature
+(«beneficio Premium de importación», código 806 del backend) y la plata en la
+membresía + el convenio WASI (US$288/18 meses). Ver
+[dogfood precio por outcome — CCCBR](/docs/labs/pricing-dogfood/price-by-outcome-cccbr).
+
 ## 6. Referencias de pricing SaaS (video)
 
 Títulos según las URLs aportadas (sin transcripción; material de referencia):
