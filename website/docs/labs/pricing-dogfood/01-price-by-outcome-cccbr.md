@@ -172,16 +172,16 @@ Cliente (comprador/arrendador)
        (reportada en fuentes del sector: venta ~5–7 %, USUAL 6 % + IVA;
         sin % legal único — ver O12. Alquiler mensual: sin cifra en fuentes revisadas)
 Afiliado
-  ├─➔ CCCBR: cuota de afiliación (monto no publicado en las páginas scrapeadas;
-  │    Academia exige estar «al día con sus cuotas») + cursos/eventos
+  ├─➔ CCCBR: curso de Bienes Raíces US$300 (gate de entrada, O14) +
+  │    afiliación US$160 si se afilia >120 días después del curso (O13) +
+  │    cuota mensual US$30 (= US$360/año, O13; Academia exige estar al día)
   │    └─➔ CCCBR paga a Orbitas el desarrollo/mantenimiento (contrato privado,
   │         monto no verificable) y opera web + apps como beneficio incluido:
   │         el lanzamiento declara que las herramientas «no tendrán un costo
   │         adicional al de su afiliación» en la primera etapa (O10)
-  └─➔ WASI (vía convenio): US$288 por 18 meses ilimitado — cobra WASI,
-       la Cámara canaliza; el ~58 % contra lista (O4b) lo absorbe el convenio
-       (WASI como costo de adquisición o la Cámara vía cuotas: no separable
-       con evidencia pública)
+  └─➔ WASI (vía convenio): US$288 por 18 meses ilimitado (= US$16/mes) —
+       cobra WASI, la Cámara canaliza; el ~58 % contra lista (O4b) lo absorbe
+       el convenio (ver argumento aritmético abajo)
 Visitante/arrendatario/inquilino: US$0 en la app (búsqueda y contacto gratis, O1)
 ```
 
@@ -201,16 +201,39 @@ Visitante/arrendatario/inquilino: US$0 en la app (búsqueda y contacto gratis, O
   (6 % + 13 % IVA = 6,78 % del precio) negociable, sin porcentaje legal único;
   vacacionales 15–25 % según un blog. Para alquiler mensual no se encontró cifra
   en las fuentes revisadas — no se afirma ninguna.
-- **Quién pone la plata del subsidio WASI:** con evidencia pública no se puede
-  repartir entre «WASI absorbe como CAC de canal» y «la Cámara paga la diferencia
-  con cuotas». Lo observable es el descuento contra lista (O4b) y que el receptor
-  del pago por la suscripción es WASI. Cualquier reparto más fino es privado.
+- **O13 — Cuotas con monto (documento de afiliación CCCBR, vía Scribd):**
+  «pago de cuota mensual de **$30.00** de asociado» (cargo automático o compromiso
+  de transferencia/SINPE móvil) y «el costo de la cuota de afiliación será de
+  **$160.00**» si se afilia después de 120 días de aprobado el curso. Requisitos
+  incluyen haber aprobado el curso, hoja de delincuencia y estudio crediticio (o
+  3 cartas de recomendación). Es el precio de la membresía: US$30/mes recurrentes.
+- **O14 — El curso-gate cuesta US$300:** publicación oficial de matrícula
+  (Instagram CCCBR, scrapeada): «Costo US$300», modalidad virtual por Zoom.
+  Sin curso aprobado no hay afiliación (O13): el embudo es **pagar el curso →
+  afiliarse → pagar US$30/mes**.
+- **Quién pone la plata del subsidio WASI (argumento aritmético):** el descuento
+  contra lista es ~US$403 por afiliado en 18 meses (O4b). Si lo absorbiera la
+  Cámara, consumiría ~US$22/mes de una cuota de US$30 — el 75 % de todos los
+  ingresos por cuota, antes de pagar a Orbitas, Academia o salones. Es
+  aritméticamente implausible como flujo principal: lo consistente es que **WASI
+  absorba el descuento como costo de adquisición de canal** (cobra US$16/mes
+  cuando su costo marginal SaaS es bajo, mete al afiliado a su CRM y lo
+  convierte a precio pleno tras 18 meses). [Inferido por aritmética + estructura
+  del convenio; el contrato Cámara–WASI es privado.]
+
+Economía por afiliado nuevo (año 1, con precios observados): curso US$300 +
+cuota US$360/año (+US$160 si se afilia tarde) van a la Cámara; US$288/18 meses
+van a WASI. La Cámara no tiene magia: tiene un **embudo de cohortes** — cada
+generación del curso deposita US$300 y deja una renta de US$30/mes que financia
+Operación (incl. pagarle a Orbitas) mientras el afiliado cobra sus comisiones
+del lado del cliente (O12).
 
 ## Incertidumbre declarada
 
-- Monto y estructura de la cuota de afiliación CCCBR (no expuestos en las páginas
-  scrapeadas; el documento de requisitos/afiliación existe en Scribd según búsqueda,
-  no fetchado por ser fuente secundaria).
+- Monto exacto del contrato Cámara–Orbitas y si la afiliación oportuna (≤120 días)
+  incluye o no el fee de US$160: el documento de afiliación (O13) es copia en
+  Scribd de un formulario oficial; los montos US$30/US$160 se leen de su texto,
+  la vigencia tarifaria actual no está reconfirmada en camara.cr.
 - Si «Premium de importación» se paga aparte de la membresía o viene incluido vía
   convenio WASI: el endpoint `publication-import/access` lo diría en vivo, pero su
   valor para esta cuenta es **NOT VERIFIABLE** sin sesión autenticada presente
