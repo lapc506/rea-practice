@@ -85,7 +85,7 @@ const sidebars = {
     },
   ],
   // Pestaña totalmente aparte: sidebar dedicado solo para Gap Analysis,
-  // organizado en subpáginas (WASI → CCCBR / PRM del mercado / Competidores).
+  // organizado en subpáginas (WASI → CCCBR / PRM del mercado).
   gapSidebar: [
     "gap-analysis/index",
     {
@@ -108,20 +108,19 @@ const sidebars = {
         "gap-analysis/prm/gap-por-capas",
       ],
     },
-    {
-      type: "category",
-      label: "Competidores",
-      items: [
-        "gap-analysis/competitors/chozi",
-        "gap-analysis/competitors/lendara",
-        "gap-analysis/competitors/grok-bot",
-        "gap-analysis/competitors/pricelabs",
-        "gap-analysis/competitors/cloudbeds",
-        "gap-analysis/competitors/webprop",
-        "gap-analysis/competitors/xamplify",
-        "gap-analysis/competitors/property-pms",
-      ],
-    },
+  ],
+  // Competidores: sin categoría en el sidebar del Gap (sin sidebar duplicada,
+  // decisión en bitácora 21). Entrada única por el dropdown del navbar;
+  // al abrir una página «CCCBR vs XYZ» se muestra solo este sidebar.
+  competitorsSidebar: [
+    "gap-analysis/competitors/chozi",
+    "gap-analysis/competitors/lendara",
+    "gap-analysis/competitors/grok-bot",
+    "gap-analysis/competitors/pricelabs",
+    "gap-analysis/competitors/cloudbeds",
+    "gap-analysis/competitors/webprop",
+    "gap-analysis/competitors/xamplify",
+    "gap-analysis/competitors/property-pms",
   ],
 };
 export default sidebars;
