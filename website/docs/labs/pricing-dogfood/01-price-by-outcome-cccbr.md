@@ -45,10 +45,14 @@ se afirma como observado.
 No hay pricing por feature ni por outcome **dentro de la app para el usuario final**.
 La monetización observable vive fuera de la app, en dos capas:
 
-1. **Cámara → asociados:** membresía/afiliación (página pública «Pago en línea») y un
-   convenio WASI con precio único publicado: miembro activo recibe suscripción WASI
-   por 18 meses con un solo pago de **US$288** («todos los beneficios de la herramienta
-   de manera ilimitada», camara.cr/beneficios-de-los-asociados).
+1. **WASI cobra, la Cámara canaliza, alguien subsidia:** membresía/afiliación (página
+   pública «Pago en línea») y un convenio con WASI (Colombia) con precio único
+   publicado: el miembro activo recibe suscripción WASI por 18 meses con un solo
+   pago de **US$288** («todos los beneficios de la herramienta de manera ilimitada»,
+   camara.cr/beneficios-de-los-asociados). El receptor del pago es WASI —el convenio
+   compra *su* suscripción— y el precio está muy por debajo de la lista oficial
+   (ver O4b): en este convenio **alguien está perdiendo plata por diseño** (descuento
+   de canal/adquisición o subsidio de la Cámara), no ganando margen por transacción.
 2. **Orbitas → Cámara:** Orbitas es una desarrolladora de software a medida
    (orbitascr.com: apps móviles/web/cloud con Flutter, .NET, Azure). Su monetización
    es el contrato B2B de desarrollo/mantenimiento con el cliente, no transacciones
@@ -76,6 +80,16 @@ La monetización observable vive fuera de la app, en dos capas:
   suscrito con WASI se le otorga a cada miembro que esté activo en la CCCBR el
   beneficio de suscripción por 18 meses con un solo pago de $288» (beneficios de
   asociados). Es precio por **tiempo + membresía**, no por outcome.
+- **O4b — El precio de lista hace visible el subsidio.** El endpoint oficial de
+  precios de WASI (`wasi.co/live/price-pro`, scrapeado 2026-12-13) lista el plan Pro
+  en **US$48/mes**, US$460,80 por 12 meses (total sin descuento US$576), más
+  US$5,50/mes por usuario adicional. A ritmo anualizado, 18 meses de Pro valen
+  ≈US$691: los US$288 del convenio son ~42 % de eso (**~58 % de descuento**; contra
+  precio mensual suelto, US$864, sería ~67 %). Quién absorbe la diferencia —WASI
+  como costo de adquisición de canal en CR, o la Cámara vía cuotas— no es público;
+  lo observable es que el descuento existe y alguien lo financia. El blog oficial
+  cita además «desde 30$ mensuales» para Pro (cifra vieja frente al endpoint vivo
+  de US$48: se usa el endpoint por ser el precio servido hoy).
 - **O5 — Existe página pública «Pago en línea»** de la Cámara, sin montos en el
   texto scrapeado (la página no expuso cuotas en el fetch).
 
@@ -110,8 +124,12 @@ La feature completa vive en `features/publication/` del dump
 ## Inferencias (I) — hipótesis de monetización
 
 - **I1. La app es un beneficio de membresía, no un producto de pago al usuario.**
-  El buscador/visitante entra gratis; el valor se captura en la cuota de asociado,
-  no en la transacción. [O1+O4+O5]
+  El buscador/visitante entra gratis; el valor se captura en la cuota de asociado
+  y en el convenio WASI —donde **cobra WASI (Colombia)** a precio de canal con
+  ~58 % de descuento contra lista (O4b)— no en la transacción. Alguien pierde
+  plata en ese descuento por diseño (WASI como inversión de canal o la Cámara
+  subsidiándolo vía cuotas); el reparto exacto del subsidio no es público.
+  [O1+O4+O4b+O5]
 - **I2. «Premium de importación» = entitlement atado a membresía/WASI activo, no a
   compra in-app.** Confirmado como gate server-side en dos capas: pre-check
   `enabled` vía `publication-import/access` (O6) y rechazo código 806 en el
@@ -140,7 +158,8 @@ Outcomes candidatos y su estado:
 
 Conclusión del dogfood para el skill: CCCBR/Orbitas monetizan con el modelo clásico
 que `price-by-outcome-not-seats` cuestiona — suscripción/membresía + convenio por
-tiempo (US$288/18 meses) + contrato de desarrollo B2B. El único germen de
+tiempo (US$288/18 meses, cobrados por WASI con subsidio de canal) + contrato de
+desarrollo B2B. El único germen de
 feature-pricing es el **Premium de importación**: una feature con nombre propio
 detrás de un entitlement server-side. Si algún día se cobra por outcome, el primer
 candidato natural es esa importación medida (publicación viva importada), no el lead.

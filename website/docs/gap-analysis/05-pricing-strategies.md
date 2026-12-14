@@ -96,7 +96,8 @@ la sección 4 y no con el asiento.
 `com.orbitas.cccbr_app` (Labs → pricing-dogfood) descifra desde el disassembly cómo
 monetizarían Cámara y Orbitas: sin riel de pago in-app, con un único gate de feature
 («beneficio Premium de importación», código 806 del backend) y la plata en la
-membresía + el convenio WASI (US$288/18 meses). Ver
+membresía + el convenio WASI —cobrado por WASI Colombia a US$288/18 meses contra
+~US$691 de su lista anualizada: alguien subsidia el descuento—. Ver
 [dogfood precio por outcome — CCCBR](/docs/labs/pricing-dogfood/price-by-outcome-cccbr).
 
 ## 6. Referencias de pricing SaaS (video)
