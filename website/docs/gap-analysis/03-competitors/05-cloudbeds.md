@@ -48,4 +48,4 @@ venta/alquiler) que la propia fuente presupone.
 
 ## Hipótesis Soroban propio (transversal)
 
-Cloudbeds es RMS hotelero (pricing dinámico, canales, forecast): los contratos Soroban no aportan pricing ni distribución. Solo tendrían sentido como riel opcional de pagos/depósitos, ajeno al dominio RMS relevado. Ver [Hipótesis Soroban](/docs/soroban-propio).
+Cloudbeds es RMS hotelero (pricing dinámico, canales, forecast): los contratos Soroban no aportan pricing ni distribución. Solo tendrían sentido como riel opcional de pagos/depósitos, ajeno al dominio RMS relevado. Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).

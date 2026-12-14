@@ -66,4 +66,4 @@ de sync) y no se cierra con un campo más.
 
 ## Hipótesis Soroban propio (transversal)
 
-PriceLabs es un motor de precios sobre PMS ajenos: unos contratos Soroban propios no reemplazan ni su pricing por duración ni su sync con canales. A lo sumo serían el riel de cobro/depósito de CCCBR; la fuente de precios seguiría siendo un motor off-chain. Ver [Hipótesis Soroban](/docs/soroban-propio).
+PriceLabs es un motor de precios sobre PMS ajenos: unos contratos Soroban propios no reemplazan ni su pricing por duración ni su sync con canales. A lo sumo serían el riel de cobro/depósito de CCCBR; la fuente de precios seguiría siendo un motor off-chain. Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).

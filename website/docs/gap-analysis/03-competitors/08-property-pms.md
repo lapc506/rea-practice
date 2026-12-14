@@ -58,4 +58,4 @@ sin más a Costa Rica.
 
 ## Hipótesis Soroban propio (transversal)
 
-Acá la hipótesis sí muerde: rent collection, depósito y tenant portal **son** flujos de custodia. Un escrow Soroban propio reemplazaría el riel de cobro (tipo Stripe), pero exige contratos auditados, operación multisig, conversión colones/USDC y encaje legal CR — exactamente la fase nueva que el precedente Fidu evitó. Ver [Hipótesis Soroban](/docs/soroban-propio).
+Acá la hipótesis sí muerde: rent collection, depósito y tenant portal **son** flujos de custodia. Un escrow Soroban propio reemplazaría el riel de cobro (tipo Stripe), pero exige contratos auditados, operación multisig, conversión colones/USDC y encaje legal CR — exactamente la fase nueva que el precedente Fidu evitó. Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).

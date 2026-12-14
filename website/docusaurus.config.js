@@ -38,7 +38,6 @@ const config = {
         { type: "docSidebar", sidebarId: "apiSidebar", label: "API Reference", position: "left" },
         { type: "docSidebar", sidebarId: "ingenieriaSidebar", label: "Ingeniería", position: "left" },
         { type: "docSidebar", sidebarId: "gapSidebar", label: "Gap Analysis", position: "left" },
-        { type: "docSidebar", sidebarId: "sorobanSidebar", label: "Hipótesis Soroban", position: "left" },
         { type: "docSidebar", sidebarId: "bitacoraSidebar", label: "Bitácora", position: "left" },
       ],
     },

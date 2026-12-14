@@ -59,4 +59,4 @@ como API pública de listings, no existe: es HTML/RSC + dos POST de búsqueda de
 
 ## Hipótesis Soroban propio (transversal)
 
-Chozi no custodia fondos (publica listings por SSR/API y deriva el contacto a WhatsApp): unos contratos Soroban propios no reemplazarían nada de su núcleo. Solo crearían una capa opcional de depósito/pago que hoy ni Chozi ni CCCBR cobran on-chain; su dual venta+alquiler y doble moneda seguirían siendo datos off-chain. Ver [Hipótesis Soroban](/docs/soroban-propio).
+Chozi no custodia fondos (publica listings por SSR/API y deriva el contacto a WhatsApp): unos contratos Soroban propios no reemplazarían nada de su núcleo. Solo crearían una capa opcional de depósito/pago que hoy ni Chozi ni CCCBR cobran on-chain; su dual venta+alquiler y doble moneda seguirían siendo datos off-chain. Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).

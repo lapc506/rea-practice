@@ -1,15 +1,16 @@
 ---
-id: soroban-propio
 title: Hipótesis Soroban propio
 sidebar_label: Hipótesis Soroban propio
 sidebar_position: 1
 ---
 
-# Hipótesis Soroban propio — ¿puede CCCBR reemplazar Trustless Work con contratos propios?
+# Hipótesis Soroban propio — custodia con contratos Soroban propios, sin Trustless Work
 
-> Hipótesis **transversal** (aplica a todo competidor, no solo a Lendara): CCCBR
-> construye y opera sus propios smart contracts Soroban para la custodia de
-> alquiler/depósito, eliminando la dependencia de las API keys de Trustless Work.
+> Hipótesis **transversal** (aplica a todo competidor, no solo a Lendara): si CCCBR
+> quisiera custodiar alquiler/depósito on-chain, construiría y operaría sus propios
+> smart contracts Soroban en vez de apoyarse en Trustless Work. CCCBR nunca ha usado
+> Trustless Work: la dependencia de sus API keys es del SDK de Lendara, no de CCCBR,
+> así que no hay nada que «reemplazar» — hay una decisión de arquitectura por tomar.
 > Evidencia: [RE del SDK `@lendara/sdk`](/docs/labs/competitors-research/lendara)
 > y [precedente Fidu + SOW](/docs/labs/competitors-research/fidu-soroban);
 > detalle por competidor en las páginas «CCCBR vs XYZ» del Gap Analysis (cada una trae
@@ -23,7 +24,8 @@ sidebar_position: 1
    simuladas** y un builder genérico de XDR sin firmar. Sin API key, el primer
    `fetch` falla duro y **no existe fallback** a Soroban directo (el paquete no
    trae factory ni ABI del escrow). `buyTokens()` es un stub que lanza error.
-2. **Reemplazarla = construir la plataforma**: contratos Soroban (escrow
+2. **Sin Trustless Work, la plataforma hay que construirla entera**: contratos
+   Soroban (escrow
    multi-release con factory/roles/fee; token/sale/vault si se conserva la
    superficie), backend propio con las 12 rutas y auth por organización,
    submitter/indexer de eventos (confirmaciones), operación mainnet (multisig
@@ -38,7 +40,7 @@ sidebar_position: 1
 
 ## Aplicación a TODO (matriz transversal)
 
-| Competidor | ¿Contratos Soroban propios reemplazan algo suyo? |
+| Competidor | ¿Aplicaría una custodia con contratos Soroban propios (sin Trustless Work)? |
 |---|---|
 | **Chozi** | No en su núcleo (marketplace SSR/API de búsqueda): solo una capa opcional de depósito/pago que hoy nadie cobra on-chain. Su dual/moneda seguirían off-chain |
 | **Lendara** | **Sí, es el caso central**: sin TW desaparecen deploy/milestones/relayer/indexer; hay que construirlos (ver arriba) |
@@ -60,6 +62,7 @@ sidebar_position: 1
 
 Quedan fuera de cualquier contrato: la validez legal del contrato de alquiler en CR,
 la moneda local (colones/SINPE frente a USDC/XLM con su conversión) y la custodia
-operativa de llaves. El «ahorro» de no depender de la API de TW se cambia por costo
-operativo y riesgo propios — por eso esto es una **hipótesis de arquitectura** con
-fase de auditoría obligatoria, no una integración menor.
+operativa de llaves. Evitar la dependencia de la API de TW (donde existe, como en
+Lendara) no elimina el costo: lo traslada a operación y riesgo propios — por eso
+esto es una **hipótesis de arquitectura** con fase de auditoría obligatoria, no una
+integración menor.

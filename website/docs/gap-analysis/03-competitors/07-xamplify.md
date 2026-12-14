@@ -43,4 +43,4 @@ Para alquiler/venta de propiedades no aporta modelo de dominio alguno.
 
 ## Hipótesis Soroban propio (transversal)
 
-xAmplify es Partner CRM (partners/deals/MDF), sin dominio inmobiliario: ningún contrato Soroban propio cambiaría su modelo. De todo el relevamiento, lo único que sobrevive a esta hipótesis es su patrón de ID externo por sistema (`crm_reference_id`). Ver [Hipótesis Soroban](/docs/soroban-propio).
+xAmplify es Partner CRM (partners/deals/MDF), sin dominio inmobiliario: ningún contrato Soroban propio cambiaría su modelo. De todo el relevamiento, lo único que sobrevive a esta hipótesis es su patrón de ID externo por sistema (`crm_reference_id`). Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).

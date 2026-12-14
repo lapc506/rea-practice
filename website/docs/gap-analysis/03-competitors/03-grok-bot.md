@@ -54,4 +54,4 @@ dinámico acotado ya se vende como bot de consumo barato.
 
 ## Hipótesis Soroban propio (transversal)
 
-El bot es un patrón de pricing nightly (min/max + target de ocupación): un contrato/oracle Soroban no lo integra ni lo valida, y su ficha no declara sync ni API reales. Lo único transferible sigue siendo la banda de precios con objetivo, a granularidad mensual. Ver [Hipótesis Soroban](/docs/soroban-propio).
+El bot es un patrón de pricing nightly (min/max + target de ocupación): un contrato/oracle Soroban no lo integra ni lo valida, y su ficha no declara sync ni API reales. Lo único transferible sigue siendo la banda de precios con objetivo, a granularidad mensual. Ver [Hipótesis Soroban](/docs/gap-analysis/soroban-propio).
