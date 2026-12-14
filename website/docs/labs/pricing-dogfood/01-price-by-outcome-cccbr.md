@@ -164,6 +164,48 @@ feature-pricing es el **Premium de importación**: una feature con nombre propio
 detrás de un entitlement server-side. Si algún día se cobra por outcome, el primer
 candidato natural es esa importación medida (publicación viva importada), no el lead.
 
+## Follow the money — quién paga qué (y quién subsidia)
+
+```
+Cliente (comprador/arrendador)
+  └─ comisión negociada al corredor afiliado
+       (reportada en fuentes del sector: venta ~5–7 %, USUAL 6 % + IVA;
+        sin % legal único — ver O12. Alquiler mensual: sin cifra en fuentes revisadas)
+Afiliado
+  ├─➔ CCCBR: cuota de afiliación (monto no publicado en las páginas scrapeadas;
+  │    Academia exige estar «al día con sus cuotas») + cursos/eventos
+  │    └─➔ CCCBR paga a Orbitas el desarrollo/mantenimiento (contrato privado,
+  │         monto no verificable) y opera web + apps como beneficio incluido:
+  │         el lanzamiento declara que las herramientas «no tendrán un costo
+  │         adicional al de su afiliación» en la primera etapa (O10)
+  └─➔ WASI (vía convenio): US$288 por 18 meses ilimitado — cobra WASI,
+       la Cámara canaliza; el ~58 % contra lista (O4b) lo absorbe el convenio
+       (WASI como costo de adquisición o la Cámara vía cuotas: no separable
+       con evidencia pública)
+Visitante/arrendatario/inquilino: US$0 en la app (búsqueda y contacto gratis, O1)
+```
+
+- **O10 — Lanzamiento público (Delfino, dic-2026):** la plataforma «Marketplace
+  CCCBR 24/7» es gratuita para buscar/contactar corredores verificados; el
+  desarrollador citado es Fernando Velázquez; y «durante la primera etapa, el
+  acceso a las herramientas generales que ofrece la plataforma a los corredores
+  no tendrá un costo adicional al de su afiliación a la Cámara». Traducción de
+  flujo: **la afiliación paga la plataforma**; Orbitas cobra de la Cámara, no del
+  usuario final ni por outcome.
+- **O11 — La Cámara ya cobraba antes de la app:** beneficios listan MLS/bolsa
+  inmobiliaria solo para asociados, salones propios, paquetes de contratos,
+  capacitaciones (gratuitas o reducidas para asociados) y la Academia condicionada
+  a cuotas al día. La app/web es una capa más sobre esa base de cuotas.
+- **O12 — El afiliado cobra comisión al cliente, no a la Cámara:** fuentes del
+  sector (blogs inmobiliarios CR, evidencia secundaria) reportan venta ~5–7 %
+  (6 % + 13 % IVA = 6,78 % del precio) negociable, sin porcentaje legal único;
+  vacacionales 15–25 % según un blog. Para alquiler mensual no se encontró cifra
+  en las fuentes revisadas — no se afirma ninguna.
+- **Quién pone la plata del subsidio WASI:** con evidencia pública no se puede
+  repartir entre «WASI absorbe como CAC de canal» y «la Cámara paga la diferencia
+  con cuotas». Lo observable es el descuento contra lista (O4b) y que el receptor
+  del pago por la suscripción es WASI. Cualquier reparto más fino es privado.
+
 ## Incertidumbre declarada
 
 - Monto y estructura de la cuota de afiliación CCCBR (no expuestos en las páginas
