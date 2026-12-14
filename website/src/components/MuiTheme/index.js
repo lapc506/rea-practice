@@ -25,7 +25,7 @@ const theme = createTheme({
     borderRadius: 6,
   },
   typography: {
-    fontFamily: ["Roboto", "Arial", "sans-serif"].join(","),
+    fontFamily: ["Ubuntu", "Arial", "sans-serif"].join(","),
   },
 });
 

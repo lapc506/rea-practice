@@ -1,6 +1,8 @@
 /* Fuente de verdad de color: la paleta MUI (src/components/MuiTheme).
    Infima queda solo como respaldo si las variables MUI aún no montaron. */
 :root {
+  --ifm-font-family-base: "Ubuntu", var(--mui-typography-fontFamily, Arial, sans-serif);
+  --ifm-font-family-monospace: "Ubuntu Mono", ui-monospace, monospace;
   --ifm-color-primary: var(--mui-palette-primary-main, #202d59);
   --ifm-color-primary-dark: var(--mui-palette-primary-dark, #1a2549);
   --ifm-color-primary-darker: color-mix(in srgb, var(--mui-palette-primary-main, #202d59) 82%, black);
