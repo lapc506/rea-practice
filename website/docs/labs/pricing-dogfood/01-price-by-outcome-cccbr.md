@@ -228,6 +228,160 @@ generación del curso deposita US$300 y deja una renta de US$30/mes que financia
 Operación (incl. pagarle a Orbitas) mientras el afiliado cobra sus comisiones
 del lado del cliente (O12).
 
+## Aritmética completa (evidencia cuantificada)
+
+> Convención: todos los montos en USD. Las fórmulas usan solo valores observados
+> (O4, O4b, O13, O14, O12). Cada resultado hereda el veredicto de sus insumos.
+
+### 1) Convenio WASI vs lista pública (O4, O4b)
+
+Precio de lista WASI (plan observado, sin usuario extra):
+
+$$
+P_{lista,mes} = 48
+$$
+
+$$
+P_{lista,12m} = 460.80 \qquad (= 576 \times 0.80,\ \text{descuento anual 20\% sobre } 48\times 12)
+$$
+
+$$
+P_{lista,18m}^{(mensual)} = 48 \times 18 = 864
+$$
+
+$$
+P_{lista,18m}^{(anualizado)} = \frac{460.80}{12} \times 18 = 38.40 \times 18 = 691.20
+$$
+
+Precio del convenio (CCCBR ↔ WASI, canal Cámara):
+
+$$
+P_{conv,18m} = 288 \qquad\Rightarrow\qquad P_{conv,mes} = \frac{288}{18} = 16
+$$
+
+Descuento absoluto y relativo (dos líneas base, ambas verdaderas):
+
+$$
+\Delta_{18m}^{(mensual)} = 864 - 288 = 576 \qquad
+\rho^{(mensual)} = \frac{576}{864} = \frac{2}{3} = 66.67\%
+$$
+
+$$
+\Delta_{18m}^{(anualizado)} = 691.20 - 288 = 403.20 \qquad
+\rho^{(anualizado)} = \frac{403.20}{691.20} = \frac{7}{12} = 58.33\%
+$$
+
+Lectura: el convenio cobra **US$16/mes** contra **US$48/mes** de lista; el ahorro
+realista contra la tarifa anual pública es **US$403.20** en 18 meses (**58.33 %**).
+
+### 2) Membresía CCCBR (O13, O14)
+
+$$
+C_{curso} = 300 \qquad C_{afiliacion\,tardia} = 160 \qquad C_{cuota,mes} = 30
+$$
+
+$$
+C_{cuota,anio} = 30 \times 12 = 360
+$$
+
+Ingresos de Cámara por afiliado nuevo (año 1, dos escenarios):
+
+$$
+I_{Camara,anio1}^{(\le 120d)} = C_{curso} + C_{cuota,anio} = 300 + 360 = 660
+$$
+
+$$
+I_{Camara,anio1}^{(>120d)} = C_{curso} + C_{afiliacion\,tardia} + C_{cuota,anio} = 300 + 160 + 360 = 820
+$$
+
+Renta recurrente pura (sin gate de entrada): **US$360/año por afiliado al día**.
+
+### 3) ¿Quién subsidia el descuento WASI? (argumento aritmético)
+
+Subsidio por afiliado-mes según línea base:
+
+$$
+S_{mes}^{(mensual)} = P_{lista,mes} - P_{conv,mes} = 48 - 16 = 32
+$$
+
+$$
+S_{mes}^{(anualizado)} = \frac{460.80}{12} - 16 = 38.40 - 16 = 22.40
+$$
+
+Peso del subsidio sobre la cuota mensual de la Cámara (US$30):
+
+$$
+\frac{S_{mes}^{(anualizado)}}{C_{cuota,mes}} = \frac{22.40}{30} = 74.67\% \qquad
+\frac{S_{mes}^{(mensual)}}{C_{cuota,mes}} = \frac{32}{30} = 106.67\%
+$$
+
+Implicación (inferencia etiquetada): si la Cámara absorbiera el descuento, el
+**74.67 %** (base anualizada) o **106.67 %** (base mensual) de cada cuota iría
+solo a cubrir el gap de WASI, antes de pagar a Orbitas, Academia, salones o
+personal. Eso hace aritméticamente implausible que la Cámara sea quien subsidia.
+Lo consistente es que **WASI absorbe el descuento como CAC de canal** (margen de
+software, conversión esperada a precio pleno al mes 19).
+
+Verificación de consistencia (misma conclusión por total 18 meses):
+
+$$
+\frac{\Delta_{18m}^{(anualizado)}}{C_{cuota,mes} \times 18} = \frac{403.20}{540} = 74.67\%
+$$
+
+### 4) Economía por afiliado (horizonte 18 meses, ventana del convenio)
+
+Flujos observados en la ventana del convenio:
+
+$$
+I_{Camara,18m}^{(\le 120d)} = 300 + 30 \times 18 = 300 + 540 = 840
+$$
+
+$$
+I_{Camara,18m}^{(>120d)} = 300 + 160 + 540 = 1000
+$$
+
+$$
+Pago_{WASI,18m} = 288 \qquad (\text{receptor: WASI, no la Camara})
+$$
+
+Nótese: el pago a WASI lo hace el afiliado (canalizado por convenio); la Cámara
+no recibe esos US$288. Su caja en 18 meses es la cuota+curso, menos su costo
+operativo (incl. Orbitas, monto privado = NOT VERIFIABLE).
+
+### 5) Escala ilustrativa de comisión del afiliado (O12, sector — no contrato)
+
+Comisión reportada por venta (fuente de sector, no tarifa CCCBR):
+
+$$
+r_{venta} \approx 6\% \qquad IVA = 13\% \qquad r_{total} = 6\% \times (1 + 0.13) = 6.78\%
+$$
+
+Ejemplo sobre un inmueble de precio $V$:
+
+$$
+Comision(V=100{,}000) = 100{,}000 \times 0.0678 = 6{,}780
+$$
+
+Esto muestra la asimetría: una sola venta genera comisión de orden **US$6.8k**
+para el afiliado, mientras su costo fijo observable de membresía+WASI es
+**US$30 + US$16 = US$46/mes**. La plataforma se financia por cuotas; el afiliado
+se financia por comisiones de cierre (fuera de la app).
+
+### 6) Resumen de sensibilidad (qué número cambia la conclusión)
+
+| Variable | Valor observado | Si fuera X | Efecto |
+|---|---:|---:|---|
+| Cuota CCCBR/mes | US$30 (O13) | US$120 | el subsidio anualizado sería 18.7 % de la cuota (Cámara podría absorberlo) |
+| Precio WASI convenio/mes | US$16 (O4) | US$38.40 | sin descuento real vs anualizado (ρ≈0 %) |
+| Curso CCCBR | US$300 (O14) | US$0 | la Cámara pierde el gate de entrada; renta queda en US$360/año |
+| Contrato Orbitas/mes | NOT VERIFIABLE | > US$30×N | déficit estructural aunque la cuota exista |
+
+Conclusión aritmética: con los números observados, **no hay magia** — hay (a) un
+embudo de entrada (curso US$300) que capitaliza, (b) una renta de cuota
+(US$30/mes) que sostiene operación/plataforma, y (c) un descuento WASI cuyo peso
+sobre la cuota (>74 %) solo cierra si lo absorbe WASI como CAC de canal, no la
+Cámara. El monto pagado a Orbitas sigue siendo la única pieza no observable.
+
 ## Incertidumbre declarada
 
 - Monto exacto del contrato Cámara–Orbitas y si la afiliación oportuna (≤120 días)
