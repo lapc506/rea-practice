@@ -3,8 +3,42 @@
 Pregunta del dogfood: ¿cómo se supone que monetiza esto alguien — la Cámara
 Costarricense de Corredores de Bienes Raíces (CCCBR) o la desarrolladora Orbitas?
 Método: evidencia previa de REA en rea-practice (API reconstruida de 118 ops, dumps
-Blutter de Dart 3.13.7) + scrape público 2026-12-13 (camara.cr, orbitascr.com).
-Sin tocar el teléfono; flujos autenticados no observados en vivo.
+Blutter de Dart 3.13.7) + scrape público 2026-12-13 (camara.cr, orbitascr.com) +
+verificación en dispositivo por ADB el 2026-12-13 (ver sección siguiente). Los flujos
+autenticados se tratan como claims con veredicto explícito, no como disclaimer.
+
+## Verificación en dispositivo (ishikawa + verify-evidence, 2026-12-13)
+
+**Anomalía (ishikawa):** la primera versión de este documento afirmó «sin tocar el
+teléfono; flujos autenticados no observados en vivo» sin haber ejecutado los gates
+de verificación. Observado vs esperado: el estándar del perfil exige que todo claim
+falsable sobre comportamiento en vivo pase por `/ishikawa` → `/verify-evidence` →
+atribución explícita antes de publicarse; aquí se publicó como nota de alcance.
+Causas (6M, condensado): *Man/Muri* — sobrecarga, se trató un disclaimer como prosa
+y no como claim; *Method* — el dogfood se escribió solo desde artefactos, sin paso
+de framing de claims; *Measurement* — ningún comando de estado del dispositivo
+quedó registrado; *Material* — se heredó de la sesión previa que «la app no estaba
+instalada», dato ya vencido (hoy está instalada desde Play, ver abajo).
+Cadena de porqués: ¿por qué se afirmó sin verificar? → el texto se leyó como
+disclaimer y no disparó la ruta de verificación → la ruta solo se invoca cuando el
+usuario lo exige explícitamente → no hay guard que obligue a enrutar claims de
+comportamiento en vivo. **Causa raíz:** la verificación es invocable, no automática,
+en el punto exacto donde nace el claim. **Contramedida (1H):** todo claim en vivo
+nace con veredicto — comando real, salida real y estado — o se publica como
+`NOT VERIFIABLE` con la causa exacta; este doc quedó corregido en ese orden
+(causa raíz primero, frase síntoma después).
+
+**Claims verificados por ADB (solo lectura, sin credenciales):**
+
+| Claim | Veredicto | Evidencia observada |
+|---|---|---|
+| C1. El dispositivo está conectado y la app es la de Play Store v1.1.4 (34) | **PASS** | `adb devices -l` → LGN-LX2 por USB y WiFi; `pm path` lista base + splits; `dumpsys package` → `versionName=1.1.4`, `versionCode=34`, `installerPackageName=com.android.vending`, instalado 2026-12-13 19:14 (hora del dispositivo) |
+| C2. La respuesta viva de `publication-import/access` (`enabled`) para esta cuenta | **NOT VERIFIABLE** | Requiere sesión autenticada del usuario en el dispositivo; no se manejan credenciales. La UI capturada por `uiautomator dump` mostró lockscreen/home (semántica Flutter escasa) y el proceso vivo (`pidof`), pero el estado de sesión y el valor de `enabled`/código 806 **no** son observables sin login presente. Artefacto faltante: sesión autenticada activa, no herramienta |
+
+Huella del artefacto verificado: paquete `com.orbitas.cccbr_app` v1.1.4 (34) /
+instalador Play / último update 2026-12-13 — si la app cambia, el veredicto C1
+debe revalidarse. Lo inferido queda etiquetado (I1–I4) y nada de lo autenticado
+se afirma como observado.
 
 ## Veredicto corto
 
@@ -117,6 +151,7 @@ candidato natural es esa importación medida (publicación viva importada), no e
   scrapeadas; el documento de requisitos/afiliación existe en Scribd según búsqueda,
   no fetchado por ser fuente secundaria).
 - Si «Premium de importación» se paga aparte de la membresía o viene incluido vía
-  convenio WASI: el endpoint `publication-import/access` lo diría en vivo, pero
-  requiere sesión autenticada del teléfono del usuario (no intervenido).
+  convenio WASI: el endpoint `publication-import/access` lo diría en vivo, pero su
+  valor para esta cuenta es **NOT VERIFIABLE** sin sesión autenticada presente
+  (veredicto C2 arriba).
 - Términos comerciales Cámara–Orbitas y Cámara–WASI: privados, no inferibles del APK.
