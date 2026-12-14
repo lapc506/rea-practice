@@ -1,4 +1,7 @@
 // @ts-check
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
+
 const config = {
   future: { faster: true, v4: true },
   title: "CCCBR Marketplace — API reconstruida",
@@ -49,11 +52,19 @@ const config = {
         docs: {
           sidebarPath: "./sidebars.js",
           docItemComponent: "@theme/ApiItem",
+          remarkPlugins: [remarkMath],
+          rehypePlugins: [rehypeKatex],
         },
         blog: false,
         theme: { customCss: "./src/css/custom.css" },
       },
     ],
+  ],
+  stylesheets: [
+    {
+      href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
+      type: "text/css",
+    },
   ],
   plugins: [
     "docusaurus-plugin-sass",
