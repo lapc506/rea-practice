@@ -122,6 +122,7 @@ const sidebars = {
         "gap-analysis/competitors/property-pms",
       ],
     },
+    "gap-analysis/pricing-strategies",
     "gap-analysis/soroban-propio",
   ],
 };
