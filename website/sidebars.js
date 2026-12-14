@@ -123,6 +123,7 @@ const sidebars = {
       ],
     },
     "gap-analysis/pricing-strategies",
+    "gap-analysis/landlord-hypotheses",
     "gap-analysis/soroban-propio",
   ],
 };

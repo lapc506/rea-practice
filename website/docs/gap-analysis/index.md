@@ -8,8 +8,10 @@ sidebar_position: 1
 # Gap Analysis — pérdidas de traducción WASI→CCCBR y brechas vs. PRM del mercado
 
 > Pestaña independiente del sitio, organizada en subpáginas: **WASI → CCCBR** (el gap de
-> inventario), **PRM del mercado** (homónimos y capacidades) y **Competidores** (una página
-> «CCCBR vs XYZ» por competidor, con sus API calls inspeccionadas).
+> inventario), **PRM del mercado** (homónimos y capacidades), **Competidores** (una página
+> «CCCBR vs XYZ» por competidor, con sus API calls inspeccionadas), **Pricing strategies**,
+> **Hipótesis landlord** (screening, contrato y cobro) y la hipótesis transversal **Soroban
+> propio**.
 > Fuentes primarias en el repo: `website/docs/bitacora/19-wasi-crawl-mapeo.md`,
 > `website/docs/labs/wasi-crawl/01-crawl-resultados.md`, `website/docs/bitacora/20-prm-research-y-gap-wasi.md`,
 > `website/docs/labs/prm-research/index.md` y `website/docs/labs/competitors-research/` (evidencia cruda navegable
