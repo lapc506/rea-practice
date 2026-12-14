@@ -3,11 +3,11 @@ const config = {
   future: { faster: true, v4: true },
   title: "CCCBR Marketplace — API reconstruida",
   tagline: "Documentación de la API detectada por ingeniería inversa (app Flutter + web)",
-  url: "https://example.invalid",
-  baseUrl: "/",
+  url: "https://lapc506.github.io",
+  baseUrl: "/rea-practice/",
   favicon: "img/favicon.ico",
-  organizationName: "rea-practice",
-  projectName: "cccbr-api",
+  organizationName: "lapc506",
+  projectName: "rea-practice",
   themeConfig: {
     colorMode: {
       defaultMode: "dark",
