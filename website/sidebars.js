@@ -68,6 +68,7 @@ const sidebars = {
         "bitacora/wasi-crawl-mapeo",
         "bitacora/prm-research-y-gap-wasi",
         "bitacora/pricelabs-inventory-exhaustivo",
+        "bitacora/pairip-redirect-instalador",
       ],
     },
     {
