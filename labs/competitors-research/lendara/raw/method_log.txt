@@ -1,0 +1,39 @@
+Método lendara — solo lectura documental (sin wallets, firmas, transacciones, faucets, login, credenciales)
+
+1. Scrapling StealthyFetcher (default, work/scrapling-venv/bin/python, scrapling 0.5.4)
+   URL: https://lendaraprotocol.gitbook.io/lendara/examples/real-estate-rental
+   Resultado: FALLÓ al lanzar el navegador —
+   "BrowserType.launch_persistent_context: Executable doesn't exist at
+    ~/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome"
+   (hay chromium-1234/1255 y /usr/bin/google-chrome; patchright esperaba 1248)
+   No se descargó ningún navegador; se reintentó con el Chrome del sistema.
+
+2. Scrapling StealthyFetcher real_chrome=True, headless, network_idle
+   Resultado: OK — Fetched (200) GET .../examples/real-estate-rental
+   Artefacto: stealthy_extracted.txt (4.214 chars). El código salió fragmentado
+   token-por-línea por el resaltado de sintaxis de GitBook (legible, no limpio).
+
+3. Scrapling Fetcher (GET simple, sin credenciales)
+   - GET .../examples/real-estate-rental.md  -> 200, 3.888 chars  => real-estate-rental.md
+     (GitBook anuncia en la propia página: "Markdown versions ... appending .md")
+   - GET .../examples/real-estate-rental     -> 200 HTML ~606k (descartado en raw por URLs firmadas, ver abajo)
+
+4. Chrome DevTools MCP (contexto aislado lendara-packet-20261213, pageId 13)
+   - new_page a la URL del ejemplo
+   - list_network_requests: 68 requests => network_requests_redacted.txt
+   - take_snapshot => devtools_snapshot.txt (URLs firmadas de imágenes redactadas)
+   - evaluate_script: main.innerText + <pre>.innerText => devtools_evaluate.json
+     (código limpio, idéntico al de la versión .md)
+   Técnica que funcionó mejor para el código: evaluate_script sobre <pre> / versión .md.
+   Técnica que funcionó para red: list_network_requests.
+
+5. Alcance de navegación: solo la página del ejemplo rental. Los hermanos
+   examples/trade-finance y examples/microfinance solo se observaron como nombres/paths
+   en sidebar y prefetch RSC; su contenido NO fue inspeccionado. No se recorrió el GitBook.
+
+6. Redacción: trustlessWorkApiKey aparece en la doc como "YOUR_API_KEY" (placeholder, se transcribe así).
+   Los HTML crudos (~606k) se eliminaron de raw/ porque contienen URLs de imágenes firmadas
+   (token/sign) de GitBook; el contenido queda preservado en .md/.txt/.json sin esos valores.
+
+7. NO ejecutado (prohibido por el packet): ningún método del SDK, ninguna llamada HTTP de negocio,
+   ninguna wallet/firma/transacción/faucet/login. Los pasos del ejemplo solo se transcribieron.

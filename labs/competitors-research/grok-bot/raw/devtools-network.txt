@@ -1,0 +1,41 @@
+DevTools MCP — pageId 12, isolatedContext=grok-bot-packet-20261213
+URL: https://grok-bot.directory/bots/airbnb-revenue-manager
+Método: new_page (navigate + carga completa), list_network_requests, take_snapshot, evaluate_script de solo lectura.
+Sin clicks, sin login, sin envío de mensajes, sin seguir el enlace "Add to Grok Bot".
+
+## Network requests (45)
+reqid=1 GET https://grok-bot.directory/bots/airbnb-revenue-manager [200]
+reqid=2 GET https://grok-bot.directory/brand/lockup-black.svg [200]
+reqid=3 GET https://grok-bot.directory/brand/lockup-white.svg [200]
+reqid=4 GET https://grok-bot.directory/_next/static/immutable/chunks/3d41prot3ewyg.css [200]
+reqid=5 GET https://grok-bot.directory/_next/static/immutable/chunks/1dugn-tvlobz_.js [200]
+reqid=6 GET https://grok-bot.directory/_next/static/immutable/chunks/217e9kza3btul.js [200]
+reqid=7 GET https://grok-bot.directory/_next/static/immutable/chunks/1mh0d2ix87-nc.js [200]
+reqid=8 GET https://grok-bot.directory/_next/static/immutable/chunks/13xkkjsmzi49g.js [200]
+reqid=9 GET https://grok-bot.directory/_next/static/immutable/chunks/3wj754s7evy0i.js [200]
+reqid=10 GET https://grok-bot.directory/_next/static/immutable/chunks/turbopack-3h_ctkfaeun7f.js [200]
+reqid=11 GET https://grok-bot.directory/_next/static/immutable/chunks/3sav3yefleyvp.js [200]
+reqid=12 GET https://grok-bot.directory/_next/static/immutable/chunks/2ai227ne6as4p.js [200]
+reqid=13 GET https://grok-bot.directory/_next/static/immutable/chunks/3qk388tavbm9m.js [200]
+reqid=14 GET https://grok-bot.directory/_next/static/immutable/chunks/297crmcjotxoc.js [200]
+reqid=15 GET https://grok-bot.directory/_next/static/immutable/chunks/0hf4e_57m6e1p.js [200]
+reqid=16 GET https://grok-bot.directory/_next/static/immutable/chunks/2a_nph_2or6u1.js [200]
+reqid=17 GET https://grok-bot.directory/rig/house.svg#body [200]
+reqid=18 GET https://grok-bot.directory/rig/hex.svg#body [200]
+reqid=19 GET https://grok-bot.directory/rig/cloud.svg#body [200]
+reqid=20 GET https://grok-bot.directory/rig/blob.svg#body [200]
+reqid=21 GET https://service.cursor.directory/storage/v1/object/public/avatars/d7e6afd2-c93e-402d-8f40-4297fa5b8c39/avatar/hq23dr9za0v.png [200]
+reqid=22 GET https://grok-bot.directory/icon.svg?icon.19snm_-msgkzx.svg [200]
+reqid=23-45 GET https://grok-bot.directory/<ruta visible>?_rsc=<token> [200]  (22 requests fetch/xhr RSC de prefetch automático de Next.js para enlaces visibles: /, /?tab=apps, /login, /u/alonsarias, /categories/personal, /submit, /submit?kind=app, /my-bots, /bots/deal-hunter, /u/nima_owji, /bots/ghost-privacy-scrubber, /u/gambrill, /bots/live-bot-map, /u/kylekane)
+reqid=27 GET https://grok-bot.directory/_vercel/insights/script.js [200]
+
+## Console
+<no console messages found> (list_console_messages, pageId 12)
+
+## Snapshot (extracto relevante)
+RootWebArea "Airbnb Revenue Manager · Grok Bot Directory"
+heading "Airbnb Revenue Manager" level=1
+By link "Alonso" url=https://grok-bot.directory/u/alonsarias · link "Personal" url=https://grok-bot.directory/categories/personal · listed 24d ago
+"Sets your Airbnb listings' nightly prices every day to maximize revenue while hitting each property's occupancy target, always inside your min/max rules. For hosts who want dynamic pricing without a paid tool."
+link "Add to Grok Bot" url=https://x.ai/bot/uww79xyKXyg6UXnaabch_  (NO seguido)
+"13 adds"

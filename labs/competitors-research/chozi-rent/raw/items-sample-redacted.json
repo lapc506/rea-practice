@@ -1,0 +1,224 @@
+[
+  {
+    "id": 11929,
+    "category": "residential",
+    "sub_category_id": 2,
+    "user_id": "[REDACTED]",
+    "title": "Apartamento en Alquiler en Cedros de Montes de Oca, PJG10578496",
+    "slug": "apartamento-en-alquiler-en-cedros-de-montes-de-oca-pjg10578496-cvgqa",
+    "address": "125 metros al este de Bar Alo y Alo, Apartamento #1 San Pedro Montes de Oca. Alameda..",
+    "price_type": "rent",
+    "property_area": 240,
+    "beds": 2,
+    "baths": 1,
+    "units": 1,
+    "restrooms": 1,
+    "is_favorited": false,
+    "image": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNzY4NDEyMDI2MTExMjA2MjAwNS5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0My…[trunc]",
+    "image_provider": "external",
+    "galleries": [
+      {
+        "id": 176656,
+        "category": "others",
+        "type": "image",
+        "media_source": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNzY4NDQyMDI2MTExMjA2MjAxNi5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0My…[trunc]",
+        "media_provider": "external"
+      },
+      {
+        "id": 176657,
+        "category": "others",
+        "type": "image",
+        "media_source": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNzY4NDMyMDI2MTExMjA2MjAxMy5qcGciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6OTc5LCJoZWlnaHQiOjc0My…[trunc]",
+        "media_provider": "external"
+      },
+      "..."
+    ],
+    "cluster": false,
+    "likes": null,
+    "sku": "enterprise",
+    "prices": {
+      "crc": {
+        "price_type": "rent",
+        "rent_price": 250000,
+        "rent_min_price": 250000,
+        "rent_max_price": 250000,
+        "deposit": 0,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      },
+      "usd": {
+        "price_type": "rent",
+        "rent_price": 560.95,
+        "rent_min_price": 560.95,
+        "rent_max_price": 560.95,
+        "deposit": 0,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      }
+    },
+    "rent_is_request": false,
+    "sale_is_request": false,
+    "views": 85,
+    "shares": 1,
+    "code": "11929mv0oo4",
+    "whatsapp": "[REDACTED]",
+    "lng": -84.0557369,
+    "lat": 9.9330574
+  },
+  {
+    "id": 9222,
+    "category": "residential",
+    "sub_category_id": 2,
+    "user_id": "[REDACTED]",
+    "title": "Apartamento en alquiler en Curridabat.-PDC10086099",
+    "slug": "apartamento-en-alquiler-en-curridabat-pdc10086099-phjjw",
+    "address": "Barrio San Jose, frente a Cafe Rey, condominio Abrevadero, del copstado sur del cementerio de Curridabat 200 sur y 25 Este",
+    "price_type": "rent",
+    "property_area": 70,
+    "beds": 3,
+    "baths": 1,
+    "units": 1,
+    "restrooms": 0,
+    "is_favorited": false,
+    "image": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nNzY4NDI2MjAyNjA2MjQxMDQ4MTAuanBlZyIsImVkaXRzIjp7InJvdGF0ZSI6MCwicmVzaXplIjp7IndpZHRoIjo5NzksImhlaWdodCI6Nz…[trunc]",
+    "image_provider": "external",
+    "galleries": [
+      {
+        "id": 125489,
+        "category": "others",
+        "type": "image",
+        "media_source": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9ncjc2ODQyNzIwMjYwNjI0MTA0ODExLmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZH…[trunc]",
+        "media_provider": "external"
+      },
+      {
+        "id": 125490,
+        "category": "others",
+        "type": "image",
+        "media_source": "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9ncjc2ODQxNjIwMjYwNzAxMDYwNDI3LmpwZWciLCJlZGl0cyI6eyJub3JtYWxpc2UiOnRydWUsInJvdGF0ZSI6MCwicmVzaXplIjp7IndpZH…[trunc]",
+        "media_provider": "external"
+      },
+      "..."
+    ],
+    "cluster": false,
+    "likes": null,
+    "sku": "enterprise",
+    "prices": {
+      "crc": {
+        "price_type": "rent",
+        "rent_price": 350000,
+        "rent_min_price": 350000,
+        "rent_max_price": 350000,
+        "deposit": 0,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      },
+      "usd": {
+        "price_type": "rent",
+        "rent_price": 785.33,
+        "rent_min_price": 785.33,
+        "rent_max_price": 785.33,
+        "deposit": 0,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      }
+    },
+    "rent_is_request": false,
+    "sale_is_request": false,
+    "views": 225,
+    "shares": 0,
+    "code": "9222dd62j2",
+    "whatsapp": "[REDACTED]",
+    "lng": -84.04083967,
+    "lat": 9.9129049
+  },
+  {
+    "id": 4155,
+    "category": "residential",
+    "sub_category_id": 2,
+    "user_id": "[REDACTED]",
+    "title": "21379 - Nueva casa en Lomas del Zurquí con alquiler de 4 dormitorios",
+    "slug": "21379-new-home-in-lomas-del-zurqui-with-4-bedroom-rental-ggbj0",
+    "address": "Urbanización Lomas del Zurqui, Heredia Province, San Isidro, Costa Rica",
+    "price_type": "rent",
+    "property_area": 821,
+    "beds": 4,
+    "baths": 3,
+    "units": 1,
+    "restrooms": 1,
+    "is_favorited": false,
+    "image": "main/234/properties/4155/images/20260417152959_divXoD.jpg",
+    "image_provider": "s3",
+    "galleries": [
+      {
+        "id": 52435,
+        "category": "bed_room",
+        "type": "image",
+        "media_source": "main/234/properties/4155/images/bed_room/20260417153008_3jwgW4.jpg",
+        "media_provider": "s3"
+      },
+      {
+        "id": 52436,
+        "category": "bed_room",
+        "type": "image",
+        "media_source": "main/234/properties/4155/images/bed_room/20260417153008_MOL0rP.jpg",
+        "media_provider": "s3"
+      },
+      "..."
+    ],
+    "cluster": false,
+    "likes": null,
+    "sku": "enterprise",
+    "prices": {
+      "crc": {
+        "price_type": "rent",
+        "rent_price": 1426144,
+        "rent_min_price": 1426144,
+        "rent_max_price": 1426144,
+        "deposit": 1426144,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      },
+      "usd": {
+        "price_type": "rent",
+        "rent_price": 3200,
+        "rent_min_price": 3200,
+        "rent_max_price": 3200,
+        "deposit": 3200,
+        "sale_price": 0,
+        "sale_min_price": null,
+        "sale_max_price": null,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      }
+    },
+    "rent_is_request": false,
+    "sale_is_request": false,
+    "views": 189,
+    "shares": 0,
+    "code": "4155kfpfjs",
+    "whatsapp": "[REDACTED]",
+    "lng": -84.0411929,
+    "lat": 10.00997
+  }
+]
