@@ -375,12 +375,26 @@ se financia por comisiones de cierre (fuera de la app).
 | Precio WASI convenio/mes | US$16 (O4) | US$38.40 | sin descuento real vs anualizado (ρ≈0 %) |
 | Curso CCCBR | US$300 (O14) | US$0 | la Cámara pierde el gate de entrada; renta queda en US$360/año |
 | Contrato Orbitas/mes | NOT VERIFIABLE | > US$30×N | déficit estructural aunque la cuota exista |
+| Costo de plataforma Azure asumido (cota superior) | US$113.15/mes (supuesto) | US$12.41/mes (B1) | a cota superior el costo de infraestructura es ~9× la cota B1; la conclusión sobre Orbitas no depende de esta fila porque ese monto sigue privado |
 
 Conclusión aritmética: con los números observados, **no hay magia** — hay (a) un
 embudo de entrada (curso US$300) que capitaliza, (b) una renta de cuota
 (US$30/mes) que sostiene operación/plataforma, y (c) un descuento WASI cuyo peso
 sobre la cuota (>74 %) solo cierra si lo absorbe WASI como CAC de canal, no la
 Cámara. El monto pagado a Orbitas sigue siendo la única pieza no observable.
+
+**Supuesto de cota superior para el costo de plataforma (decisión
+2026-12-21).** El costo operativo exacto de la plataforma CCCBR no es
+observable (sin SKU desplegado ni billing a la vista), así que no se
+presenta como medición. Como CCCBR es competidor, se adopta como
+supuesto explícito de trabajo la **cota superior del frontier retail
+observable** de Azure App Service Linux en East US 2 registrado el
+2026-12-21: P1v3 a US$0.155/h ≈ **US$113.15/mes** (730 h). La cota
+inferior del mismo frontier es B1 a US$0.017/h ≈ US$12.41/mes. Este
+supuesto cubre solo la infraestructura de la plataforma; no reemplaza
+al monto Cámara–Orbitas, que sigue privado y NOT VERIFIABLE. El
+frontier registrado se re-verifica cuando complete el reinicio de la
+descarga del catálogo retail (ordenado el mismo 2026-12-21).
 
 ## Incertidumbre declarada
 
