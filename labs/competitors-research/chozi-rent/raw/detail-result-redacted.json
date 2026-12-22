@@ -1,0 +1,109 @@
+{
+  "property": {
+    "id": 8060,
+    "user_id": 34,
+    "slug": "alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+    "title": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA",
+    "address": "Pozos, San José Province, Santa Ana, Costa Rica",
+    "property_name_translations": {
+      "en": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA",
+      "es": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA"
+    },
+    "address_translations": {
+      "en": "Pozos, San José Province, Santa Ana, Costa Rica",
+      "es": "Pozos, San José Province, Santa Ana, Costa Rica"
+    },
+    "lat": 9.9579896,
+    "lng": -84.1960785,
+    "image": "main/34/properties/8060/images/20260703202745_I5qY2A.jpg",
+    "image_provider": "s3",
+    "likes": null,
+    "created_at": "2026-07-03T20:25:02+00:00",
+    "status": "active",
+    "is_favorite": false,
+    "views": 166,
+    "shares": 0,
+    "code": "80600f5a4s"
+  },
+  "sku": "enterprise",
+  "info": {
+    "category": "residential",
+    "price_type": "both",
+    "property_area": 62,
+    "beds": 1,
+    "baths": 1,
+    "units": 1,
+    "restrooms": 1,
+    "availability": "2026-07-04",
+    "year_build": 2002,
+    "is_favorited": false,
+    "prices": {
+      "crc": {
+        "price_type": "both",
+        "rent_price": 490237,
+        "rent_min_price": 490237,
+        "rent_max_price": 490237,
+        "deposit": 490237,
+        "sale_price": 68633180,
+        "sale_min_price": 68633180,
+        "sale_max_price": 68633180,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      },
+      "usd": {
+        "price_type": "both",
+        "rent_price": 1100,
+        "rent_min_price": 1100,
+        "rent_max_price": 1100,
+        "deposit": 1100,
+        "sale_price": 154000,
+        "sale_min_price": 154000,
+        "sale_max_price": 154000,
+        "income": 0,
+        "min_price": null,
+        "max_price": null
+      }
+    },
+    "rent_is_request": false,
+    "sale_is_request": false
+  },
+  "description": "$35",
+  "description_translations": {
+    "source_lang": "es",
+    "en": "$36",
+    "es": "$37"
+  },
+  "contact": "[REDACTED]",
+  "galleries": [
+    {
+      "id": 107651,
+      "category": "others",
+      "type": "image",
+      "media_source": "main/34/properties/8060/images/others/20260703202753_4sFaMP.jpg",
+      "media_provider": "s3"
+    },
+    {
+      "id": 107652,
+      "category": "others",
+      "type": "image",
+      "media_source": "main/34/properties/8060/images/others/20260703202757_F4u7l1.jpg",
+      "media_provider": "s3"
+    },
+    {
+      "id": 107653,
+      "category": "others",
+      "type": "image",
+      "media_source": "main/34/properties/8060/images/others/20260703202802_oDW7Uz.jpg",
+      "media_provider": "s3"
+    },
+    {
+      "id": 107654,
+      "category": "others",
+      "type": "image",
+      "media_source": "main/34/properties/8060/images/others/20260703202802_yH63EY.jpg",
+      "media_provider": "s3"
+    },
+    "...len=8"
+  ]
+}

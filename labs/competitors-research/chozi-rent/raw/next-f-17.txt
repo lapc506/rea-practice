@@ -1,0 +1,1 @@
+self.__next_f.push([1,"2e:[\"$\",\"$L33\",null,{\"base\":\"/properties/for-rent/apartamentos\",\"page\":1,\"pages\":16,\"zoneLang\":\"es\",\"labels\":{\"es\":{\"prev\":\"Anterior\",\"next\":\"Siguiente\",\"pagination\":\"Paginación\"},\"en\":{\"prev\":\"Previous\",\"next\":\"Next\",\"pagination\":\"Pagination\"}}}]\n"])

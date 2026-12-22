@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "realpage",
+    "url": "https://www.realpage.com/blog/what-is-a-property-management-crm/",
+    "date_utc": "2026-12-13T22:29:49.950573+00:00",
+    "attempts": [
+      {
+        "method": "Fetcher",
+        "status": 200,
+        "text_len": 19876
+      }
+    ],
+    "method": "Fetcher",
+    "status": 200,
+    "title": "Property Management CRM Complete Guide",
+    "html_file": "realpage.html",
+    "html_len": 233384,
+    "text_file": "realpage.txt",
+    "text_len": 19876,
+    "html_sha256": "54080485f8d71187659ba5b2435138856dada29160c319462d537b5b18690ce7",
+    "text_sha256": "4bd1d7a1413888c09b2e67505fac1a4cc74b1d856a482e850141b0dfbeea8eca"
+  },
+  {
+    "slug": "investopedia",
+    "url": "https://www.investopedia.com/the-best-rental-property-management-software-11688695",
+    "date_utc": "2026-12-13T22:29:49.950573+00:00",
+    "attempts": [
+      {
+        "method": "Fetcher",
+        "status": 200,
+        "text_len": 21548
+      }
+    ],
+    "method": "Fetcher",
+    "status": 200,
+    "title": "Best Rental Property Management Software for 2026: The Top Platforms Landlords Should Know",
+    "html_file": "investopedia.html",
+    "html_len": 756135,
+    "text_file": "investopedia.txt",
+    "text_len": 21548,
+    "html_sha256": "0577d0229284fe78a0ee3f59dcf498589cfee02be20ddff2ad87e0a8431bf283",
+    "text_sha256": "71a0fed5473e9521407bfc851a4809c515e57bb812459bcedde3683f613cf7ef"
+  },
+  {
+    "slug": "prmcore",
+    "url": "https://prmcore.com/",
+    "date_utc": "2026-12-13T22:29:49.950573+00:00",
+    "attempts": [
+      {
+        "method": "Fetcher",
+        "status": 200,
+        "text_len": 3862
+      }
+    ],
+    "method": "Fetcher",
+    "status": 200,
+    "title": "PRM Core — Loan servicing built for bridge lenders",
+    "html_file": "prmcore.html",
+    "html_len": 15246,
+    "text_file": "prmcore.txt",
+    "text_len": 3862,
+    "html_sha256": "11c4ad043eeaece62bd137df99740e3c08c2d7f0dcc748072fa8ad66b653234c",
+    "text_sha256": "7f3d286835c8fef6a980aed8627ea2953d0ccf3b88a74fc712e2bb98d5980c78"
+  },
+  {
+    "slug": "zinfi",
+    "url": "https://www.zinfi.com/glossary/what-is-saas-prm/",
+    "date_utc": "2026-12-13T22:29:49.950573+00:00",
+    "attempts": [
+      {
+        "method": "Fetcher",
+        "status": 200,
+        "text_len": 7406
+      }
+    ],
+    "method": "Fetcher",
+    "status": 200,
+    "title": "What is SaaS PRM? | ZINFI Glossary",
+    "html_file": "zinfi.html",
+    "html_len": 139031,
+    "text_file": "zinfi.txt",
+    "text_len": 7406,
+    "html_sha256": "d0618e437d549b510abb5f1ef14fc7116efd5fc8bf5faadc0cceee4d1d353932",
+    "text_sha256": "edc562c51b823d745b900ff27508bfddd37ccbb1b05fd7f302a34ded70bf2ea1"
+  },
+  {
+    "slug": "rpmpro",
+    "url": "https://rpm-pro.com/long-term-rental-property-management.php",
+    "date_utc": "2026-12-13T22:29:49.950573+00:00",
+    "attempts": [
+      {
+        "method": "Fetcher",
+        "status": 200,
+        "text_len": 2649
+      }
+    ],
+    "method": "Fetcher",
+    "status": 200,
+    "title": "Long-Term Rental Property Management Software | RPM Pro",
+    "html_file": "rpmpro.html",
+    "html_len": 69717,
+    "text_file": "rpmpro.txt",
+    "text_len": 2649,
+    "html_sha256": "2873ebfe29dff59cf3a8ccb313b3fc7c6487d87d832daeee3b5a53a132c9e627",
+    "text_sha256": "5a94ef5a6eab8eeeba50d013016f4f76d1e8f1fa01b3694af96486280dd41bb6"
+  }
+]

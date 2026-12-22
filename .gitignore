@@ -32,6 +32,10 @@ logs/prop_release.txt
 # Labs Node
 labs/*/node_modules/
 
+# Cache de build de Dart y herramientas descargadas (regenerables)
+labs/**/.dart_tool/
+tools/gnirehtet/
+
 # Docusaurus
 website/node_modules/
 website/build/

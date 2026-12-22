@@ -1,0 +1,143 @@
+Overview | PriceLabs | Documentation
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Search
+/
+Ask AI
+Home
+Customer API
+AI Connector (MCP)
+Revenue Estimator API
+Integration API
+RM Partner API
+Skip to navigation
+On this page
+Why use the Customer API?
+Update direct booking websites
+Enhance analysis and archiving
+Automate adjustments
+Scroll to top
+API Reference
+Overview
+Copy page
+Using the 
+PriceLabs Customer API
+, you can import PriceLabs dynamic prices per listing into any system. Prices are updated every 24 hours.
+Why use the Customer API?
+Our API lets customers receive prices from PriceLabs and edit settings for listings that are actively syncing prices to other channels or PMSs. Common use cases include:
+Update direct booking websites
+Many customers maintain a direct booking website (for commission-free bookings) alongside OTAs, where prices and minimum stay are often not updated by their PMS. Use the Customer API to populate rates automatically and eliminate manual data entry.
+See 
+How to use PriceLabs Customer API to send prices to WordPress/Wix websites
+ for a step-by-step guide.
+Enhance analysis and archiving
+Larger property management companies can import rate updates into custom databases or BI dashboards to run analytics, refine recommendations, or store historic snapshots.
+Automate adjustments
+Push rule-based changes—such as base price updates or special event pricing—directly into PriceLabs using the API.
+PMS integrations
+If you are a PMS or property manager with a custom PMS looking to integrate
+with PriceLabs, we offer a separate API for integrations. Share our 
+API
+documentation
+ with your developer and contact us if you have questions.
+If you have questions about the Customer API, reach out to 
+support@pricelabs.co
+Was this page helpful?
+Yes
+No
+Quick Start
+Next
+Built with
+Search
+/
+Home
+Customer API
+AI Connector (MCP)
+Revenue Estimator API
+Integration API
+RM Partner API
+API Reference
+Overview
+Quick Start
+Enable the API
+Pricing Customizations
+Customer API
+Listings
+GET
+Get all listings in an account
+POST
+Update one or more listings in an account
+GET
+Get a minimal list of listings
+GET
+Get a specific listing in an account
+GET
+Get listing performance metrics
+Mappings
+Groups
+Date Specific Overrides (DSO)
+Prices
+Neighborhood Data
+Reservations
+Bookings Report
+Report Builder
+Nudges
+Actions
+Customizations
+Listing Optimizer
+Logs
+PMS Specific
+OpenAPI Spec
+Changelog
+Changelog
+Overview
+Quick Start
+Enable the API
+Pricing Customizations
+Get all listings in an account
+Update one or more listings in an account
+Get a minimal list of listings
+Get a specific listing in an account
+Get listing performance metrics
+Map listings under a parent listing
+Unmap listings from their parent
+Get all groups in an account
+Create a new group
+Get listings assigned to a group or subgroup
+To fetch a listing's date specific overrides
+Add/Update a listing's date specific override
+Delete a listing's date specific override
+Fetch a group's date specific overrides
+Add/Update a group's date specific overrides
+Delete a group's date specific overrides
+Get prices for listings
+Refresh a listing
+Sync prices for a listing with the PMS
+Check the status of a price sync
+Fetch rate plan adjustments for your listings
+Get neighborhood data for a listing
+Get available neighborhood data sources for a listing
+Get compsets for a Market Dashboard report
+Set the neighborhood data source for a listing
+Get Reservations received from your PMS along with rental revenue information.
+Create or update reservations
+Get bookings report with filters and pagination
+Fetch available report templates
+Generate report data
+Poll report generation status
+List available nudges
+Accept a nudge
+List actions for your listings
+Read listing-level customizations
+Create / update listing-level customizations
+List customization profiles (discovery)
+Create / update a customization profile
+Read group-level customizations
+Create / update group-level customizations
+Read account-level (pms) customizations
+Create / update account-level (pms) customizations
+Get Listing Optimizer summary
+Get Listing Optimizer report for a listing
+Get Listing Optimizer ranking for a listing
+Retrieve activity logs
+Import newly added listings from PMS
+Changelog

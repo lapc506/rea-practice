@@ -1,0 +1,29 @@
+Chrome DevTools MCP — list_network_requests (pageId 13, isolatedContext=lendara-packet-20261213)
+Fuente: https://lendaraprotocol.gitbook.io/lendara/examples/real-estate-rental
+Observado 2026-12-13. Solo lectura documental. Valores de tokens/firmas redactados.
+Total: 68 requests. No se ejecutó ninguna llamada de negocio (Lendara/TrustlessWork), wallet, firma ni transacción.
+
+Document / RSC (contenido servido por GitBook, sin host API de Lendara):
+- reqid=1  GET  https://lendaraprotocol.gitbook.io/lendara/examples/real-estate-rental [200]
+- reqid=31-35,37,38,40-49,50  GET https://lendaraprotocol.gitbook.io/lendara/<sidebar-path>?_rsc=<build> [200]
+  paths prefetch: (raíz), protocol-design/investment-lifecycle, protocol-design/revenue-verification,
+  protocol-design/sector-templates, smart-contracts/overview, smart-contracts/token-factory,
+  smart-contracts/token-sale, smart-contracts/vault, smart-contracts/activity-reporter,
+  smart-contracts/deployment, sdk-reference/lendara-client, sdk-reference/trustless-work-client,
+  sdk-reference/template-engine, sdk-reference/role-mapper, sdk-reference/utilities,
+  examples/trade-finance, examples/microfinance, /es
+- reqid=51-68  GET same sidebar paths con otro _rsc [200] (segundo prefetch)
+
+Estáticos GitBook:
+- reqid=3-23,29,30  GET https://static-2c.gitbook.com/_next/static/{css,chunks}/... [200]
+- reqid=25,26  GET https://static-2c.gitbook.com/~gitbook/static/fonts/{inter,ibm-plex-mono}/...woff2 [200]
+- reqid=2,24,27  GET https://lendaraprotocol.gitbook.io/lendara/~gitbook/image?url=<firmada: token/sign redactados> [200] (logo/icono)
+
+Sesión/telemetría GitBook (automática al cargar la página, no invocada por este packet):
+- reqid=28  GET  https://app.gitbook.com/__session/2/?proposed=<redactado> [200]
+- reqid=39  POST https://lendaraprotocol.gitbook.io/lendara/~gitbook/__evt?o=<org redactado>&s=site_myrDJ [204]
+- reqid=36  GET  https://iframely.net/embed.js [200]
+
+Hosts observados (únicos): lendaraprotocol.gitbook.io, static-2c.gitbook.com, app.gitbook.com, iframely.net
+Hosts NO observados en esta carga: ningún api.* de Lendara/TrustlessWork, ningún endpoint de escrow/vault/token-sale, ningún RPC/chain.
+El ejemplo SDK nombra trustlessWorkApiKey="YOUR_API_KEY" (placeholder de la doc) pero no fue usado ni ejecutado.

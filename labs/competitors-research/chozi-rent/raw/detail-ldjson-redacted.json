@@ -1,0 +1,189 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "RealEstateListing",
+      "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#listing",
+      "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+      "name": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA",
+      "description": "Estudio en alquiler – Studio One, Santa Ana Le invitamos a descubrir este acogedor y moderno apartamento tipo loft en alquiler, ubicado en el exclusivo condominio Studio One en Santa Ana. Este apartam…[trunc]",
+      "image": [
+        "https://img.chozi.com/image/fit-in/1200x630/filters:upscale()/main/34/properties/8060/images/20260703202745_I5qY2A.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202753_4sFaMP.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202757_F4u7l1.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_oDW7Uz.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_yH63EY.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_S4HTRY.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_H9GDhD.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_EM7Oty.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_s3BlGK.jpg"
+      ],
+      "datePosted": "2026-07-03",
+      "mainEntity": {
+        "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "price": 68633180,
+          "priceCurrency": "CRC",
+          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property"
+          },
+          "seller": "[REDACTED]"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "price": 154000,
+          "priceCurrency": "USD",
+          "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property"
+          },
+          "seller": "[REDACTED]"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "price": 490237,
+          "priceCurrency": "CRC",
+          "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 490237,
+            "priceCurrency": "CRC",
+            "unitText": "MONTH"
+          },
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property"
+          },
+          "seller": "[REDACTED]"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "price": 1100,
+          "priceCurrency": "USD",
+          "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 1100,
+            "priceCurrency": "USD",
+            "unitText": "MONTH"
+          },
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property"
+          },
+          "seller": "[REDACTED]"
+        }
+      ]
+    },
+    {
+      "@type": "Accommodation",
+      "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#property",
+      "name": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA",
+      "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+      "image": [
+        "https://img.chozi.com/image/fit-in/1200x630/filters:upscale()/main/34/properties/8060/images/20260703202745_I5qY2A.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202753_4sFaMP.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202757_F4u7l1.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_oDW7Uz.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_yH63EY.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_S4HTRY.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_H9GDhD.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_EM7Oty.jpg",
+        "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202802_s3BlGK.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pozos, San José Province, Santa Ana, Costa Rica",
+        "addressLocality": "Santa Ana",
+        "addressRegion": "San José",
+        "addressCountry": "CR"
+      },
+      "containedInPlace": {
+        "@id": "https://chozi.com/properties/san-jose/santa-ana#place"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 9.9579896,
+        "longitude": -84.1960785
+      },
+      "numberOfBedrooms": 1,
+      "numberOfRooms": {
+        "@type": "QuantitativeValue",
+        "value": 1,
+        "unitCode": "ROM",
+        "unitText": "bedroom"
+      },
+      "numberOfBathroomsTotal": 1,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 62,
+        "unitCode": "MTK"
+      },
+      "yearBuilt": 2002
+    },
+    {
+      "@type": "RealEstateAgent",
+      "name": "[REDACTED]",
+      "@id": "[REDACTED]",
+      "url": "[REDACTED]",
+      "image": "[REDACTED]",
+      "memberOf": {
+        "@id": "https://chozi.com/#org"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "https://chozi.com/properties/san-jose/santa-ana#place",
+      "name": "Santa Ana",
+      "containedInPlace": {
+        "@id": "https://chozi.com/properties/san-jose#place"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "@id": "https://chozi.com/properties/san-jose#place",
+      "name": "San José",
+      "containedInPlace": {
+        "@id": "https://chozi.com/#country"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://chozi.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "San José",
+          "item": "https://chozi.com/properties/san-jose"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Santa Ana",
+          "item": "https://chozi.com/properties/san-jose/santa-ana"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA"
+        }
+      ]
+    }
+  ]
+}

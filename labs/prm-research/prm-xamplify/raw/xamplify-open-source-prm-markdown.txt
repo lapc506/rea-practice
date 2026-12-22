@@ -1,0 +1,1 @@
+<bound method Response.markdown of <data='<html lang="en-US"><head><meta charset="...'>>

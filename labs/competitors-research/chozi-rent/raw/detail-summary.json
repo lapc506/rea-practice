@@ -1,0 +1,195 @@
+{
+  "detail_fields": {},
+  "ld_summary": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://chozi.com/#org",
+          "name": "[REDACTED]",
+          "url": "https://chozi.com",
+          "logo": "https://chozi.com/logo-icon.png",
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61586663650975",
+            "https://www.instagram.com/chozicr/",
+            "https://www.linkedin.com/company/chozi",
+            "...len=4"
+          ],
+          "areaServed": {
+            "@id": "https://chozi.com/#country"
+          },
+          "contactPoint": "[REDACTED]"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://chozi.com/#website",
+          "url": "https://chozi.com",
+          "name": "[REDACTED]",
+          "publisher": {
+            "@id": "https://chozi.com/#org"
+          },
+          "inLanguage": [
+            "es-CR",
+            "en"
+          ]
+        },
+        {
+          "@type": "Country",
+          "@id": "https://chozi.com/#country",
+          "name": "[REDACTED]"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#listing",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "name": "[REDACTED]",
+          "description": "Estudio en alquiler – Studio One, Santa Ana Le invitamos a descubrir este acogedor y moderno apartam…",
+          "image": [
+            "https://img.chozi.com/image/fit-in/1200x630/filters:upscale()/main/34/properties/8060/images/2026070…",
+            "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202753_4sFaMP.jpg",
+            "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202757_F4u7l1.jpg",
+            "...len=9"
+          ],
+          "datePosted": "2026-07-03",
+          "mainEntity": {
+            "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#propert…"
+          },
+          "offers": [
+            {
+              "@type": "...",
+              "url": "...",
+              "price": "...",
+              "priceCurrency": "...",
+              "businessFunction": "...",
+              "availability": "...",
+              "itemOffered": "...",
+              "seller": "[REDACTED]"
+            },
+            {
+              "@type": "...",
+              "url": "...",
+              "price": "...",
+              "priceCurrency": "...",
+              "businessFunction": "...",
+              "availability": "...",
+              "itemOffered": "...",
+              "seller": "[REDACTED]"
+            },
+            {
+              "@type": "...",
+              "url": "...",
+              "price": "...",
+              "priceCurrency": "...",
+              "businessFunction": "...",
+              "priceSpecification": "...",
+              "availability": "...",
+              "itemOffered": "...",
+              "seller": "[REDACTED]"
+            },
+            "...len=4"
+          ]
+        },
+        {
+          "@type": "Accommodation",
+          "@id": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg#propert…",
+          "name": "[REDACTED]",
+          "url": "https://chozi.com/property/8060/alquiler-y-venta-de-apartamento-tipo-loft-en-santa-ana-zg3rg",
+          "image": [
+            "https://img.chozi.com/image/fit-in/1200x630/filters:upscale()/main/34/properties/8060/images/2026070…",
+            "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202753_4sFaMP.jpg",
+            "https://img.chozi.com/image/main/34/properties/8060/images/others/20260703202757_F4u7l1.jpg",
+            "...len=9"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Pozos, San José Province, Santa Ana, Costa Rica",
+            "addressLocality": "Santa Ana",
+            "addressRegion": "San José",
+            "addressCountry": "CR"
+          },
+          "containedInPlace": {
+            "@id": "https://chozi.com/properties/san-jose/santa-ana#place"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "9.9579896",
+            "longitude": "-84.1960785"
+          },
+          "numberOfBedrooms": "1",
+          "numberOfRooms": {
+            "@type": "QuantitativeValue",
+            "value": "1",
+            "unitCode": "ROM",
+            "unitText": "bedroom"
+          },
+          "numberOfBathroomsTotal": "1",
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": "62",
+            "unitCode": "MTK"
+          },
+          "yearBuilt": "2002"
+        },
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://chozi.com/specialists/agent/[REDACTED]#agent",
+          "name": "[REDACTED]",
+          "url": "https://chozi.com/specialists/agent/[REDACTED]",
+          "image": "https://polpo-assets.s3.amazonaws.com/production/neocasa/agent-profile/Paulina%208913212116962789777…",
+          "memberOf": {
+            "@id": "https://chozi.com/#org"
+          }
+        },
+        "...len=6"
+      ]
+    }
+  ],
+  "focus_paths": {
+    "[].children[][].children[][].children[][].children[][].children[][].children[].template": "[\"$\", \"$L3\", null, {}]",
+    "[].children[][].children[][].children[][].children[][].children[][].children[].templateStyles": "$undefined",
+    "[].children[][].children[][].children[][].children[][].children[][].children[].templateScripts": "$undefined",
+    "[][].state.queries[].state.data.status": "true",
+    "[][].state.queries[].state.data.result.property.property_name_translations": "{\"en\": \"ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA\", \"es\": \"ALQUILER Y VENTA DE APARTAMENTO TIPO LOFT EN SANTA ANA\"}",
+    "[][].state.queries[].state.data.result.property.address_translations": "{\"en\": \"Pozos, San José Province, Santa Ana, Costa Rica\", \"es\": \"Pozos, San José Province, Santa Ana, Costa Rica\"}",
+    "[][].state.queries[].state.data.result.property.lat": "9.9579896",
+    "[][].state.queries[].state.data.result.property.lng": "-84.1960785",
+    "[][].state.queries[].state.data.result.property.created_at": "2026-07-03T20:25:02+00:00",
+    "[][].state.queries[].state.data.result.property.status": "active",
+    "[][].state.queries[].state.data.result.info.beds": "1",
+    "[][].state.queries[].state.data.result.info.baths": "1",
+    "[][].state.queries[].state.data.result.info.units": "1",
+    "[][].state.queries[].state.data.result.info.prices.crc.deposit": "490237",
+    "[][].state.queries[].state.data.result.info.prices.usd.deposit": "1100",
+    "[][].state.queries[].state.data.result.description": "$35",
+    "[][].state.queries[].state.data.result.description_translations": "{\"source_lang\": \"es\", \"en\": \"$36\", \"es\": \"$37\"}",
+    "[][].state.queries[].state.dataUpdatedAt": "1797201472936",
+    "[][].state.queries[].state.errorUpdatedAt": "0",
+    "[][].state.queries[].state.status": "success",
+    "[][].state.queries[].state.fetchStatus": "idle",
+    "[][].data.@graph[].description": "$3f",
+    "[][].data.@graph[].offers[].priceCurrency": "CRC",
+    "[][].data.@graph[].offers[].priceSpecification.priceCurrency": "CRC",
+    "[][].data.@graph[].offers[].priceSpecification.unitText": "MONTH",
+    "[][].data.@graph[].geo.latitude": "9.9579896",
+    "[][].data.@graph[].numberOfBedrooms": "1",
+    "[][].data.@graph[].numberOfRooms.unitCode": "ROM",
+    "[][].data.@graph[].numberOfRooms.unitText": "bedroom",
+    "[][].data.@graph[].numberOfBathroomsTotal": "1",
+    "[][].data.@graph[].floorSize.unitCode": "MTK",
+    "[][].data.@graph[].amenityFeature": "$undefined",
+    "[].children[][][].items[].beds": "0",
+    "[].children[][][].items[].baths": "0",
+    "[].children[][][].items[].units": "1",
+    "[].children[][][].items[].prices.crc.deposit": "0",
+    "[].children[][][].items[].prices.usd.deposit": "0",
+    "[].children[][][].items[].lng": "-84.1960975",
+    "[].children[][][].items[].lat": "9.9579854"
+  },
+  "flight_rows": 29
+}

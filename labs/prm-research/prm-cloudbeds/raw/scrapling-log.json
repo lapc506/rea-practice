@@ -1,0 +1,15 @@
+{
+  "url": "https://www.cloudbeds.com/es/revenue-management/estrategias/",
+  "date": "2026-12-13T22:29:39.586503+00:00",
+  "attempts": [
+    {
+      "method": "Fetcher",
+      "status": 200,
+      "html": "labs/prm-research/prm-cloudbeds/raw/cloudbeds-estrategias-fetcher.html",
+      "txt": "labs/prm-research/prm-cloudbeds/raw/cloudbeds-estrategias-fetcher.txt",
+      "html_len": 495938,
+      "txt_len": 25635
+    }
+  ],
+  "fetcher_blocked_heuristic": false
+}

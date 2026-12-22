@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "agency-tamarindo",
+    "url": "https://webprop.co.cr/real-estate-agencies/rpm-vacation-rentals-real-estate-tamarindo",
+    "method": "scrapling-Fetcher",
+    "status": 200,
+    "error": null,
+    "artifact_html": "agency-tamarindo.html",
+    "artifact_txt": "agency-tamarindo.txt",
+    "sha256_html": "ddda2370d798d52d5df396c6f3c2b51950e30e853ddcf010a3bc81a6255431e0",
+    "len_html": 152015,
+    "len_txt": 4360,
+    "title": "RPM Vacation Rentals & Real Estate – phone and address in Tamarindo, Guanacaste",
+    "note": "Texto completo re-extraido con Scrapling Selector.get_all_text() desde el HTML guardado (primer pase main-only truncaba pricing)"
+  },
+  {
+    "slug": "pricing",
+    "url": "https://webprop.co.cr/pricing",
+    "method": "scrapling-Fetcher",
+    "status": 200,
+    "error": null,
+    "artifact_html": "pricing.html",
+    "artifact_txt": "pricing.txt",
+    "sha256_html": "db3b005d786d92e576dc959208b4b187689d70de35944022b6b9fc992ff51cc9",
+    "len_html": 551436,
+    "len_txt": 16544,
+    "title": "Real Estate CRM Pricing Costa Rica | USD Plans - WebProp",
+    "note": "Texto completo re-extraido con Scrapling Selector.get_all_text() desde el HTML guardado (primer pase main-only truncaba pricing)"
+  }
+]

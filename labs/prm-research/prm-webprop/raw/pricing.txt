@@ -1,0 +1,536 @@
+Real Estate CRM Pricing Costa Rica | USD Plans - WebProp
+Skip to main content
+Web
+Prop
+Home
+Features
+Pricing
+Contact
+Language
+Español
+English
+Try free for 15 days
+Loading page
+Web
+Prop
+How it works
+Help Center
+Support
+Real estate CRM comparison: Costa Rica
+Real estate glossary
+Free property calculators
+Real estate agencies in Costa Rica
+Working guides for real estate agents in Costa Rica
+Theme
+Light
+Dark
+System
+© 2026
+WEBPROP SpA
+. All rights reserved.
+Privacy Policy
+(opens in a new tab)
+•
+Terms of Service
+(opens in a new tab)
+•
+Refund Policy
+(opens in a new tab)
+•
+Data Processing Agreement
+(opens in a new tab)
+•
+Data Protection
+(opens in a new tab)
+•
+Software Licence
+(opens in a new tab)
+This site is protected by reCAPTCHA and the Google
+Privacy Policy
+(opens in a new tab)
+and
+Terms of Service
+(opens in a new tab)
+apply.
+WebProp is a SaaS CRM for real estate agencies to manage properties, clients and listings from one place. It brings Agentic Relationship Management (ARM) into the daily workflow, so staff and AI agents work from the same history.
+Certified infrastructure
+ISO/IEC 27001
+Information security
+ISO/IEC 27017
+Cloud security
+ISO/IEC 27018
+Personal data in the cloud
+ISO/IEC 27701
+Privacy management
+ISO 9001
+Quality management
+ISO 22301
+Business continuity
+WebProp runs on Google Cloud, certified under these ISO standards.
+Secure payments
+PCI DSS 4.0.1
+Card data security
+GDPR
+EU data protection
+CCPA
+California privacy
+Every payment is processed by Dodo Payments, our Merchant of Record, which meets these standards.
+Our Plans
+Flexible plans for agencies of any size. Pro and Max start with 15 free days.
+Monthly
+Annual (save 20% with annual billing)
+Launch price
+Lite
+For an agency starting to set up its account
+$29,99
+USD/mo
+$23,99
+USD/mo
+$287,88 USD billed annually
+$41,99 USD/mo after the first 100 agencies
+$33,59 USD/mo after the first 100 agencies
+The
+Lite
+plan gives an agency
+every feature
+to set up its account, bring in its team and publish its first properties, with
+1,000 AI credits
+a month.
+Users
+5
+Properties
+10
+Copilot Automations
+10
+Founding member
+With an annual plan
+See the rewards
+Choose Plan
+Launch price
+Most Popular
+Pro
+For agents working on their own and small and medium agencies
+$49,99
+USD/mo
+$39,99
+USD/mo
+$479,88 USD billed annually
+$69,99 USD/mo after the first 100 agencies
+$55,99 USD/mo after the first 100 agencies
+Starts with 15 free days
+The
+Pro
+plan includes
+every feature
+: the available portals,
+Copilot AI
+,
+automations
+,
+electronic signature
+, Copilot Images and the
+network between agencies
+, with
+AI credits
+every month.
+Users
+10
+Properties
+50
+Copilot Automations
+50
+Founding member
+With an annual plan
+See the rewards
+Choose Plan
+Launch price
+Max
+For large agencies with many employees
+$99,99
+USD/mo
+$79,99
+USD/mo
+$959,88 USD billed annually
+$139,99 USD/mo after the first 100 agencies
+$111,99 USD/mo after the first 100 agencies
+Starts with 15 free days
+The
+Max
+plan has every feature of Pro, more capacity and more
+AI credits
+, plus the
+highest support priority
+.
+Users
+25
+Properties
+100
+Copilot Automations
+100
+Founding member
+With an annual plan
+See the rewards
+Choose Plan
+Founding members
+0 of 100 spots taken
+1
+25
+50
+75
+100
+Confirmed: 0
+Reserved: 0, inside their first 60 days
+Founding spots left: 100
+See the rewards
+Founding members
+The first 100 agencies to pay an annual plan become founding members, each with a number of its own, from #001 to #100, kept for good.
+1
+Founder price
+Your plan keeps the price you bought it at on every annual renewal, for as long as it stays annual.
+2
+Your name in the credits
+Your agency in the credits and a numbered badge such as “Founding agency #038” in your storefront footer.
+3
+Founders’ council
+A direct line to the founder, early access to new features and a vote each quarter on what we build next.
+The rewards start with the first annual renewal. Only a paid annual plan that was not refunded counts, 60 days after the first annual payment, once the trial and the refund window are over. The free trial alone never counts. Prices are before tax.
+Close
+Dodo Payments is the Merchant of Record that resells WebProp: it handles the payment, the taxes and the invoice.
+How billing works
+Compare the plans
+What each plan includes, feature by feature.
+Features included in each plan
+Feature
+Lite
+Most Popular
+Pro
+Max
+Capacity
+Agents
+The members of the agency who sign in to the portal, each with their own account and role. A pending invitation also takes a seat.
+Lite
+5
+Pro
+10
+Expandable with an add-on
+Max
+25
+Expandable with an add-on
+Properties
+Every property the agency holds in the portal counts, drafts and sold ones included. Archiving a property keeps its record without using a place.
+Lite
+10
+Pro
+50
+Expandable with an add-on
+Max
+100
+Expandable with an add-on
+Developments
+New-build projects with their unit typologies, galleries and documents, each published on its own page of the agency's website.
+Lite
+10
+Pro
+50
+Max
+100
+Landing pages
+Pages built for one campaign or project, published under the agency's website, with a form that brings each visitor who writes into the portal as a new lead.
+Lite
+10
+Pro
+50
+Max
+100
+Storage
+Space for the files the agency's records hold: photos and documents of properties and developments, signed documents and the website's images. Deleting a record frees its space at once.
+Lite
+10 GB
+Pro
+50 GB
+Max
+100 GB
+AI credits
+The monthly budget for the AI of Copilot AI, Copilot SmartFill, generated descriptions, photo analysis and Copilot Rank. It starts again on the first day of each month.
+Lite
+1,000 per month
+Pro
+3,000 per month
+Expandable with an add-on
+Max
+5,000 per month
+Expandable with an add-on
+Copilot Automations
+Rules that owners and admins write: when something happens in the portal, such as a new client or a visit, it runs up to five actions, at once or after a delay. Each plan's number is how many rules the agency can keep.
+Lite
+10
+Pro
+50
+Max
+100
+Electronic signature
+Requests that send a document by email to one or more signers, who sign without an account; the signed PDF carries a certificate of completion. Each plan's number counts requests a month.
+Lite
+10 per month
+Pro
+50 per month
+Max
+100 per month
+Copilot Images
+AI edits of a listing's photos, such as removing people or clutter, furnishing an empty room or changing the sky, and social media images made from the listing. Each one counts toward the month.
+Lite
+10 per month
+Pro
+50 per month
+Max
+100 per month
+Add-ons
+Extra agents
+Agents beyond those the plan includes, billed with the plan for as long as the agency keeps them. Owners and members with the Billing role add or remove them from Billing, and each change is prorated.
+Lite
+Not available
+Pro
+$9,99 USD per agent a month
+$7,99 USD per agent a month
+billed annually
+Max
+$9,99 USD per agent a month
+$7,99 USD per agent a month
+billed annually
+Extra properties
+Packs of 10 properties on top of the plan's, billed with the plan for as long as the agency keeps them. Owners and members with the Billing role add or remove packs from Billing, and each change is prorated.
+Lite
+Not available
+Pro
+$9,99 USD per 10 properties a month
+$7,99 USD per 10 properties a month
+billed annually
+Max
+$9,99 USD per 10 properties a month
+$7,99 USD per 10 properties a month
+billed annually
+Extra AI credits
+Packs of 1,000 AI credits a month on top of the plan's, billed with the plan for as long as the agency keeps them. Owners and members with the Billing role add or remove packs from Billing, and each change is prorated.
+Lite
+Not available
+Pro
+1,000 AI credits a month for $9,99 USD
+1,000 AI credits a month for $7,99 USD
+billed annually
+Max
+1,000 AI credits a month for $9,99 USD
+1,000 AI credits a month for $7,99 USD
+billed annually
+Features
+Website
+The agency's public website on a WebProp subdomain, with its listings, developments and contact forms. The agency edits its template, pages and menus from Website in the portal.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Own domain
+The agency's own domain name on its website, in place of the WebProp subdomain, which keeps working. The portal checks the domain's DNS records and issues its HTTPS certificate.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Portal integration
+Sends the agency's listings to the available portals it connects and brings their inquiries into the portal. The agency chooses which listings go to each portal and who receives its inquiries.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Priority in the agency directory
+The agency is listed among the featured agencies at the top of the public agency directory, on the pages of its city and its zones, with its logo in place of its initials.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Copilot AI
+The portal's assistant, open from any page: ask in plain words to find listings, look up a client, check the calendar or schedule a visit. It asks for confirmation before it changes anything.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Copilot SmartFill
+Fills a portal form from a text or an audio recording. It shows what it found first, and nothing is saved until the member applies it to the form.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Copilot Rank
+Compares a listing's price with similar properties nearby and shows how far above or below the neighborhood average it sits, with the comparable properties it used.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Network between agencies
+The MLS Network: the agency shares listings with partner agencies on WebProp under an agreed commission, browses theirs and gives buyers flyers under its own brand. Private listings are never shared.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Private listings
+A listing marked private never appears on the public website or in the MLS Network. The agency shares it through a link protected by an email code, or makes its whole catalog invite-only.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Financing and lenders
+Each listing for sale shows a financing card: the monthly payment, from reference values or the agency's own figures, and the lenders it works with, with their rates and charges. Set up under Financing, on its Lenders tab.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Analytics
+Dashboards of the agency's performance, such as listings, leads and the conversion funnel, with each agent's commission splits ready to export.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Mobile app
+The WebProp app for iOS and Android: listings, clients, messages and the agenda on the phone, with the showing pass scanner.
+Lite
+Not available
+Pro
+Included
+Max
+Included
+Service
+Automated support
+WebProp's AI assistant answers support emails: it looks into the problem, opens the case and sends the guide. Support covers what fails in WebProp; for how-to questions there are the guides and Extended Support.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Human cases
+Support cases a person on the team takes each month, besides the automated assistant.
+Lite
+1 per month
+Pro
+3 per month
+Max
+5 per month
+Human case response time
+How soon the team aims to answer a human case, counted in business hours. It is a target, not a guarantee.
+Lite
+Under 48 business hours
+Pro
+Under 24 business hours
+With priority
+Max
+Under 8 business hours
+With the highest priority
+Sales cases
+Questions about plans, prices and billing are answered on every plan and do not count as human cases.
+Lite
+Included
+Pro
+Included
+Max
+Included
+Extended Support
+Extra support from people on our team, on top of automated support: setup, listings, website, metrics, demos, a person on WhatsApp, a one-to-one report review twice a month and priority support. Added from Billing, billed monthly.
+Lite
+Not available
+Pro
+$299,94 USD
+Billed monthly, separately from the plan
+Max
+$299,94 USD
+Billed monthly, separately from the plan
+Founding member
+The first 100 agencies to pay an annual plan, on any plan: founder price on every annual renewal, their name in the credits with a numbered badge, and a seat on the founders' council.
+See the rewards
+Lite
+With an annual plan
+Pro
+With an annual plan
+Max
+With an annual plan
+How we help you
+WebProp is built for your team to work on its own. When something fails, we fix it. When you want a person from our team at your side, there is Extended Support.
+Support
+Every plan
+We fix what fails in WebProp, by email.
+An error when you publish your website
+Your portal or your website won't load
+A feature that doesn't match its guide
+A portal that stops getting your listings
+You can't sign in to your account
+A problem with your plan or a charge
+See support by plan
+A how-to question? Every feature has a step-by-step guide.
+Go to the help center
+Extended Support
+Pro and Max
+How-to help, on WhatsApp and by video call.
+Setting up your account and website
+Loading your listings, from Excel too
+Connecting your portals and domain
+Demos and training for your team
+Reading your metrics and results
+A review of your results twice a month
+See the limits
+Just to get started? Add it for one month, then cancel it.
+Talk to sales
+What WebProp Does
+Finds buyers for new listings
+When a property comes in, WebProp compares it with your clients' searches and shows you who to contact.
+Contracts signed online
+Send contracts for electronic signature and keep the sealed PDF with its audit trail.
+Your data under your control
+Decide what each role can see, export your agency's data, and erase a client's personal data on request.
+FAQ
+Answers to common questions about plans, billing, and usage.
+Can I change plans at any time?
+Yes. You can upgrade or downgrade at any time. Changes take effect immediately and prorations are applied automatically.
+Can I cancel whenever I want?
+Absolutely. Cancel anytime from your account settings. Your subscription will remain active until the end of the current billing period.
+Do you offer annual billing?
+Yes. Every plan costs 20% less on the annual plan, which is paid once per year. Contact us if you need a custom invoice.
+Is my data secure?
+Your data is encrypted in transit and at rest. Each agency's data is kept separate, you decide what each role can see, and you can turn on two-factor sign-in.
+What is Extended Support?
+Extra support from people on our team, on top of your plan's automated support, for the Pro and Max plans. It includes help setting up your account with your team at the start, help publishing your listings, help with your website and your metrics, demos and training by video call, a person from our team on WhatsApp, a one-to-one review of your reports twice a month and priority support. You add it from Billing in your account, and it is billed monthly, separately from your plan. You can add it for a single month to get started and cancel it afterwards. It costs the same on Pro and Max.
+Why does my invoice come from Dodo Payments?
+Dodo Payments is our official reseller and Merchant of Record: it processes the payment, calculates the taxes and issues the legal invoice for your subscription.
+Taxes and invoices
+explains how to download it and how to add your company's details at checkout.
+Is VAT (IVA) charged, and how do I add my company's tax number (cédula jurídica)?
+Dodo Payments works out from your billing address whether VAT (IVA) applies and, when it does, adds it to the published price and shows it before you pay. When you buy as a company, enter your company's tax number (cédula jurídica) at checkout so it appears on the invoice.
+Taxes and invoices
+covers when the tax is charged, how a company pays without it where the law allows, and how to get back tax charged by mistake.
+What does support cover?
+What fails in WebProp, on every plan: an error when you publish your website, a portal or website that won't load, a feature that doesn't work as the help center describes it. The help center explains how-to questions. Setup, loading your data and demos are part of Extended Support, on Pro and Max.
+What WebProp Does for Real Estate Professionals in Costa Rica
+In Escazú, Santa Ana or Tamarindo, many buyers live abroad and ask for prices in dollars, while local clients think in colones. WebProp lets you publish each property in both currencies, in Spanish and in English.
+A question that arrives on WhatsApp at night is waiting in the inbox the next morning, next to the property it refers to. Book the viewing, tell the owner what the visitors said, and keep the signed agreements in the same file.
+Ready to get started?
+Pro and Max start with 15 free days, on monthly or annual billing. Take your real estate business to the next level.
+Try free for 15 days
+15 days free on Pro and Max · Cancel anytime
