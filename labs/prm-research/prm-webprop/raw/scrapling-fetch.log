@@ -1,0 +1,42 @@
+
+=== agency-tamarindo https://webprop.co.cr/real-estate-agencies/rpm-vacation-rentals-real-estate-tamarindo ===
+[2026-12-13 16:30:27] INFO: Fetched (200) <GET https://webprop.co.cr/real-estate-agencies/rpm-vacation-rentals-real-estate-tamarindo> (referer: None)
+Fetcher status=200 len_html=152015
+  text_len=4376 preview='RPM Vacation Rentals & Real Estate – phone and address in Tamarindo, Guanacaste\nSkip to main content\nWeb\nProp\nHome\nFeatures\nPricing\nContact\nLanguage\nEspañol\nEnglish\nTry free for 15 days\nHome\nReal estate agencies in Costa Rica\nRPM Vacation Rentals & Real Estate\nRV\nRPM Vacation Rentals & Real Estate\nR'
+OK method=scrapling-Fetcher status=200 html=152015 txt=2803 title='RPM Vacation Rentals & Real Estate – phone and address in Tamarindo, Guanacaste' sha=ddda2370d798
+
+=== pricing https://webprop.co.cr/pricing ===
+[2026-12-13 16:30:28] INFO: Fetched (200) <GET https://webprop.co.cr/pricing> (referer: None)
+Fetcher status=200 len_html=551436
+  text_len=16581 preview='Real Estate CRM Pricing Costa Rica | USD Plans - WebProp\nSkip to main content\nWeb\nProp\nHome\nFeatures\nPricing\nContact\nLanguage\nEspañol\nEnglish\nTry free for 15 days\nLoading page\nWeb\nProp\nHow it works\nHelp Center\nSupport\nReal estate CRM comparison: Costa Rica\nReal estate glossary\nFree property calculat'
+OK method=scrapling-Fetcher status=200 html=551436 txt=464 title='Real Estate CRM Pricing Costa Rica | USD Plans - WebProp' sha=db3b005d786d
+
+===SUMMARY===
+[
+  {
+    "slug": "agency-tamarindo",
+    "url": "https://webprop.co.cr/real-estate-agencies/rpm-vacation-rentals-real-estate-tamarindo",
+    "method": "scrapling-Fetcher",
+    "status": 200,
+    "error": null,
+    "artifact_html": "agency-tamarindo.html",
+    "artifact_txt": "agency-tamarindo.txt",
+    "sha256_html": "ddda2370d798d52d5df396c6f3c2b51950e30e853ddcf010a3bc81a6255431e0",
+    "len_html": 152015,
+    "len_txt": 2803,
+    "title": "RPM Vacation Rentals & Real Estate – phone and address in Tamarindo, Guanacaste"
+  },
+  {
+    "slug": "pricing",
+    "url": "https://webprop.co.cr/pricing",
+    "method": "scrapling-Fetcher",
+    "status": 200,
+    "error": null,
+    "artifact_html": "pricing.html",
+    "artifact_txt": "pricing.txt",
+    "sha256_html": "db3b005d786d92e576dc959208b4b187689d70de35944022b6b9fc992ff51cc9",
+    "len_html": 551436,
+    "len_txt": 464,
+    "title": "Real Estate CRM Pricing Costa Rica | USD Plans - WebProp"
+  }
+]

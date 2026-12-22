@@ -1,0 +1,295 @@
+Free Open Source PRM Software | xAmplify
+
+			Skip to content		
+Home
+Solutions
+PRM
+Oliver AI
+TCMA
+Open Source PRM
+Marketing Automation
+Customer Success
+Integrations
+MSP
+Features
+AI intelligence
+Partner Lifecycle Management
+Partner Enablement & Engagement
+Email & Campaign Infrastructure
+Partner Marketing Execution
+Sell, Co-Sell & Revenue
+Measurement & Optimization
+Pricing
+Marketplace
+Resources
+Blogs
+About
+X
+Get Started
+Open Source PRM
+
+          Download Free PRM Software — xAmplify's 
+Open Source PRM
+
+          The world's first open-source PRM foundation. Deploy it yourself, scale with Enterprise.
+        
+
+          PRM has been closed for too long. We're making it open, transparent, and community-driven.
+        
+Start Free (Open Source)
+View Enterprise Edition
+100% Open Source
+|
+Self-Hosted
+|
+Enterprise-Ready
+|
+Community-Driven
+xAmplify
+Open PRM
+Partners
+Deals
+Analytics
+Automate
+API
+CRM
+SSO
+Sync
+Why Open Source?
+PRM has been closed for too long. We're making it open, transparent, and community-driven.
+Free to host yourself
+Deploy on your infrastructure, maintain full control over your data and customizations.
+Backed by global contributors
+Join a worldwide community of developers and partners building the future of PRM.
+Future-ready for enterprise scale
+Start free, scale seamlessly to enterprise features when you're ready to grow.
+Open at the core. Enterprise when you need it.
+Spin It Up in Minutes
+1
+Clone repo
+Get the latest xAmplify PRM Core from GitHub
+2
+Run Docker install
+One command setup with Docker Compose
+3
+Load sample data
+Pre-configured partner data to get started
+4
+Start managing partners
+Begin building your partner ecosystem
+Start free. No credit card required.
+
+            View GitHub Repo
+            
+terminal
+
+              Containers started
+            
+
+              Sample data loaded
+            
+
+              PRM running at localhost:3000
+            
+What's 
+Inside
+?
+Everything you need to launch your partner ecosystem, ready to deploy in minutes:
+Partner Onboarding
+Streamlined registration, approvals, and digital agreements with e-signature
+Enablement Tools
+Share training, certifications, and marketing assets to get partners revenue-ready
+Engagement & Collaboration
+Keep partners active with updates, content sharing
+Deal & MDF Management
+Manage deal registration, lead sharing, and fund requests seamlessly
+Ready-to-Use Dashboards
+Pre-built analytics and KPI tracking right out of the box
+Demo Data & Templates
+Sample data and starter templates to get you running fast
+Everything included. No paywalls. No feature locks.
+
+            Start Free with Open Source PRM
+            
+Partner Portal
+Registration
+Approvals
+E-Signature
+Deal Registration
+Lead Sharing
+Pipeline
+MDF Requests
+Analytics Dashboard
+KPI Tracking
+Reports
+Insights
+Content Library
+Training
+Certifications
+Assets
+Choose Your Plan
+Open Source Core – FREE
+Self-hosted, community-supported
+Partner Management
+Partner Onboarding
+Partner Training & Certification (Tracks)
+Partner Playbooks
+Lead & Deal Registration
+Opportunities Tracking
+MDF Management
+Content Module
+Detailed Analytics
+Docker Installation
+Community Support
+Partner Agreements with Digital Signature
+Start Free
+xAmplify Enterprise – Paid
+OLIVER Engine
+Cloud platform with premium features
+CRM Integrations (Salesforce, HubSpot, Dynamics, ConnectWise, HaloPSA)
+Partner Management & Contact Management
+Design Dashboards & Templates
+Opportunities Tracking
+MDF Management
+Cloud Platform Access
+Priority Support
+Advanced Analytics & AI Features (OLIVER Engine)
+Partner Performance Tracking & Alerts
+Centralized Pipeline View
+Behavior-Based / Automated Marketing
+Automated Co-branding & Digital Asset Management
+Shared Marketing Collateral & Content Libraries
+Partner Training & Certification (LMS)
+Integrated Messaging / Communication Hub
+Compliance (GDPR / CCPA)
+Scalability & Customization
+Talk to Sales
+Start open source. Upgrade only when you need enterprise scale.
+Built With the 
+Community
+Open source at its core. Join thousands of developers shaping the future.
+GitHub
+Star, fork, and contribute to the open-source project
+Join the Conversation
+Connect with other developers, get help, and share implementations
+Build Extensions & Plugins
+Participate in hackathons, AMAs, and create custom extensions
+Join the community or start free — your choice.
+
+            View on GitHub
+            
+2.4k
+Stars
+847
+Forks
+156
+Contributors
+Last 16 weeks of community activity
+Upgrade When You're Ready
+Start free with open source. Scale with enterprise features when your business demands it:
+Open Source Core
+Self-hosted PRM foundation
+Community-driven
+Full control
+Oliver AI
+CRM Integrations + Cloud Access
+AI-Driven Insights (Oliver)
+Advanced Analytics + Premium Support
+xAmplify Enterprise
+Cloud platform
+AI-powered growth
+Enterprise-ready
+You control when and how you upgrade — never before you're ready.
+
+        Explore Enterprise Features
+        
+
+      Start Free. Scale with Enterprise.
+
+      Build with 
+xAmplify
+
+      Open source when you need control. Enterprise when you need scale.
+    
+Start Free
+Talk to Sales
+
+Let’s activate your partner ecosystem 
+together!
+Partner with xAmplify to drive engagement, activation, and growth across your partner programs — powered by intelligent insights from 
+Oliver AI
+.
+Request a Demo
+Get In Touch
++1 (408) 250-9503
+[email protected]
+Our Location
+42840 Christy Street, Suite 226
+Fremont, CA 94538, United States
+Alternatives
+ChannelScaler
+Impartner
+Salesforce PRM
+Unifyr (Zift)
+ZINFI
+Subscribe now 
+ Your name
+ Your email
+Copyright © 2026 All Rights Reserved.
+Free partner-program resources
+Resource Center
+ · 
+Partner Program Directory
+ · 
+PRM by Industry
+ · 
+Channel Playbook
+ · 
+PRM Glossary
+ · 
+Templates
+ · 
+Comparisons
+ · 
+Pricing Guides
+ · 
+ROI Calculator
+ · 
+Program Grader
+
+  © 
+ xAmplify. All rights reserved.
+  
+|
+Privacy Policy
+|
+Terms of Use
+Book a Demo
+Free partner-program resources
+Resource Center
+ · 
+Partner Program Directory
+ · 
+PRM by Industry
+ · 
+Channel Playbook
+ · 
+PRM Glossary
+ · 
+Templates
+ · 
+Comparisons
+ · 
+Pricing Guides
+ · 
+ROI Calculator
+ · 
+Program Grader
+
+  © 
+ xAmplify. All rights reserved.
+  
+|
+Privacy Policy
+|
+Terms of Use

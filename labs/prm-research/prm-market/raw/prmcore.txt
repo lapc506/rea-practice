@@ -1,0 +1,115 @@
+PRM Core — Loan servicing built for bridge lenders
+PRM 
+Core
+Request a demo
+FOUNDING BETA — NOW ONBOARDING BRIDGE LENDERS
+Run your loan book like a 
+lender
+,
+not a spreadsheet janitor.
+PRM Core is the servicing platform for bridge and private lenders.
+ Payoff statements in minutes, a borrower portal your sponsors actually use,
+ and post-closing workflows that never lose a step.
+Request a demo
+See pricing
+Built by lending-operations engineers. No setup fees during beta.
+Minutes
+to a payoff statement — default interest, per-diem, legal fees, done
+100+
+API endpoints — webhooks, QuickBooks sync, credit & flood integrations
+2FA
+borrower portal with bank-grade authentication and audit logs
+$0
+setup cost for founding beta lenders
+One platform · One login
+The PRM Core family
+Your loans and your properties belong in the same system — because every bridge loan 
+has
+ a property. PRM Core is built as one platform with two services.
+LoanCore 
+LIVE
+Full-lifecycle loan servicing for bridge and private lenders.
+Borrower portal — statements, documents, draw requests, messages
+Payoff engine — default interest, per-diem, forbearance credits
+Post-closing & extension checklists that run themselves
+Payments: wire & ACH ledgers, QuickBooks Desktop sync
+Escrow, compliance flags, portfolio & delinquency reporting
+PropertyCore 
+COMING 2027
+Property management for the collateral you already track.
+Property records, violations & municipal data in one view
+Maintenance & work-order tracking
+REO and workout management, linked to the loan file
+Same login, same data — loans and properties joined
+Founding beta lenders get PropertyCore included when it ships — no upgrade fee.
+Why lenders switch
+Everything after the closing table
+⚡
+Payoff statements in minutes
+Quote date, good-through date, default interest from any start date, per-diem, legal line items, admin fees — generated, saved, and PDF-ready.
+🏦
+A borrower portal sponsors respect
+Self-service statements, document uploads, draw requests and messaging — behind TOTP 2FA, so your borrowers stop emailing you screenshots.
+✅
+Workflows that never lose a step
+Post-closing and extension checklists assigned to your team with due dates, overdue flags and a live board. The maturity wall stops sneaking up.
+📒
+Ledgers your accountant trusts
+Wire and ACH payment records, client payment requests with staff confirmation, and QuickBooks Desktop sync out of the box.
+🛰️
+Property intelligence built in
+Municipal data, violations and compliance flags inferred per property — see collateral problems before your borrower mentions them.
+🔌
+An API your systems can live on
+100+ endpoints, HMAC-secured webhooks for 20+ events, document generation from your own templates. Your stack, your rules.
+Pricing
+Priced for lenders, not enterprises with procurement departments
+Core
+$999
+/mo
+Up to 50 active loans
+3 staff seats
+Borrower portal + payoff engine
+Workflows & reporting
+Email support
+Start with Core
+Scale
+$1,999
+/mo
+Up to 200 active loans
+10 staff seats
+Everything in Core
+QuickBooks sync + webhooks/API
+Priority support
+Start with Scale
+Enterprise
+$3,999
+/mo
+Unlimited loans & seats
+Everything in Scale
+Custom document templates
+Data migration done for you
+Direct line to the builders
+Talk to us
+🏗️ 
+Founding beta:
+ the first five lenders get 50% off their tier — locked in for life — plus white-glove onboarding and PropertyCore included at launch.
+See it with your own book in mind
+Request a demo
+Tell us a little about your shop and we'll reach out within one business day — usually faster.
+Your name
+Lending company
+Work email
+Active loans on your book
+1–25
+26–50
+51–200
+200+
+Request my demo
+🔐 TOTP 2FA & audit logging
+🧾 Compliance-ready reporting
+🇺🇸 Built & supported in New York
+PRM 
+Core
+Loan servicing for bridge & private lenders · A Duck Programs product · Cedarhurst, NY
+© 2026 PRM Core. All rights reserved.

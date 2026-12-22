@@ -1,0 +1,11 @@
+[2026-12-13 16:29:50] INFO: Fetched (200) <GET https://www.realpage.com/blog/what-is-a-property-management-crm/> (referer: None)
+realpage via Fetcher: status=200 text_len=19876
+[2026-12-13 16:29:52] INFO: Fetched (200) <GET https://www.investopedia.com/the-best-rental-property-management-software-11688695> (referer: None)
+investopedia via Fetcher: status=200 text_len=21548
+[2026-12-13 16:29:54] INFO: Fetched (200) <GET https://prmcore.com/> (referer: None)
+prmcore via Fetcher: status=200 text_len=3862
+[2026-12-13 16:29:57] INFO: Fetched (200) <GET https://www.zinfi.com/glossary/what-is-saas-prm/> (referer: None)
+zinfi via Fetcher: status=200 text_len=7406
+[2026-12-13 16:29:59] INFO: Fetched (200) <GET https://rpm-pro.com/long-term-rental-property-management.php> (referer: None)
+rpmpro via Fetcher: status=200 text_len=2649
+META /home/kvttvrsis/Documentos/GitHub/lapc506/rea-practice/labs/prm-research/prm-market/raw/metadata.json

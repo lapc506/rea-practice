@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "integrations",
+    "url": "https://hello.pricelabs.co/es/integrations/",
+    "ts": "2026-12-13T22:30:04.405182+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 293558,
+    "text_chars": 1437,
+    "ok": true
+  },
+  {
+    "slug": "customer-api-overview",
+    "url": "https://developers.pricelabs.co/customer-api/api-reference/overview",
+    "ts": "2026-12-13T22:30:04.924455+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 153760,
+    "text_chars": 4363,
+    "ok": true
+  },
+  {
+    "slug": "mcp-custom-clients",
+    "url": "https://developers.pricelabs.co/mcp/connectors/custom-clients",
+    "ts": "2026-12-13T22:30:05.542069+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 184856,
+    "text_chars": 9142,
+    "ok": true
+  },
+  {
+    "slug": "mcp-connectors-rm-partner",
+    "url": "https://developers.pricelabs.co/mcp/connectors-rm-partner/custom-clients",
+    "ts": "2026-12-13T22:30:06.201422+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 183829,
+    "text_chars": 8976,
+    "ok": true
+  },
+  {
+    "slug": "estancias-medias",
+    "url": "https://hello.pricelabs.co/es/estancias-medias/",
+    "ts": "2026-12-13T22:30:06.683911+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 330501,
+    "text_chars": 7890,
+    "ok": true
+  },
+  {
+    "slug": "blog-rentas-mediana-gestion",
+    "url": "https://hello.pricelabs.co/es/blog/rentas-mediana-estadia-gestion/",
+    "ts": "2026-12-13T22:30:07.118374+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 352044,
+    "text_chars": 29734,
+    "ok": true
+  },
+  {
+    "slug": "blog-rentas-mediana-amuebladas",
+    "url": "https://hello.pricelabs.co/es/blog/rentas-mediana-estadia-amuebladas/",
+    "ts": "2026-12-13T22:30:07.572249+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 379411,
+    "text_chars": 25688,
+    "ok": true
+  },
+  {
+    "slug": "blog-alquileres-mensuales-2026",
+    "url": "https://hello.pricelabs.co/es/blog/alquileres-mensuales-tendencias-2026/",
+    "ts": "2026-12-13T22:30:08.035371+00:00",
+    "method": "Scrapling Fetcher.get",
+    "status": 200,
+    "html_bytes": 335948,
+    "text_chars": 19008,
+    "ok": true
+  }
+]
