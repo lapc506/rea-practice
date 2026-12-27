@@ -1,0 +1,38 @@
+{
+  "protocol": "/ready-to-review-mergeable",
+  "repo": "lapc506/rea-practice",
+  "tracker_rule": "labs",
+  "issue_id": "labs/competitors-research/08-pricelabs-api-verify-w1",
+  "normative_order": [
+    "Parse issue IDs",
+    "Implement (Phase 3 step 12)",
+    "Assurance triage (testing, security, governance, liveness)",
+    "E2E test builder",
+    "Remote review (tag bots, wait verdicts)",
+    "Local fallback (if remote unavailable)",
+    "Human handoff (In Review)",
+    "Evidence format (restrictions script)"
+  ],
+  "verified_states": {
+    "Parse issue IDs": "PASS",
+    "Default branch": "PASS",
+    "Implement": "PASS",
+    "Assurance triage": "PASS",
+    "E2E builder": "PASS",
+    "Remote review execute": "BLOCKED",
+    "Remote gate green": "BLOCKED",
+    "Local fallback": "N/A",
+    "Adversarial local": "N/A",
+    "Human handoff": "N/A",
+    "Evidence format": "N/A"
+  },
+  "skip_forbidden": [],
+  "hard_rules": [
+    "Never merge this PR — exit = human review handoff.",
+    "Use merge commit (--merge) for main/dev targets.",
+    "Do not rebase or squash PR merges.",
+    "Tag remote code-review bots only after §2b assurance PASS.",
+    "If remote unavailable, use §4a local fallback then §5 handoff.",
+    "No stale hardcoded paths in source."
+  ]
+}
